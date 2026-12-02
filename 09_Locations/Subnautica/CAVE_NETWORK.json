@@ -7,7 +7,8 @@
     "https://subnauticainteractivemap.com/biomes/lost-river/",
     "https://subnauticainteractivemap.com/biomes/inactive-lava-zone/",
     "https://subnauticainteractivemap.com/biomes/lava-lakes/",
-    "https://subnautica.fandom.com/wiki/Crater_Map"
+    "https://subnautica.fandom.com/wiki/Crater_Map",
+    "https://subnauticainteractivemap.com/biomes/"
   ],
   "cave_systems": [
     {
@@ -338,6 +339,122 @@
   "notes": [
     "Do not draw a complete cave mesh from entrance points alone.",
     "An access point coordinate is a navigational marker, not necessarily the exact centre of the passage cross-section.",
-    "The Lost River route graph represents known named connections; not every internal corridor branch has been surveyed here."
+    "The Lost River route graph represents known named connections; not every internal corridor branch has been surveyed here.",
+    "other_cave_regions lists local systems described by the biome guide. Their entrance counts and depth intervals are source summaries, not complete 3D geometry."
+  ],
+  "other_cave_regions": [
+    {
+      "name": "Kelp Forest Caves",
+      "depth_m": [
+        90,
+        170
+      ],
+      "entrance_count": 9,
+      "connection_type": "local_cave_system",
+      "confidence": "interactive_map_guide"
+    },
+    {
+      "name": "Mushroom Forest Caves",
+      "depth_m": [
+        170,
+        250
+      ],
+      "entrance_count": 5,
+      "notes": "Two cave systems in the Northwestern Giant Tree Mushroom and a winding cave in the Northeastern cliff linking toward Bulb Zone Caves.",
+      "connection_type": "local_cave_system",
+      "confidence": "interactive_map_guide"
+    },
+    {
+      "name": "Safe Shallows Caves",
+      "depth_m": [
+        10,
+        75
+      ],
+      "connection_type": "local_cave_system",
+      "confidence": "interactive_map_guide"
+    },
+    {
+      "name": "Grassy Plateaus Caves",
+      "depth_m": [
+        120,
+        245
+      ],
+      "entrance_count": 9,
+      "connection_type": "local_cave_system",
+      "confidence": "interactive_map_guide"
+    },
+    {
+      "name": "Underwater Islands Caves",
+      "depth_m": [
+        195,
+        370
+      ],
+      "entrance_count": 1,
+      "connection_type": "local_cave_system",
+      "confidence": "interactive_map_guide"
+    },
+    {
+      "name": "Mountains Caves",
+      "depth_m": [
+        0,
+        380
+      ],
+      "entrance_count": 7,
+      "connection_type": "local_cave_system",
+      "confidence": "interactive_map_guide"
+    },
+    {
+      "name": "Bulb Zone Caves",
+      "depth_m": [
+        220,
+        315
+      ],
+      "entrance_count": 6,
+      "notes": "One cave connection links toward Mushroom Forest Caves; another cave below Wreck 3 leads to a Cuddlefish Egg.",
+      "connection_type": "local_cave_system_with_link",
+      "confidence": "interactive_map_guide"
+    },
+    {
+      "name": "Grand Reef Caves",
+      "depth_m": [
+        120,
+        420
+      ],
+      "entrance_count": 1,
+      "connection_type": "local_cave_system",
+      "confidence": "interactive_map_guide"
+    },
+    {
+      "name": "Dunes Caves",
+      "depth_m": [
+        400,
+        420
+      ],
+      "entrance_count": 6,
+      "connection_type": "local_cave_system",
+      "confidence": "interactive_map_guide"
+    },
+    {
+      "name": "Blood Kelp Caves",
+      "depth_m": [
+        285,
+        675
+      ],
+      "entrance_count": 6,
+      "notes": "Caves below Bloodvines in both Blood Kelp surface zones.",
+      "connection_type": "local_cave_system",
+      "confidence": "interactive_map_guide"
+    },
+    {
+      "name": "Deep Sparse Reef",
+      "depth_m": [
+        210,
+        290
+      ],
+      "entrance_count": 3,
+      "notes": "Trenches and caves below Sparse Reef; one entrance opens toward Blood Kelp Trench.",
+      "connection_type": "deep_cave_region",
+      "confidence": "interactive_map_guide"
+    }
   ]
 }

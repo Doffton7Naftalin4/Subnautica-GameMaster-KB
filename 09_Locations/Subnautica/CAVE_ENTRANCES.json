@@ -1,7 +1,7 @@
 {
   "game": "Subnautica",
   "dataset": "Cave and underground entrance points",
-  "count": 59,
+  "count": 63,
   "coordinate_fields": [
     "x",
     "y",
@@ -719,6 +719,59 @@
       "destination": "Deep Grand Reef",
       "connection_type": "surface_to_deep_biome",
       "coordinate_confidence": "published_map_coordinate"
+    },
+    {
+      "id": "sn_jellyshroom_1",
+      "name": "Jellyshroom Cave entrance (far west Grassy Plateaus)",
+      "listed_biome": "Grassy Plateaus",
+      "x": -725,
+      "y": -105,
+      "z": 0,
+      "depth_m": 105,
+      "destination": "Jellyshroom Cave",
+      "connection_type": "surface_to_cave",
+      "coordinate_confidence": "published_biome_page_landmark_coordinate",
+      "source_url": "https://subnauticainteractivemap.com/biomes/grassy-plateaus/"
+    },
+    {
+      "id": "sn_jellyshroom_2",
+      "name": "Jellyshroom Cave entrance (west Grassy Plateaus)",
+      "listed_biome": "Grassy Plateaus",
+      "x": -495,
+      "y": -90,
+      "z": 15,
+      "depth_m": 90,
+      "destination": "Jellyshroom Cave",
+      "connection_type": "surface_to_cave",
+      "coordinate_confidence": "published_biome_page_landmark_coordinate",
+      "source_url": "https://subnauticainteractivemap.com/biomes/grassy-plateaus/"
+    },
+    {
+      "id": "sn_jellyshroom_3",
+      "name": "Jellyshroom Cave entrance (south-west Grassy Plateaus)",
+      "listed_biome": "Grassy Plateaus",
+      "x": -360,
+      "y": -110,
+      "z": -225,
+      "depth_m": 110,
+      "destination": "Jellyshroom Cave",
+      "connection_type": "surface_to_cave",
+      "coordinate_confidence": "published_biome_page_landmark_coordinate",
+      "source_url": "https://subnauticainteractivemap.com/biomes/grassy-plateaus/"
+    },
+    {
+      "id": "sn_jellyshroom_4",
+      "name": "Jellyshroom Cave entrance (above Degasi base)",
+      "listed_biome": "Grassy Plateaus",
+      "x": 130,
+      "y": -95,
+      "z": -390,
+      "depth_m": 95,
+      "destination": "Jellyshroom Cave",
+      "connection_type": "surface_to_cave",
+      "coordinate_confidence": "published_biome_page_landmark_coordinate",
+      "source_url": "https://subnauticainteractivemap.com/biomes/grassy-plateaus/"
     }
-  ]
+  ],
+  "note_added": "Four Jellyshroom Cave entrances are listed as landmarks on the Grassy Plateaus page, not in the 59-entry cave category page; they are added separately to avoid silently omitting this well-known four-entrance cave system."
 }

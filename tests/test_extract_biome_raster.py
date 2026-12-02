@@ -4,6 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from extract_biome_raster import extract
+from calibrate_biome_transform import fit_transform
 
 
 class RasterMetricsTests(unittest.TestCase):
@@ -28,6 +29,22 @@ class RasterMetricsTests(unittest.TestCase):
         result = extract(raster, 5, 1, 4.0, {}, None, None, 1, 1)
         item = next(x for x in result["classes"] if x["code"] == 1)
         self.assertEqual(item["component_count_4_connected"], 2)
+
+    def test_affine_coordinate_calibration(self):
+        points = [
+            {"col": 0, "row": 0, "x": -100, "z": 200},
+            {"col": 10, "row": 0, "x": -60, "z": 200},
+            {"col": 0, "row": 10, "x": -100, "z": 160},
+            {"col": 10, "row": 10, "x": -60, "z": 160},
+        ]
+        result = fit_transform(points)
+        self.assertAlmostEqual(result["a"], 4.0)
+        self.assertAlmostEqual(result["b"], 0.0)
+        self.assertAlmostEqual(result["c"], -100.0)
+        self.assertAlmostEqual(result["d"], 0.0)
+        self.assertAlmostEqual(result["e"], -4.0)
+        self.assertAlmostEqual(result["f"], 200.0)
+        self.assertAlmostEqual(result["rmse_m"], 0.0)
 
 
 if __name__ == "__main__":

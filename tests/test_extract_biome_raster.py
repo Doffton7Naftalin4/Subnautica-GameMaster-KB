@@ -60,5 +60,15 @@ class RasterMetricsTests(unittest.TestCase):
         self.assertAlmostEqual(result["rmse_m"], 0.0)
 
 
+    def test_affine_calibration_rejects_collinear_points(self):
+        points = [
+            {"col": 0, "row": 0, "x": 0, "z": 0},
+            {"col": 1, "row": 1, "x": 4, "z": 4},
+            {"col": 2, "row": 2, "x": 8, "z": 8},
+        ]
+        with self.assertRaises(ValueError):
+            fit_transform(points)
+
+
 if __name__ == "__main__":
     unittest.main()

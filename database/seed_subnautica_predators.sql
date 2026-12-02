@@ -4,7 +4,7 @@ PRAGMA foreign_keys = ON;
 BEGIN;
 
 INSERT OR IGNORE INTO sources(url,title,publisher,source_type,game_id,version_label,reliability,notes)
-SELECT 'https://www.subnauticadatabase.com/subnautica/creatures/reaper-leviathan/',
+SELECT 'https://www.subnauticadatabase.com/blog/reaper-leviathan-subnautica/',
        'Reaper Leviathan — SN Database','SN Database','community',id,'Build 83031','medium',
        'Community reference compiling game data. Cross-check exact values against the target game build.'
 FROM games WHERE code='SN';
@@ -90,7 +90,7 @@ ON CONFLICT(entity_id) DO UPDATE SET behavior=excluded.behavior,aggression=exclu
 -- Entity-level provenance links.
 INSERT OR IGNORE INTO entity_sources(entity_id,source_id,fact_key,quote_or_evidence,confidence,verified)
 SELECT e.id,s.id,'general','Profile and behavior summary.','probable',0
-FROM entities e JOIN sources s ON s.url='https://www.subnauticadatabase.com/subnautica/creatures/reaper-leviathan/'
+FROM entities e JOIN sources s ON s.url='https://www.subnauticadatabase.com/blog/reaper-leviathan-subnautica/'
 WHERE e.canonical_name='Жнец' AND e.game_id=(SELECT id FROM games WHERE code='SN');
 INSERT OR IGNORE INTO entity_sources(entity_id,source_id,fact_key,quote_or_evidence,confidence,verified)
 SELECT e.id,s.id,'behavior','Circles prey and may attack from behind; loud echoing roar.','probable',0
@@ -112,12 +112,12 @@ WHERE e.canonical_name='Песчаная акула' AND e.game_id=(SELECT id FR
 -- Numeric facts with source provenance. Stalker bite damage is intentionally recorded as disputed.
 INSERT INTO facts(entity_id,fact_key,value_number,unit,confidence,verified,source_id,version_label,notes)
 SELECT e.id,'health',5000,'HP','probable',0,s.id,'Build 83031','Community-extracted value; verify against target build.'
-FROM entities e JOIN sources s ON s.url='https://www.subnauticadatabase.com/subnautica/creatures/reaper-leviathan/'
+FROM entities e JOIN sources s ON s.url='https://www.subnauticadatabase.com/blog/reaper-leviathan-subnautica/'
 WHERE e.canonical_name='Жнец' AND e.game_id=(SELECT id FROM games WHERE code='SN')
 AND NOT EXISTS(SELECT 1 FROM facts f WHERE f.entity_id=e.id AND f.fact_key='health' AND f.source_id=s.id);
 INSERT INTO facts(entity_id,fact_key,value_number,unit,confidence,verified,source_id,version_label,notes)
 SELECT e.id,'bite_damage',80,'HP','probable',0,s.id,'Build 83031','Base bite damage; community-extracted value.'
-FROM entities e JOIN sources s ON s.url='https://www.subnauticadatabase.com/subnautica/creatures/reaper-leviathan/'
+FROM entities e JOIN sources s ON s.url='https://www.subnauticadatabase.com/blog/reaper-leviathan-subnautica/'
 WHERE e.canonical_name='Жнец' AND e.game_id=(SELECT id FROM games WHERE code='SN')
 AND NOT EXISTS(SELECT 1 FROM facts f WHERE f.entity_id=e.id AND f.fact_key='bite_damage' AND f.source_id=s.id);
 INSERT INTO facts(entity_id,fact_key,value_number,unit,confidence,verified,source_id,version_label,notes)

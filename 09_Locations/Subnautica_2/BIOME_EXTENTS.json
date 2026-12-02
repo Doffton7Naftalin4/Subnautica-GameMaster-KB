@@ -48,8 +48,8 @@
         -10
       ],
       "north_south_span_m": [
-        -500,
-        -200
+        200,
+        500
       ],
       "length_east_west_m": 250,
       "width_north_south_m": 300,
@@ -66,8 +66,8 @@
         230
       ],
       "north_south_span_m": [
-        -510,
-        -120
+        120,
+        510
       ],
       "length_east_west_m": 270,
       "width_north_south_m": 390,
@@ -84,8 +84,8 @@
         460
       ],
       "north_south_span_m": [
-        -390,
-        90
+        90,
+        390
       ],
       "length_east_west_m": 280,
       "width_north_south_m": 480,
@@ -102,8 +102,8 @@
         590
       ],
       "north_south_span_m": [
-        -170,
-        100
+        170,
+        -100
       ],
       "length_east_west_m": 520,
       "width_north_south_m": 270,
@@ -117,8 +117,8 @@
         580
       ],
       "north_south_span_m": [
-        60,
-        420
+        -60,
+        -420
       ],
       "length_east_west_m": 530,
       "width_north_south_m": 360,
@@ -135,8 +135,8 @@
         700
       ],
       "north_south_span_m": [
-        -100,
-        350
+        100,
+        -350
       ],
       "length_east_west_m": 500,
       "width_north_south_m": 450,
@@ -153,8 +153,8 @@
         960
       ],
       "north_south_span_m": [
-        -160,
-        440
+        160,
+        -440
       ],
       "length_east_west_m": 410,
       "width_north_south_m": 600,
@@ -171,8 +171,8 @@
         1430
       ],
       "north_south_span_m": [
-        -300,
-        250
+        300,
+        -250
       ],
       "length_east_west_m": 540,
       "width_north_south_m": 550,
@@ -189,8 +189,8 @@
         2260
       ],
       "north_south_span_m": [
-        -220,
-        430
+        220,
+        -430
       ],
       "length_east_west_m": 1110,
       "width_north_south_m": 650,
@@ -207,8 +207,8 @@
         2390
       ],
       "north_south_span_m": [
-        -590,
-        -10
+        10,
+        590
       ],
       "length_east_west_m": 570,
       "width_north_south_m": 580,

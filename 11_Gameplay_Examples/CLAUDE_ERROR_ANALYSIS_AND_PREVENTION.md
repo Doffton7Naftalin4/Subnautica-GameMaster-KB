@@ -139,7 +139,7 @@ Tag each observed failure with one or more categories:
 | ACT-02 | Unauthorized action | Assistant chooses a consequential method or performs an extra action |
 | LED-01 | Ledger/location failure | State is not tracked by owner, container, and physical location |
 | VAL-01 | Unsupported value | Unknown quantity/mechanic is replaced by an invented exact number |
-| PHY-01 | Medium/physics contradiction | Material or physical effect ignores the current environment |\n| TIME-01 | Time-cost estimation failure | Elapsed time is guessed, hidden, or inconsistently charged across action types |
+| PHY-01 | Medium/physics contradiction | Material or physical effect ignores the current environment |\n| TIME-01 | Time-cost estimation failure | Elapsed time is guessed, hidden, or inconsistently charged across action types |\n| TIME-02 | Off-screen activity not continuously advanced | NPC tasks are retroactively completed without a time ledger |\n| NPC-01 | Low spontaneous social agency | NPCs remain silent unless the player requests dialogue |\n| NPC-02 | Reactive-only characterization | NPCs only react to the player's immediate action and never initiate |\n| NPC-03 | Autonomy contract not operationalized | GM promises independent goals but does not advance NPC plans |\n| NPC-04 | Ensemble spatial continuity failure | NPCs are placed together despite being in separate locations |
 
 For each error record: transcript/file, page or turn, short quote/paraphrase, expected behavior, actual behavior, severity, correction, and preventive rule.
 
@@ -164,20 +164,20 @@ Before sending each game-master response, internally verify:
 - [ ] Does the method I chose match the player's stated intent and established habits?
 - [ ] Do all characters, vehicles, and creatures fit through the geometry I described?
 - [ ] Are environmental/material effects valid in the current medium?
-- [ ] Are dialogue callbacks supported by the event log?
+- [ ] Are dialogue callbacks supported by the event log?\n- [ ] Do companions continue plausible tasks and routines while the player acts elsewhere?\n- [ ] Do NPCs have persistent goals, needs, locations, knowledge, relationships, and personal inventories?\n- [ ] Are spontaneous conversations grounded in who is present and can hear each other, without forcing every NPC to speak every turn?\n- [ ] Are off-screen actions supported by elapsed time, tools, materials, permissions, and physical capability?\n- [ ] Are autonomous resource uses recorded with owner, quantity, and permission?\n- [ ] Do NPCs make independent choices, including disagreement/refusal, without taking control of the player character?
 
 If any check fails, correct the narration before presenting it.
 
 ## 9. Current confirmed observations
 
-The user has explicitly identified a recurring spatial-language failure: Claude can narrate “swimming through a cave” while the water is only knee-deep. This is a geometry / water-depth / movement-mode contradiction and must be prevented by sections 2 and 3.\n\nThe second evidence pass also confirms: (1) Claude initially estimated oxygen/time costs by eye and revised them after the player challenged the loss; (2) Claude assigned exact hunger/hydration gains to soup while explicitly calling the numbers its own; and (3) Claude described an underwater wreck interior as knee-deep water before correcting it to a flooded room with a separate air pocket. Evidence and line references are recorded in `CLAUDE_AUDIT_STATE_TIME_OXYGEN_PASS2.md`.
+The user has explicitly identified a recurring spatial-language failure: Claude can narrate “swimming through a cave” while the water is only knee-deep. This is a geometry / water-depth / movement-mode contradiction and must be prevented by sections 2 and 3.\n\nThe NPC agency audit confirms repeated user complaints that companions behave like passive furniture or remain silent unless prompted. Claude explicitly admits it had paused the characters while the player decided, then repeatedly promises autonomy and more spontaneous dialogue. The first attempted autonomous scene also forgets the second capsule and submersible location. Evidence and requirements are recorded in `CLAUDE_AUDIT_NPC_AGENCY_AND_DIALOGUE.md`.\n\nThe second evidence pass also confirms: (1) Claude initially estimated oxygen/time costs by eye and revised them after the player challenged the loss; (2) Claude assigned exact hunger/hydration gains to soup while explicitly calling the numbers its own; and (3) Claude described an underwater wreck interior as knee-deep water before correcting it to a flooded room with a separate air pocket. Evidence and line references are recorded in `CLAUDE_AUDIT_STATE_TIME_OXYGEN_PASS2.md`.
 
 Other error categories in this document are review labels and validation requirements. They must not be reported as observed transcript incidents until the corresponding source passage has been checked.
 
 ## 10. Audit status
 
 - Repository contains seven Claude PDF transcript snapshots and a separate save-state DOCX under `11_Gameplay_Examples/`.\n- Confirmed chronological order: `Claude.pdf` → `Claude 1.pdf` → `Claude 2.pdf` → `Claude 3.pdf` → `Claude 4.pdf` → `Claude 5.pdf` → `Claude 6.pdf`. The concatenated text file's physical section order is different and must not be used as chronology.
-- Initial evidence-based transcript audit: **completed and recorded** in `CLAUDE_AUDIT_FINDINGS_INITIAL.md`.\n- Second focused pass (chronology, time, oxygen, and survival stats): **completed and recorded** in `CLAUDE_AUDIT_STATE_TIME_OXYGEN_PASS2.md` (three additional confirmed incidents, A-15 to A-17).
+- Initial evidence-based transcript audit: **completed and recorded** in `CLAUDE_AUDIT_FINDINGS_INITIAL.md`.\n- Second focused pass (chronology, time, oxygen, and survival stats): **completed and recorded** in `CLAUDE_AUDIT_STATE_TIME_OXYGEN_PASS2.md` (three additional confirmed incidents, A-15 to A-17).\n- Focused NPC agency/dialogue audit: **completed and recorded** in `CLAUDE_AUDIT_NPC_AGENCY_AND_DIALOGUE.md`; recurring complaints and four NPC failure categories are documented. Full NPC-by-NPC idle-time audit remains in progress.
 - Full page-by-page audit, including dedicated movement/depth/time/oxygen/hunger/hydration analysis: **still in progress**.
 - The initial report uses extracted-text line references, not PDF page numbers, and deduplicates repeated overlapping passages from Claude 5.pdf and Claude 6.pdf.
 - This document remains the prevention specification; the findings report contains observed incidents and evidence.

@@ -64,3 +64,15 @@
 - Unknown Worlds — Tar Trek: официально подтверждает новые пять биомов Tar Delta, но не публикует их точные координатные контуры или размеры: https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update (проверено 2026-12-02).
 
 **Правило:** не подменять фактические габариты прямоугольника площадью или стороной эквивалентного квадрата. Прямоугольные охваты Subnautica 2 помечать версией карты. Нулевое количество пикселей у Below Zero не означает, что соответствующая 3D-область отсутствует: часть зон задана только таблицами спавна.
+
+
+## Входы в пещеры, маршруты и соседство биомов
+
+- Subnautica Interactive Map — каталог 59 cave/entrance markers с координатами X/Y/Z и глубиной: https://subnauticainteractivemap.com/locations/cave/ (проверено 2026-12-02).
+- Subnautica Interactive Map — индивидуальные страницы биомов с разделом Neighbouring biomes, глубинами, POI и координатами: https://subnauticainteractivemap.com/biomes/ (проверено 2026-12-02). Список соседей — картографическая справка, не точная GIS-проверка границы.
+- PinDrop Below Zero — слой 76 cave entrances и thermal activity; данные игровых файлов build 12.08.2025, карта входов обновлена 28.10.2026: https://pindrop.gg/subnautica-below-zero/map/cave-entrances (проверено 2026-12-02). Координатная таблица не доступна в текстовом отображении страницы.
+- PinDrop Below Zero — 1024×1024 biome raster, 4 м на ячейку, 23 класса и 18 именованных областей: https://pindrop.gg/subnautica-below-zero/biomes (проверено 2026-12-02).
+- Unknown Worlds — официальные patch notes Tar Trek, состав Tar Delta: Great Jaw Farms, Collection Zone, Homestead Ruins, Tar Trenches, Tar Flats: https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update (проверено 2026-12-02).
+- Subnautica 2 Guide — описательное размещение областей Tar Delta по секторам (NW/NE/east/center/south); источник обновлён 07.11.2026, до Tar Trek: https://subnautica2.guide/wikis/tar-delta. Использовать только как предварительную ориентацию, не как подтверждённую геометрию.
+
+**Критерий точной смежности:** для 2D-карты два класса смежны, если имеют общую сторону хотя бы одной ячейки (4-связность). Диагональное касание учитывать отдельно (8-связность). Пещерные/вертикальные связи хранить в отдельном графе 3D-проходов, не смешивать с плоской смежностью.

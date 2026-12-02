@@ -76,3 +76,12 @@
 - Subnautica 2 Guide — описательное размещение областей Tar Delta по секторам (NW/NE/east/center/south); источник обновлён 07.11.2026, до Tar Trek: https://subnautica2.guide/wikis/tar-delta. Использовать только как предварительную ориентацию, не как подтверждённую геометрию.
 
 **Критерий точной смежности:** для 2D-карты два класса смежны, если имеют общую сторону хотя бы одной ячейки (4-связность). Диагональное касание учитывать отдельно (8-связность). Пещерные/вертикальные связи хранить в отдельном графе 3D-проходов, не смешивать с плоской смежностью.
+
+
+## Инструменты воспроизводимого извлечения
+
+- Rocketsoup — структура `biomeMap.bin` оригинальной Subnautica: 1024×1024 байтовая сетка, 4×4 м на ячейку, названия кодов в `biomes.csv`: https://blog.rocketsoup.net/2024/07/16/subnautica-maps/.
+- PinDrop Below Zero — 1024×1024 biome map с 23 классами, 4 м на ячейку; опубликованы cell counts: https://pindrop.gg/subnautica-below-zero/biomes.
+- Steam discussion — путь к `biomeMap.png` Below Zero и общий формат карты: https://steamcommunity.com/app/848450/discussions/0/4158467629235467860/ (путь проверять по текущей установке и build).
+
+В репозитории: `tools/extract_biome_raster.py`, тесты `tests/test_extract_biome_raster.py`, инструкция `tools/README_BIOME_RASTER.md`. Скрипт не устанавливает world-coordinate transform автоматически: X/Z должны быть откалиброваны по контрольным точкам.

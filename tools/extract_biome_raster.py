@@ -120,7 +120,24 @@ def extract(data: bytes, width: int, height: int, cell: float,
     counts = defaultdict(int)
     bounds = {}
     perimeter = defaultdict(int)
+    perimeter_col_sides = defaultdict(int)
+    perimeter_row_sides = defaultdict(int)
     adjacency = defaultdict(int)
+    adjacency_col_sides = defaultdict(int)
+    adjacency_row_sides = defaultdict(int)
+    cell_area_m2 = (
+        abs(affine_transform["a"] * affine_transform["e"] -
+            affine_transform["b"] * affine_transform["d"])
+        if affine_transform is not None else cell * cell
+    )
+    col_vector_length = (
+        (affine_transform["a"] ** 2 + affine_transform["d"] ** 2) ** 0.5
+        if affine_transform is not None else cell
+    )
+    row_vector_length = (
+        (affine_transform["b"] ** 2 + affine_transform["e"] ** 2) ** 0.5
+        if affine_transform is not None else cell
+    )
 
     def at(x: int, z: int) -> int | None:
         if x < 0 or x >= width or z < 0 or z >= height:
@@ -143,9 +160,17 @@ def extract(data: bytes, width: int, height: int, cell: float,
                 other = at(nx, nz)
                 if other != code:
                     perimeter[code] += 1
+                    if nx != x:
+                        perimeter_col_sides[code] += 1
+                    else:
+                        perimeter_row_sides[code] += 1
                     if other is not None and (x < nx or z < nz):
                         pair = tuple(sorted((code, other)))
                         adjacency[pair] += 1
+                        if x < nx:
+                            adjacency_col_sides[pair] += 1
+                        else:
+                            adjacency_row_sides[pair] += 1
 
     # Four-connected components, independently per class.
     seen = bytearray(width * height)
@@ -173,7 +198,7 @@ def extract(data: bytes, width: int, height: int, cell: float,
                         q.append(ni)
         components[code].append({
             "cell_count": pixels,
-            "area_m2": pixels * cell * cell,
+            "area_m2": pixels * cell_area_m2,
             "bounds_grid_cells_inclusive": {
                 "min_col": min_x, "max_col": max_x,
                 "min_row": min_z, "max_row": max_z
@@ -189,9 +214,13 @@ def extract(data: bytes, width: int, height: int, cell: float,
             "code": code,
             "name": labels.get(code, f"UNKNOWN_CODE_{code}"),
             "cell_count": counts[code],
-            "area_m2": counts[code] * cell * cell,
-            "area_km2": counts[code] * cell * cell / 1_000_000,
-            "perimeter_m": perimeter[code] * cell,
+            "area_m2": counts[code] * cell_area_m2,
+            "area_km2": counts[code] * cell_area_m2 / 1_000_000,
+            "perimeter_m": (
+                perimeter_col_sides[code] * row_vector_length +
+                perimeter_row_sides[code] * col_vector_length
+            ),
+            "perimeter_grid_edge_count": perimeter[code],
             "component_count_4_connected": len(components[code]),
             "bounds_grid_cells_inclusive": {
                 "min_col": b[0], "max_col": b[1],
@@ -203,6 +232,8 @@ def extract(data: bytes, width: int, height: int, cell: float,
         }
         if affine_transform is not None:
             item["bounds_world_xz_m"] = affine_world_bounds(b[0], b[1], b[2], b[3], affine_transform)
+            item["length_east_west_m"] = item["bounds_world_xz_m"]["max_x"] - item["bounds_world_xz_m"]["min_x"]
+            item["width_north_south_m"] = item["bounds_world_xz_m"]["max_z"] - item["bounds_world_xz_m"]["min_z"]
             for component in item["components"]:
                 cb = component["bounds_grid_cells_inclusive"]
                 component["bounds_world_xz_m"] = affine_world_bounds(
@@ -225,14 +256,18 @@ def extract(data: bytes, width: int, height: int, cell: float,
         "code_a": a, "name_a": labels.get(a, f"UNKNOWN_CODE_{a}"),
         "code_b": b, "name_b": labels.get(b, f"UNKNOWN_CODE_{b}"),
         "shared_edge_count_cells": n,
-        "shared_boundary_m": n * cell,
+        "shared_boundary_m": (
+            adjacency_col_sides[(a, b)] * row_vector_length +
+            adjacency_row_sides[(a, b)] * col_vector_length
+        ),
+        "shared_edge_count_cells": n,
         "connectivity": "4-neighbour_shared_side"
     } for (a, b), n in sorted(adjacency.items())]
 
     return {
         "format": "Subnautica biomeMap byte raster",
         "grid": {"width_cells": width, "height_cells": height,
-                 "cell_size_m": cell, "row_major": True},
+                 "cell_size_m": cell, "cell_area_m2": cell_area_m2, "row_major": True},
         "world_transform": (
             {"type": "affine_pixel_center_to_world_xz", **affine_transform}
             if affine_transform is not None else

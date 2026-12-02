@@ -52,6 +52,11 @@ def read_png_raster(path: Path, labels_path: Path | None) -> tuple[bytes, int, i
         width, height = rgb.size
         pixels = list(rgb.getdata())
     colours = sorted(set(pixels))
+    if len(colours) > 256:
+        raise ValueError(
+            f"PNG contains {len(colours)} unique RGB colours; expected a flat biome-class raster with at most 256 classes. "
+            "Check for antialiasing, shading, or a rendered map image instead of the raw biome map."
+        )
     code_for_colour = {colour: code for code, colour in enumerate(colours)}
     raster = bytes(code_for_colour[colour] for colour in pixels)
     names_by_colour = {}

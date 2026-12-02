@@ -82,3 +82,9 @@ https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update
 [TAR_DELTA_LAYOUT.json](TAR_DELTA_LAYOUT.json) фиксирует пять биомов Tar Trek и описательное размещение: Great Jaw Farms — северо-запад, Collection Zone — северо-восток, Homestead Ruins — восток, Tar Trenches — центр, Tar Flats — юг. Это секторная ориентация из фанатского путеводителя, не измеренные полигоны и не подтверждённые пары общей границы.
 
 Для точной геометрии нужны актуальная карта пост-Tar-Trek, масштаб/координатная привязка и проверка по текущей сборке.
+
+
+## Машинные файлы соседства и пещер
+
+- [BIOME_ADJACENCY.json](BIOME_ADJACENCY.json) содержит пять официальных биомов Tar Delta; подтверждённые пары общей границы пока не опубликованы.
+- [CAVE_ENTRANCES.json](CAVE_ENTRANCES.json) и [CAVE_NETWORK.json](CAVE_NETWORK.json) созданы с явным статусом unknown. Координаты и связи не выдумываются до получения данных актуальной сборки.

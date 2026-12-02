@@ -1,0 +1,155 @@
+{
+  "game": "Subnautica",
+  "measurement": "horizontal map footprint area in km²; not volume, perimeter, or width × length",
+  "source_basis": [
+    "https://www.subnauticadatabase.com/subnautica/biomes/",
+    "https://wikily.gg/subnautica/biomes/"
+  ],
+  "caveat": "Values are fan-database estimates derived from map/game data. Split biome regions may be aggregated; absent values remain null. Do not infer dimensions from area.",
+  "biomes": [
+    {
+      "name": "Safe Shallows",
+      "area_km2": 0.37,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Mountains",
+      "area_km2": 1.18,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Kelp Forest",
+      "area_km2": 0.52,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Crash Zone",
+      "area_km2": 2.19,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Sparse Reef",
+      "area_km2": 0.31,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Grassy Plateaus",
+      "area_km2": 0.74,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Underwater Islands",
+      "area_km2": 0.37,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Mushroom Forest",
+      "area_km2": 0.68,
+      "area_type": "mapped_surface_aggregated",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Crag Field",
+      "area_km2": 0.54,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Bulb Zone",
+      "area_km2": 0.6,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Sea Treader Path",
+      "area_km2": 0.42,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Blood Kelp Zone",
+      "area_km2": 0.69,
+      "area_type": "mapped_surface_aggregated_north_and_south",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Dunes",
+      "area_km2": 1.29,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Grand Reef",
+      "area_km2": 1.13,
+      "area_type": "mapped_surface",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Crater Edge",
+      "area_km2": 5.75,
+      "area_type": "mapped_void_region",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Jellyshroom Caves",
+      "area_km2": 0.2,
+      "area_type": "mapped_cave_floor",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Lost River",
+      "area_km2": 1.11,
+      "area_type": "mapped_cave_floor",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Inactive Lava Zone",
+      "area_km2": 0.77,
+      "area_type": "mapped_cave_floor",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Lava Lakes",
+      "area_km2": 0.49,
+      "area_type": "mapped_cave_floor",
+      "confidence": "community_map_estimate"
+    },
+    {
+      "name": "Aurora",
+      "area_km2": null,
+      "area_type": "not_reported",
+      "confidence": "unknown"
+    },
+    {
+      "name": "Floating Islands",
+      "area_km2": null,
+      "area_type": "not_reported",
+      "confidence": "unknown"
+    },
+    {
+      "name": "Deep Grand Reef",
+      "area_km2": null,
+      "area_type": "not_reported",
+      "confidence": "unknown"
+    },
+    {
+      "name": "Deep Sparse Reef",
+      "area_km2": null,
+      "area_type": "not_reported",
+      "confidence": "unknown"
+    },
+    {
+      "name": "Primary Containment Facility",
+      "area_km2": null,
+      "area_type": "structure_not_biome_area",
+      "confidence": "unknown"
+    }
+  ]
+}

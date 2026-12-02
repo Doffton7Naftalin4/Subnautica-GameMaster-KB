@@ -90,7 +90,51 @@
           "y": -410,
           "z": 889,
           "depth_m": 410
+        }
+      ],
+      "surface_biomes": [
+        "Northern Blood Kelp Zone",
+        "Blood Kelp Trench",
+        "Mountains",
+        "Bulb Zone"
+      ],
+      "internal_subregions": [
+        "Bone Fields",
+        "Lost River Corridor",
+        "Ghost Canyon",
+        "Ghost Forest",
+        "Tree Cove",
+        "Junction",
+        "Mountains Corridor"
+      ],
+      "connections": [
+        {
+          "to": "inactive_lava_zone",
+          "via": "Tree Cove ILZ corridor",
+          "x": -1280,
+          "y": -970,
+          "z": 400,
+          "depth_m": 970
         },
+        {
+          "to": "inactive_lava_zone",
+          "via": "Mountains Corridor pit",
+          "x": 270,
+          "y": -909,
+          "z": 688,
+          "depth_m": 909
+        }
+      ],
+      "confidence": "map-listed access openings; deep-route details based on biome map guide"
+    },
+    {
+      "id": "deep_grand_reef",
+      "name": "Deep Grand Reef",
+      "depth_m": [
+        390,
+        640
+      ],
+      "access_points": [
         {
           "name": "Deep Grand Reef openings",
           "x": -840,
@@ -142,39 +186,16 @@
         }
       ],
       "surface_biomes": [
-        "Northern Blood Kelp Zone",
-        "Blood Kelp Trench",
-        "Mountains",
-        "Bulb Zone"
-      ],
-      "internal_subregions": [
-        "Bone Fields",
-        "Lost River Corridor",
-        "Ghost Canyon",
-        "Ghost Forest",
-        "Tree Cove",
-        "Junction",
-        "Mountains Corridor"
+        "Grand Reef"
       ],
       "connections": [
         {
-          "to": "inactive_lava_zone",
-          "via": "Tree Cove ILZ corridor",
-          "x": -1280,
-          "y": -970,
-          "z": 400,
-          "depth_m": 970
-        },
-        {
-          "to": "inactive_lava_zone",
-          "via": "Mountains Corridor pit",
-          "x": 270,
-          "y": -909,
-          "z": 688,
-          "depth_m": 909
+          "to": "lost_river",
+          "via": "connected deep cave system",
+          "coordinate": null
         }
       ],
-      "confidence": "map-listed access openings; deep-route details based on biome map guide"
+      "confidence": "seven opening coordinates from Crater Map; page guide lists Deep Grand Reef as connected to Lost River"
     },
     {
       "id": "inactive_lava_zone",

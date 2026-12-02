@@ -1,0 +1,59 @@
+# Subnautica — соседство биомов и высотные уровни
+
+## Система координат и высоты
+В игровых координатах Subnautica используется вертикальная координата Y: поверхность моря примерно Y=0; под водой Y отрицательный; над водой Y положительный. Для удобства глубина дна ниже записана положительным числом в метрах. Диапазон глубин дна биома — не то же самое, что высота грунта в каждой точке.
+
+Внешние карты используют немного разные методы измерения: диапазон появления объектов, диапазон дна, либо весь диапазон геометрии. Поэтому в таблице указывается источник диапазона, а значения нельзя смешивать в одну статистику.
+
+## Соседство основных биомов
+Направления приведены только там, где их можно уверенно прочитать из описания карты; «соприкасается» означает границу или непосредственный переход, а не просто близость.
+
+| Биом | Соседние биомы / границы | Высотный диапазон дна |
+|---|---|---:|
+| Safe Shallows | Kelp Forest, Grassy Plateaus, Mushroom Forest (локально), Crash Zone/Crater edge на внешних участках | 12–78 м (типичное дно, SN Database); карта биомов 0–80 м |
+| Kelp Forest | Safe Shallows, Grassy Plateaus, Mushroom Forest, Crag Field и другие внешние зоны в зависимости от сектора | 33–137 м (типичное дно) |
+| Grassy Plateaus | Safe Shallows, Kelp Forest, Sparse Reef, Mushroom Forest, Dunes, Blood Kelp Trench/другие глубокие края в отдельных секторах | 68–194 м (типичное дно) |
+| Northwestern Mushroom Forest | Kelp Forest, Grassy Plateaus, Blood Kelp/Underwater Islands в северо-западном секторе | 50–230 м (карта биомов) |
+| Northeastern Mushroom Forest | Mountains, Bulb Zone, Crash Zone и соседние северо-восточные области | 75–250 м (карта биомов) |
+| Bulb Zone | Northeastern Mushroom Forest, Crash Zone, Mountains, Crater Edge | 140–540 м (карта биомов) |
+| Crash Zone | Mountains/Bulb Zone на северных границах, Crag Field и Crash Zone Mesas на южных участках, Crater Edge снаружи | 36–512 м (типичное дно) |
+| Crash Zone Mesas | Южная часть Crash Zone, Crag Field и Dunes на соседних участках | 150–330 м (карта биомов) |
+| Dunes | Grassy Plateaus, Sparse Reef, Blood Kelp/Grand Reef и Crater Edge в разных секторах | 220–458 м (типичное дно); карта биомов 65–530 м |
+| Grand Reef | Sparse Reef, Sea Treader's Path, Crag Field и глубокие переходы к Deep Grand Reef | 224–484 м (типичное дно); карта биомов 90–620 м |
+| Sparse Reef | Safe Shallows/Grassy Plateaus на мелких краях, Dunes, Grand Reef и Blood Kelp Trench | 59–281 м (типичное дно) |
+| Sea Treader's Path | Grand Reef, Sparse Reef и Dunes/Crag Field по краям маршрута | 192–445 м (типичное дно) |
+| Mountains | Northeastern Mushroom Forest, Bulb Zone, Crash Zone, Underwater Islands и Crater Edge | 28–540 м (типичное дно) |
+| Underwater Islands | Mountains, Northern Blood Kelp Zone, Mushroom Forest/прочие северные глубокие зоны | 69–507 м (типичное дно) |
+| Northern Blood Kelp Zone | Northwestern Mushroom Forest, Underwater Islands, Mountains, Dunes | 170–620 м (карта биомов) |
+| Blood Kelp Trench | Grassy Plateaus/Sparse Reef у верхних краёв; глубокие переходы к Grand Reef и Lost River через отдельные входы | 100–675 м (карта биомов) |
+| Crag Field | Grand Reef, Crash Zone, Kelp Forest; Crater Edge к югу, двигатели Aurora к северу | 155–441 м (типичное дно) |
+| Deep Grand Reef | Под/у глубокого края Grand Reef; связь с пещерными областями | 426–576 м (типичное дно) |
+| Lost River | Входы из Blood Kelp, Grand Reef, Mountains и Bulb Zone/прочих глубинных областей; далее Inactive Lava Zone | 587–938 м (типичное дно); интерактивная карта 525–1065 м |
+| Inactive Lava Zone | Lost River сверху; Lava Lakes глубже | 1038–1306 м (типичное дно) |
+| Lava Lakes | Inactive Lava Zone выше; Primary Containment Facility как внутренняя структура | 1332–1464 м (типичное дно) |
+
+## Вертикальные уровни мира
+| Уровень | Примерный диапазон | Примеры |
+|---|---:|---|
+| Надводный | Y > 0 | Floating Island, Mountain Island |
+| Поверхностный шельф | 0–100 м | Safe Shallows, мелкие края Kelp Forest |
+| Средняя глубина | 100–300 м | Grassy Plateaus, Mushroom Forest, Sparse Reef, Jellyshroom Cave |
+| Глубокие биомы | 300–600 м | Bulb Zone, Dunes, Grand Reef, Blood Kelp, Underwater Islands |
+| Глубокие пещеры | 500–1000 м | Lost River, Deep Grand Reef |
+| Лавовый уровень | 960–1470 м | Inactive Lava Zone, Lava Lakes |
+| Внутренние сооружения | глубже основного дна | Primary Containment Facility; глубину комплекса хранить отдельно от биома |
+
+## Пещеры и вертикальные связи
+Пещера не является «соседним биомом» автоматически. Для неё фиксируется связь вида: входной биом → вход → сегмент пещеры → выход → следующий биом. Например, Lost River соединена с поверхностными глубокими биомами несколькими отдельными входами, а не одной общей границей.
+
+## Точность и ограничения
+- Диапазон дна — это диапазон значений, не высота всего объёма воды биома.
+- Перечень соседей для крупных биомов может отличаться по сектору карты; отдельные части одного биома имеют разные границы.
+- Стороны света нельзя автоматически переносить на все фрагменты разорванных биомов.
+- Для точной карты контактов нужны полигоны границ/координаты; пока список соседей — топологический справочник, не пиксельная GIS-карта.
+
+Источники:
+- https://www.subnauticadatabase.com/subnautica/biomes/
+- https://subnauticainteractivemap.com/biomes/
+- https://subnauticainteractivemap.com/map/
+- https://www.subnauticadatabase.com/subnautica/map/

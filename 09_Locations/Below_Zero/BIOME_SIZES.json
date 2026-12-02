@@ -11,109 +11,159 @@
       "name": "Arctic Kelp",
       "area_km2": 0.16,
       "area_type": "mapped_surface",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 62369,
+      "raster_cells": 9898,
+      "raster_area_km2": 0.158368
     },
     {
       "name": "Arctic Spires",
       "area_km2": 0.61,
       "area_type": "mapped_land",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 9276,
+      "raster_cells": 38344,
+      "raster_area_km2": 0.613504
     },
     {
       "name": "Crystal Caverns",
       "area_km2": null,
       "area_type": "underground_area_not_reported",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "baked_slots": 77022,
+      "raster_cells": null
     },
     {
       "name": "Delta Island",
       "area_km2": 0.05,
       "area_type": "mapped_land",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 203,
+      "raster_cells": 3099,
+      "raster_area_km2": 0.049584
     },
     {
       "name": "East Iceberg Zone",
       "area_km2": 0.4,
       "area_type": "mapped_surface",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 91965,
+      "raster_cells": 25069,
+      "raster_area_km2": 0.401104
     },
     {
       "name": "Fabricator Caverns",
       "area_km2": null,
       "area_type": "underground_area_not_reported",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "baked_slots": 27620,
+      "raster_cells": null
     },
     {
       "name": "Glacial Basin",
       "area_km2": 0.47,
       "area_type": "mapped_land",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 5113,
+      "raster_cells": 28084,
+      "raster_area_km2": 0.449344
     },
     {
       "name": "Glacial Bay",
       "area_km2": 0.12,
       "area_type": "mapped_surface",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 17263,
+      "raster_cells": 7454,
+      "raster_area_km2": 0.119264
     },
     {
       "name": "Glacial Pass",
       "area_km2": null,
       "area_type": "underground_area_not_reported",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "baked_slots": 7297,
+      "raster_cells": null
     },
     {
       "name": "Koppa Mining Site",
       "area_km2": null,
       "area_type": "underground_area_not_reported",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "baked_slots": 8852,
+      "raster_cells": null
     },
     {
       "name": "Lily Pads",
       "area_km2": 0.6,
       "area_type": "mapped_surface",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 187096,
+      "raster_cells": 37452,
+      "raster_area_km2": 0.599232
     },
     {
       "name": "Outpost Zero",
       "area_km2": 0.04,
       "area_type": "poi_region_not_biome",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 0,
+      "raster_cells": 2829,
+      "raster_area_km2": 0.045264
     },
     {
       "name": "Purple Vents",
       "area_km2": 0.25,
       "area_type": "mapped_surface",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 47373,
+      "raster_cells": 15805,
+      "raster_area_km2": 0.25288
     },
     {
       "name": "Sparse Arctic Zone",
       "area_km2": 0.29,
       "area_type": "mapped_surface",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 46236,
+      "raster_cells": 18082,
+      "raster_area_km2": 0.289312
     },
     {
       "name": "Thermal Spires",
       "area_km2": 0.29,
       "area_type": "mapped_surface",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 58905,
+      "raster_cells": 18377,
+      "raster_area_km2": 0.294032
     },
     {
       "name": "Tree Spires",
       "area_km2": 0.27,
       "area_type": "mapped_surface",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 105949,
+      "raster_cells": 17141,
+      "raster_area_km2": 0.274256
     },
     {
       "name": "Twisty Bridges",
       "area_km2": 0.27,
       "area_type": "mapped_surface",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 76217,
+      "raster_cells": 17139,
+      "raster_area_km2": 0.274224
     },
     {
       "name": "West Iceberg Zone",
       "area_km2": 0.25,
       "area_type": "mapped_surface",
-      "confidence": "community_game_data_estimate"
+      "confidence": "community_game_data_estimate",
+      "baked_slots": 51927,
+      "raster_cells": 15704,
+      "raster_area_km2": 0.251264
     },
     {
       "name": "World Edge",
@@ -269,5 +319,7 @@
         "raster_area_km2": 0.251264
       }
     ]
-  }
+  },
+  "source_version": "PinDrop biome table updated 2026-11-26; game data build 2025-08-12",
+  "measurement_note": "Published area and baked-slot counts are authoritative to this source's method. Raster class cell counts are separate; some cave areas have no 2D biome class."
 }

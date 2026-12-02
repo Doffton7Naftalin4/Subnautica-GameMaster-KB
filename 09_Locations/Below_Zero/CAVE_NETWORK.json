@@ -1,0 +1,341 @@
+{
+  "game": "Subnautica: Below Zero",
+  "coordinate_system": "Game X/Y/Z metres; Y positive above sea level, Y negative underwater. Depth_m = -Y only when Y<0.",
+  "source_refs": [
+    "https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates/",
+    "https://pindrop.gg/subnautica-below-zero/map/cave-entrances",
+    "https://pindrop.gg/subnautica-below-zero/biomes"
+  ],
+  "version_note": "Coordinate list source last updated 2023; PinDrop inventory uses game files build 2025-08-12 and reports 76 cave entrance markers. Treat the older coordinate list as partial and validate in-game.",
+  "cave_systems": [
+    {
+      "id": "glacial_basin_large_cave",
+      "name": "Glacial Basin Large Cave",
+      "entrances": [
+        [
+          -1236,
+          8,
+          -525
+        ],
+        [
+          -1440,
+          7,
+          -665
+        ]
+      ],
+      "surface_region": "Glacial Basin",
+      "connection_status": "entrance_points_known_routes_not_fully_mapped"
+    },
+    {
+      "id": "glacial_basin_dark_cave",
+      "name": "Glacial Basin Dark Cave",
+      "entrances": [
+        [
+          -1657,
+          67,
+          -761
+        ],
+        [
+          -1709,
+          29,
+          -822
+        ]
+      ],
+      "surface_region": "Glacial Basin",
+      "connection_status": "entrance_points_known_routes_not_fully_mapped"
+    },
+    {
+      "id": "twisty_bridges_caves",
+      "name": "Twisty Bridges Caves",
+      "entrances": [
+        [
+          -250,
+          -188,
+          -247
+        ],
+        [
+          -272,
+          -188,
+          -350
+        ],
+        [
+          -305,
+          -159,
+          -379
+        ],
+        [
+          -310,
+          -183,
+          -377
+        ],
+        [
+          -336,
+          -169,
+          -394
+        ],
+        [
+          -343,
+          -166,
+          -293
+        ],
+        [
+          -409,
+          -194,
+          -307
+        ]
+      ],
+      "surface_region": "Twisty Bridges",
+      "connection_status": "multiple_published_entrances; exact internal graph_unknown"
+    },
+    {
+      "id": "sanctuary_zero_caves",
+      "name": "Sanctuary Zero access caves",
+      "entrances": [
+        [
+          -380,
+          -181,
+          -412
+        ],
+        [
+          -414,
+          -182,
+          -365
+        ],
+        [
+          -450,
+          -192,
+          -342
+        ]
+      ],
+      "surface_region": "Twisty Bridges",
+      "connection_status": "entrance_points_known; internal route_not_surveyed"
+    },
+    {
+      "id": "arctic_kelp_caves",
+      "name": "Arctic Kelp Caves",
+      "entrances": [
+        [
+          -436,
+          -37,
+          20
+        ],
+        [
+          -472,
+          -59,
+          -215
+        ],
+        [
+          -486,
+          -43,
+          -55
+        ],
+        [
+          -577,
+          -43,
+          -112
+        ],
+        [
+          -586,
+          -54,
+          -172
+        ],
+        [
+          -588,
+          -39,
+          3
+        ],
+        [
+          -66,
+          -72,
+          -169
+        ],
+        [
+          1,
+          -57,
+          -145
+        ],
+        [
+          126,
+          -67,
+          -138
+        ],
+        [
+          136,
+          -67,
+          -157
+        ],
+        [
+          150,
+          -46,
+          -9
+        ],
+        [
+          154,
+          -67,
+          -145
+        ],
+        [
+          237,
+          -93,
+          -122
+        ],
+        [
+          29,
+          -56,
+          -105
+        ]
+      ],
+      "surface_region": "Arctic Kelp",
+      "connection_status": "multiple_published_entrances; cave clusters grouped in guide"
+    },
+    {
+      "id": "crystal_caverns",
+      "name": "Crystal Caverns",
+      "entrances": [
+        [
+          -62,
+          -380,
+          -996
+        ],
+        [
+          298,
+          -490,
+          -418
+        ],
+        [
+          -423,
+          -166,
+          -836
+        ],
+        [
+          -62,
+          -284,
+          -996
+        ],
+        [
+          293,
+          -163,
+          -504
+        ]
+      ],
+      "surface_regions": [
+        "Tree Spires",
+        "Purple Vents",
+        "unknown_for_other_points"
+      ],
+      "connection_status": "published route points; exact cave mesh_not_surveyed"
+    },
+    {
+      "id": "deep_twisty_bridges",
+      "name": "Deep Twisty Bridges",
+      "entrances": [
+        [
+          -388,
+          -198,
+          -348
+        ],
+        [
+          -348,
+          -197,
+          -351
+        ],
+        [
+          -300,
+          -204,
+          -328
+        ]
+      ],
+      "surface_region": "Twisty Bridges",
+      "connection_status": "published transition points; long trench marker groups multiple openings"
+    },
+    {
+      "id": "glacial_connection",
+      "name": "Glacial Connection",
+      "entrances": [
+        [
+          -1399,
+          10,
+          -911
+        ],
+        [
+          -1025,
+          -159,
+          -782
+        ]
+      ],
+      "surface_region": "Glacial Basin / Glacier",
+      "connection_status": "exit pool and cave entrance known"
+    },
+    {
+      "id": "ice_sheet",
+      "name": "Ice Sheet passages",
+      "entrances": [
+        [
+          -762,
+          11,
+          -195
+        ],
+        [
+          -710,
+          4,
+          -161
+        ],
+        [
+          -620,
+          4,
+          -109
+        ]
+      ],
+      "surface_region": "unknown",
+      "connection_status": "published entrance markers; destination labels not sufficiently detailed"
+    },
+    {
+      "id": "outpost_zero_tunnel",
+      "name": "Outpost Zero tunnel",
+      "entrances": [
+        [
+          -257,
+          -4,
+          141
+        ]
+      ],
+      "surface_region": "Outpost Zero",
+      "connection_status": "one endpoint only; opposite endpoint not in source table"
+    },
+    {
+      "id": "koppa_mining_site",
+      "name": "Koppa Mining Site entrance",
+      "entrances": [
+        [
+          -381,
+          -95,
+          -818
+        ]
+      ],
+      "surface_region": "unknown",
+      "connection_status": "entrance point known; surface biome assignment not confirmed"
+    }
+  ],
+  "architect_access_points": [
+    {
+      "name": "Sanctuary Zero entrance",
+      "x": -634,
+      "y": -194,
+      "z": -413,
+      "source": "Dexerto Architect Bases list"
+    },
+    {
+      "name": "Sanctuary Zero cave entrance",
+      "x": -551,
+      "y": -199,
+      "z": -488,
+      "source": "Dexerto Architect Bases list"
+    }
+  ],
+  "notes": [
+    "A coordinate list of an entrance does not describe the full cave path or prove that two points belong to the same traversable passage.",
+    "Some guide labels explicitly group two or three nearby entrances into one coordinate row. Grouped markers are not individual measured openings.",
+    "Do not infer biome boundary polygons from cave entrance locations.",
+    "PinDrop's newer inventory reports 76 entrance markers; the older coordinate guide contributes only a partial subset."
+  ]
+}

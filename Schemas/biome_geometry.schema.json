@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Doffton7Naftalin4/Subnautica-GameMaster-KB/blob/main/Schemas/biome_geometry.schema.json",
+  "title": "Biome geometry record",
+  "type": "object",
+  "required": [
+    "game",
+    "biome_id",
+    "name",
+    "geometry_status",
+    "coordinate_system",
+    "sources"
+  ],
+  "properties": {
+    "game": {
+      "type": "string"
+    },
+    "biome_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "area_km2": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "length_east_west_m": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "width_north_south_m": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "bounding_box_xz_m": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "min_x",
+            "max_x",
+            "min_z",
+            "max_z"
+          ],
+          "properties": {
+            "min_x": {
+              "type": "number"
+            },
+            "max_x": {
+              "type": "number"
+            },
+            "min_z": {
+              "type": "number"
+            },
+            "max_z": {
+              "type": "number"
+            }
+          }
+        }
+      ]
+    },
+    "depth_range_m": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "min",
+            "max",
+            "metric"
+          ],
+          "properties": {
+            "min": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            },
+            "metric": {
+              "enum": [
+                "seafloor_depth",
+                "baked_slot_height",
+                "cave_depth",
+                "water_column_depth"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "elevation_range_m": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "min",
+            "max",
+            "datum"
+          ],
+          "properties": {
+            "min": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            },
+            "datum": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "geometry_status": {
+      "enum": [
+        "measured_polygon",
+        "measured_raster",
+        "published_bbox",
+        "area_only",
+        "approximate",
+        "unknown"
+      ]
+    },
+    "coordinate_system": {
+      "type": "object",
+      "required": [
+        "x_axis",
+        "vertical_axis",
+        "z_axis",
+        "units"
+      ],
+      "properties": {
+        "x_axis": {
+          "type": "string"
+        },
+        "vertical_axis": {
+          "type": "string"
+        },
+        "z_axis": {
+          "type": "string"
+        },
+        "units": {
+          "const": "metres"
+        },
+        "vertical_datum": {
+          "type": "string"
+        }
+      }
+    },
+    "neighbours": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "biome_id",
+          "relation",
+          "confidence"
+        ],
+        "properties": {
+          "biome_id": {
+            "type": "string"
+          },
+          "relation": {
+            "enum": [
+              "shared_surface_boundary",
+              "diagonal_contact",
+              "cave_connection",
+              "vertical_overlap",
+              "nearby_only",
+              "unknown"
+            ]
+          },
+          "confidence": {
+            "enum": [
+              "verified_raster",
+              "verified_game_file",
+              "published_map",
+              "approximate",
+              "unverified"
+            ]
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

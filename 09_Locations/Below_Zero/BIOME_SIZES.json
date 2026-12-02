@@ -121,5 +121,153 @@
       "area_type": "mapped_void_region",
       "confidence": "community_game_data_estimate"
     }
-  ]
+  ],
+  "map_raster": {
+    "grid_width_cells": 1024,
+    "grid_height_cells": 1024,
+    "cell_size_m": 4,
+    "cell_area_m2": 16,
+    "formula": "map_cells * 16 / 1,000,000 = raster footprint km²",
+    "note": "These are exact pixel-count areas of the 2D biome-map classes, not the same metric as the page-level baked-slot area above. Zero means no raster cells in that class; named subregions may still exist in spawner tables or 3D cave data.",
+    "classes": [
+      {
+        "class_id": "eastarctic",
+        "name": "East Iceberg Zone",
+        "map_cells": 25069,
+        "raster_area_km2": 0.401104
+      },
+      {
+        "class_id": "deepArctic",
+        "name": "Deep Arctic",
+        "map_cells": 0,
+        "raster_area_km2": 0
+      },
+      {
+        "class_id": "sparseArctic",
+        "name": "Sparse Arctic Zone",
+        "map_cells": 18082,
+        "raster_area_km2": 0.289312
+      },
+      {
+        "class_id": "arcticKelp",
+        "name": "Arctic Kelp",
+        "map_cells": 9898,
+        "raster_area_km2": 0.158368
+      },
+      {
+        "class_id": "arctic2",
+        "name": "Arctic (class 2)",
+        "map_cells": 0,
+        "raster_area_km2": 0
+      },
+      {
+        "class_id": "glacialBasin",
+        "name": "Glacial Basin",
+        "map_cells": 28084,
+        "raster_area_km2": 0.449344
+      },
+      {
+        "class_id": "twistyBridges",
+        "name": "Twisty Bridges deep class",
+        "map_cells": 0,
+        "raster_area_km2": 0
+      },
+      {
+        "class_id": "twistyBridges_Shallow",
+        "name": "Shallow Twisty Bridges",
+        "map_cells": 17139,
+        "raster_area_km2": 0.274224
+      },
+      {
+        "class_id": "glacier",
+        "name": "Glacier",
+        "map_cells": 0,
+        "raster_area_km2": 0
+      },
+      {
+        "class_id": "lilyPads",
+        "name": "Lily Pads",
+        "map_cells": 37452,
+        "raster_area_km2": 0.599232
+      },
+      {
+        "class_id": "thermalSpires",
+        "name": "Thermal Spires",
+        "map_cells": 18377,
+        "raster_area_km2": 0.294032
+      },
+      {
+        "class_id": "treeSpires",
+        "name": "Tree Spires",
+        "map_cells": 17141,
+        "raster_area_km2": 0.274256
+      },
+      {
+        "class_id": "rocketArea",
+        "name": "Delta Island",
+        "map_cells": 3099,
+        "raster_area_km2": 0.049584
+      },
+      {
+        "class_id": "purpleVents",
+        "name": "Purple Vents",
+        "map_cells": 15805,
+        "raster_area_km2": 0.25288
+      },
+      {
+        "class_id": "hoverZone3",
+        "name": "Hover Zone 3",
+        "map_cells": 0,
+        "raster_area_km2": 0
+      },
+      {
+        "class_id": "startZone",
+        "name": "Outpost Zero",
+        "map_cells": 2829,
+        "raster_area_km2": 0.045264
+      },
+      {
+        "class_id": "tundraVoid",
+        "name": "Tundra void",
+        "map_cells": 471583,
+        "raster_area_km2": 7.545328
+      },
+      {
+        "class_id": "waterVoid",
+        "name": "The Void",
+        "map_cells": 287359,
+        "raster_area_km2": 4.597744
+      },
+      {
+        "class_id": "arcticSpires",
+        "name": "Arctic Spires",
+        "map_cells": 38344,
+        "raster_area_km2": 0.613504
+      },
+      {
+        "class_id": "worldEdge",
+        "name": "World Edge",
+        "map_cells": 33694,
+        "raster_area_km2": 0.539104
+      },
+      {
+        "class_id": "glacialBay",
+        "name": "Glacial Bay",
+        "map_cells": 7454,
+        "raster_area_km2": 0.119264
+      },
+      {
+        "class_id": "glacialBasin_Underwater",
+        "name": "Glacial Basin underwater",
+        "map_cells": 1463,
+        "raster_area_km2": 0.023408
+      },
+      {
+        "class_id": "westArctic",
+        "name": "West Iceberg Zone",
+        "map_cells": 15704,
+        "raster_area_km2": 0.251264
+      }
+    ]
+  }
 }

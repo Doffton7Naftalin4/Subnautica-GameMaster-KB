@@ -191,5 +191,50 @@
     "Do not interpret positive height values as depth.",
     "Some areas (Crystal Caverns, Fabricator Caverns, Glacial Pass, Koppa Mining Site) have no independent 2D biome-map class and therefore no raster area.",
     "The game has multiple overlapping vertical layers; a biome can span a wide depth range while occupying a smaller horizontal footprint."
-  ]
+  ],
+  "total_baked_slots": 921892,
+  "named_area_baked_slots": 880683,
+  "unpaged_area_slots": [
+    {
+      "name": "WorldEdge",
+      "baked_slots": 14080
+    },
+    {
+      "name": "MargArea",
+      "baked_slots": 9627
+    },
+    {
+      "name": "IceSheet",
+      "baked_slots": 7128
+    },
+    {
+      "name": "Arctic",
+      "baked_slots": 3998
+    },
+    {
+      "name": "ArcticCaldera",
+      "baked_slots": 3844
+    },
+    {
+      "name": "MethaneIceCave",
+      "baked_slots": 2409
+    },
+    {
+      "name": "Glacier_Generic",
+      "baked_slots": 65
+    },
+    {
+      "name": "DeepArctic",
+      "baked_slots": 33
+    },
+    {
+      "name": "HotSprings",
+      "baked_slots": 25
+    }
+  ],
+  "unpaged_area_baked_slots": 41209,
+  "validation": {
+    "named_plus_unpaged_equals_total": true,
+    "calculated_total": 921892
+  }
 }

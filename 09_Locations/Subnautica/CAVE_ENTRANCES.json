@@ -1,7 +1,7 @@
 {
   "game": "Subnautica",
   "dataset": "Cave and underground entrance points",
-  "count": 63,
+  "count": 59,
   "coordinate_fields": [
     "x",
     "y",
@@ -773,5 +773,12 @@
       "source_url": "https://subnauticainteractivemap.com/biomes/grassy-plateaus/"
     }
   ],
-  "note_added": "Four Jellyshroom Cave entrances are listed as landmarks on the Grassy Plateaus page, not in the 59-entry cave category page; they are added separately to avoid silently omitting this well-known four-entrance cave system."
+  "note_added": "Four Jellyshroom Cave entrances are listed as landmarks on the Grassy Plateaus page, not in the 59-entry cave category page; they are added separately to avoid silently omitting this well-known four-entrance cave system.",
+  "dataset_scope": "Legacy named entrance list from SubnauticaInteractiveMap; not the newer complete terrain-decoded set of 271 sea-cave openings.",
+  "complete_inventory_available_elsewhere": "CAVE_ENTRANCES_TERRAIN_DECODE.json",
+  "notes": [
+    "This file is a 59-row coordinate list from SubnauticaInteractiveMap.",
+    "A newer terrain-decoded inventory reports 271 cave-to-sea openings, including opening size and cave reach/depth. See CAVE_ENTRANCES_TERRAIN_DECODE.json.",
+    "Do not treat these 59 named entrances as the complete cave entrance inventory or add them to the 271 count without deduplication."
+  ]
 }

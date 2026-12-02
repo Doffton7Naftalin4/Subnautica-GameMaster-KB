@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""Extract exact 2D biome statistics from Subnautica biomeMap.bin.
+
+The game raster is a row-major 1024x1024 byte grid in the documented format.
+Each cell represents a square of --cell-size metres (4 m for Subnautica/BZ).
+This script computes cell areas, X/Z grid bounds, 4-neighbour perimeter,
+connected components and shared-edge adjacency. It does NOT guess the mapping
+between raster pixels and world X/Z; pass origin and axis signs after calibration.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+from collections import defaultdict, deque
+from pathlib import Path
+
+DEFAULT_SIZE = 1024
+
+
+def read_labels(path: Path | None) -> dict[int, str]:
+    if path is None:
+        return {}
+    labels: dict[int, str] = {}
+    with path.open("r", encoding="utf-8-sig", newline="") as handle:
+        rows = list(csv.reader(handle))
+    for row in rows:
+        if len(row) < 2:
+            continue
+        a, b = row[0].strip(), row[1].strip()
+        try:
+            code = int(a, 0)
+            name = b
+        except ValueError:
+            try:
+                code = int(b, 0)
+                name = a
+            except ValueError:
+                continue
+        if name:
+            labels[code] = name
+    return labels
+
+
+def world_bounds(min_col: int, max_col: int, min_row: int, max_row: int,
+                 cell: float, origin_x: float, origin_z: float,
+                 x_sign: int, z_sign: int) -> dict:
+    # origin_x/origin_z denote the centre of raster cell (row=0, col=0).
+    xs = [origin_x + x_sign * col * cell for col in (min_col, max_col)]
+    zs = [origin_z + z_sign * row * cell for row in (min_row, max_row)]
+    return {
+        "min_x": min(xs) - cell / 2,
+        "max_x": max(xs) + cell / 2,
+        "min_z": min(zs) - cell / 2,
+        "max_z": max(zs) + cell / 2,
+    }
+
+
+def extract(data: bytes, width: int, height: int, cell: float,
+            labels: dict[int, str], origin_x: float | None,
+            origin_z: float | None, x_sign: int, z_sign: int) -> dict:
+    if len(data) != width * height:
+        raise ValueError(f"Expected {width * height} bytes, got {len(data)}")
+    grid = data
+    counts = defaultdict(int)
+    bounds = {}
+    perimeter = defaultdict(int)
+    adjacency = defaultdict(int)
+
+    def at(x: int, z: int) -> int | None:
+        if x < 0 or x >= width or z < 0 or z >= height:
+            return None
+        return grid[z * width + x]
+
+    for z in range(height):
+        for x in range(width):
+            code = grid[z * width + x]
+            counts[code] += 1
+            if code not in bounds:
+                bounds[code] = [x, x, z, z]
+            else:
+                b = bounds[code]
+                b[0] = min(b[0], x)
+                b[1] = max(b[1], x)
+                b[2] = min(b[2], z)
+                b[3] = max(b[3], z)
+            for nx, nz in ((x - 1, z), (x + 1, z), (x, z - 1), (x, z + 1)):
+                other = at(nx, nz)
+                if other != code:
+                    perimeter[code] += 1
+                    if other is not None and (x < nx or z < nz):
+                        pair = tuple(sorted((code, other)))
+                        adjacency[pair] += 1
+
+    # Four-connected components, independently per class.
+    seen = bytearray(width * height)
+    components = defaultdict(list)
+    for start in range(width * height):
+        code = grid[start]
+        if seen[start]:
+            continue
+        q = deque([start])
+        seen[start] = 1
+        pixels = 0
+        min_x = max_x = start % width
+        min_z = max_z = start // width
+        while q:
+            pos = q.popleft()
+            x, z = pos % width, pos // width
+            pixels += 1
+            min_x, max_x = min(min_x, x), max(max_x, x)
+            min_z, max_z = min(min_z, z), max(max_z, z)
+            for nx, nz in ((x - 1, z), (x + 1, z), (x, z - 1), (x, z + 1)):
+                if 0 <= nx < width and 0 <= nz < height:
+                    ni = nz * width + nx
+                    if not seen[ni] and grid[ni] == code:
+                        seen[ni] = 1
+                        q.append(ni)
+        components[code].append({
+            "cell_count": pixels,
+            "area_m2": pixels * cell * cell,
+            "bounds_grid_cells_inclusive": {
+                "min_col": min_x, "max_col": max_x,
+                "min_row": min_z, "max_row": max_z
+            },
+            "length_grid_m": (max_x - min_x + 1) * cell,
+            "width_grid_m": (max_z - min_z + 1) * cell
+        })
+
+    classes = []
+    for code in sorted(counts):
+        b = bounds[code]
+        item = {
+            "code": code,
+            "name": labels.get(code, f"UNKNOWN_CODE_{code}"),
+            "cell_count": counts[code],
+            "area_m2": counts[code] * cell * cell,
+            "area_km2": counts[code] * cell * cell / 1_000_000,
+            "perimeter_m": perimeter[code] * cell,
+            "component_count_4_connected": len(components[code]),
+            "bounds_grid_cells_inclusive": {
+                "min_col": b[0], "max_col": b[1],
+                "min_row": b[2], "max_row": b[3]
+            },
+            "length_grid_m": (b[1] - b[0] + 1) * cell,
+            "width_grid_m": (b[3] - b[2] + 1) * cell,
+            "components": components[code]
+        }
+        if origin_x is not None and origin_z is not None:
+            item["bounds_world_xz_m"] = world_bounds(
+                b[0], b[1], b[2], b[3], cell,
+                origin_x, origin_z, x_sign, z_sign
+            )
+            for component in item["components"]:
+                cb = component["bounds_grid_cells_inclusive"]
+                component["bounds_world_xz_m"] = world_bounds(
+                    cb["min_col"], cb["max_col"], cb["min_row"], cb["max_row"],
+                    cell, origin_x, origin_z, x_sign, z_sign
+                )
+        classes.append(item)
+
+    edges = [{
+        "code_a": a, "name_a": labels.get(a, f"UNKNOWN_CODE_{a}"),
+        "code_b": b, "name_b": labels.get(b, f"UNKNOWN_CODE_{b}"),
+        "shared_edge_count_cells": n,
+        "shared_boundary_m": n * cell,
+        "connectivity": "4-neighbour_shared_side"
+    } for (a, b), n in sorted(adjacency.items())]
+
+    return {
+        "format": "Subnautica biomeMap byte raster",
+        "grid": {"width_cells": width, "height_cells": height,
+                 "cell_size_m": cell, "row_major": True},
+        "world_transform": None if origin_x is None or origin_z is None else {
+            "origin_cell_0_0_center_x_m": origin_x,
+            "origin_cell_0_0_center_z_m": origin_z,
+            "x_sign": x_sign, "z_sign": z_sign
+        },
+        "method": {
+            "area": "cell_count * cell_size_m^2",
+            "perimeter": "count of cell sides bordering a different code or raster edge * cell_size_m",
+            "length_width": "axis-aligned bounding rectangle of raster cells; not the length of a winding centreline",
+            "components": "four-neighbour connected components",
+            "adjacency": "shared cell sides; diagonal-only contact is not adjacency"
+        },
+        "classes": classes,
+        "adjacency": edges,
+        "warnings": [
+            "Calibrate raster pixel origin and axis directions against at least three known in-game coordinates before using world bounds.",
+            "A 2D biome raster cannot represent vertical cave passages or overlapping biomes at different heights.",
+            "Class codes with zero cells will not appear in the raster output; merge separate spawner/3D-area metadata afterward.",
+            "The perimeter includes the outer raster edge. Clip or separately flag map-edge contact if measuring only internal biome boundaries."
+        ]
+    }
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("biome_map", type=Path, help="Path to biomeMap.bin")
+    p.add_argument("--labels", type=Path, help="Optional biomes.csv (code,name or name,code)")
+    p.add_argument("--output", type=Path, default=Path("biome_raster_analysis.json"))
+    p.add_argument("--width", type=int, default=DEFAULT_SIZE)
+    p.add_argument("--height", type=int, default=DEFAULT_SIZE)
+    p.add_argument("--cell-size", type=float, default=4.0)
+    p.add_argument("--origin-x", type=float, help="World X at centre of raster cell (0,0)")
+    p.add_argument("--origin-z", type=float, help="World Z at centre of raster cell (0,0)")
+    p.add_argument("--x-sign", type=int, choices=(-1, 1), default=1)
+    p.add_argument("--z-sign", type=int, choices=(-1, 1), default=1)
+    args = p.parse_args()
+    if (args.origin_x is None) != (args.origin_z is None):
+        p.error("--origin-x and --origin-z must be supplied together")
+    result = extract(
+        args.biome_map.read_bytes(), args.width, args.height, args.cell_size,
+        read_labels(args.labels), args.origin_x, args.origin_z,
+        args.x_sign, args.z_sign
+    )
+    args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n",
+                           encoding="utf-8")
+    print(f"Wrote {args.output}: {len(result['classes'])} classes, "
+          f"{len(result['adjacency'])} shared-boundary pairs")
+
+
+if __name__ == "__main__":
+    main()

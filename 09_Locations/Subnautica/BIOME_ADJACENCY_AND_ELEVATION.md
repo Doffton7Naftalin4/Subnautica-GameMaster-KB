@@ -57,3 +57,34 @@
 - https://subnauticainteractivemap.com/biomes/
 - https://subnauticainteractivemap.com/map/
 - https://www.subnauticadatabase.com/subnautica/map/
+
+
+## Площадь биомов (горизонтальная проекция)
+
+Значения ниже — площадь на карте в км², а не длина × ширина и не объём воды. Это оценки по данным карт/игровых данных сообщества. Для разорванных биомов площадь может быть суммой отдельных участков. Неизвестное значение не заменять нулём.
+
+| Биом | Площадь |
+|---|---:|
+| Safe Shallows | 0,37 км² |
+| Mountains | 1,18 км² |
+| Kelp Forest | 0,52 км² |
+| Crash Zone | 2,19 км² |
+| Sparse Reef | 0,31 км² |
+| Grassy Plateaus | 0,74 км² |
+| Underwater Islands | 0,37 км² |
+| Mushroom Forest (оба участка вместе) | 0,68 км² |
+| Crag Field | 0,54 км² |
+| Bulb Zone | 0,60 км² |
+| Sea Treader Path | 0,42 км² |
+| Blood Kelp Zone (северный и южный участки вместе) | 0,69 км² |
+| Dunes | 1,29 км² |
+| Grand Reef | 1,13 км² |
+| Crater Edge / Void (область карты) | 5,75 км² |
+| Jellyshroom Caves (площадь пола) | 0,20 км² |
+| Lost River (площадь пола) | 1,11 км² |
+| Inactive Lava Zone (площадь пола) | 0,77 км² |
+| Lava Lakes (площадь пола) | 0,49 км² |
+
+Для Aurora, Floating Islands, Deep Grand Reef, Deep Sparse Reef и Primary Containment Facility отдельная сопоставимая площадь в используемом источнике не опубликована; поле оставлено неизвестным. Подробные машинные записи: [BIOME_SIZES.json](BIOME_SIZES.json).
+
+Источник площадей: https://www.subnauticadatabase.com/subnautica/biomes/ и https://wikily.gg/subnautica/biomes/ (проверено 2026-12-02).

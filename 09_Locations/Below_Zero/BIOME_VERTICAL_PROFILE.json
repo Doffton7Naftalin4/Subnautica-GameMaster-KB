@@ -1,0 +1,195 @@
+{
+  "game": "Subnautica: Below Zero",
+  "source": "https://pindrop.gg/subnautica-below-zero/biomes",
+  "source_version": "Updated 2026-11-26; game data build 2025-08-12",
+  "depth_method": "Depth values are min/max heights of baked terrain slots for each named area. Values below sea level are positive depth; values prefixed + are above sea level (height), not underwater depth.",
+  "areas": [
+    {
+      "name": "Arctic Kelp",
+      "vertical_min_m": 5,
+      "vertical_max_m": 242,
+      "min_interpretation": "depth_below_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 62369,
+      "map_area_km2": 0.16,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Arctic Spires",
+      "vertical_min_m": -93,
+      "vertical_max_m": -16,
+      "min_interpretation": "height_above_sea_level",
+      "max_interpretation": "height_above_sea_level",
+      "baked_slots": 9276,
+      "map_area_km2": 0.61,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Crystal Caverns",
+      "vertical_min_m": 148,
+      "vertical_max_m": 842,
+      "min_interpretation": "depth_below_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 77022,
+      "map_area_km2": null,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Delta Island",
+      "vertical_min_m": -59,
+      "vertical_max_m": 166,
+      "min_interpretation": "height_above_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 203,
+      "map_area_km2": 0.05,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "East Iceberg Zone",
+      "vertical_min_m": -67,
+      "vertical_max_m": 348,
+      "min_interpretation": "height_above_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 91965,
+      "map_area_km2": 0.4,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Fabricator Caverns",
+      "vertical_min_m": 637,
+      "vertical_max_m": 1119,
+      "min_interpretation": "depth_below_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 27620,
+      "map_area_km2": null,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Glacial Basin",
+      "vertical_min_m": -68,
+      "vertical_max_m": 209,
+      "min_interpretation": "height_above_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 5113,
+      "map_area_km2": 0.47,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Glacial Bay",
+      "vertical_min_m": -64,
+      "vertical_max_m": 134,
+      "min_interpretation": "height_above_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 17263,
+      "map_area_km2": 0.12,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Glacial Pass",
+      "vertical_min_m": 59,
+      "vertical_max_m": 233,
+      "min_interpretation": "depth_below_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 7297,
+      "map_area_km2": null,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Koppa Mining Site",
+      "vertical_min_m": 98,
+      "vertical_max_m": 328,
+      "min_interpretation": "depth_below_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 8852,
+      "map_area_km2": null,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Lily Pads",
+      "vertical_min_m": 0,
+      "vertical_max_m": 692,
+      "min_interpretation": "depth_below_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 187096,
+      "map_area_km2": 0.6,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Outpost Zero",
+      "vertical_min_m": null,
+      "vertical_max_m": null,
+      "min_interpretation": "not_reported",
+      "max_interpretation": "not_reported",
+      "baked_slots": 0,
+      "map_area_km2": 0.04,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Purple Vents",
+      "vertical_min_m": -8,
+      "vertical_max_m": 638,
+      "min_interpretation": "height_above_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 47373,
+      "map_area_km2": 0.25,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Sparse Arctic Zone",
+      "vertical_min_m": -43,
+      "vertical_max_m": 286,
+      "min_interpretation": "height_above_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 46236,
+      "map_area_km2": 0.29,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Thermal Spires",
+      "vertical_min_m": -17,
+      "vertical_max_m": 505,
+      "min_interpretation": "height_above_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 58905,
+      "map_area_km2": 0.29,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Tree Spires",
+      "vertical_min_m": 0,
+      "vertical_max_m": 593,
+      "min_interpretation": "depth_below_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 105949,
+      "map_area_km2": 0.27,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "Twisty Bridges",
+      "vertical_min_m": -5,
+      "vertical_max_m": 393,
+      "min_interpretation": "height_above_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 76217,
+      "map_area_km2": 0.27,
+      "confidence": "source_reported"
+    },
+    {
+      "name": "West Iceberg Zone",
+      "vertical_min_m": -66,
+      "vertical_max_m": 282,
+      "min_interpretation": "height_above_sea_level",
+      "max_interpretation": "depth_below_sea_level",
+      "baked_slots": 51927,
+      "map_area_km2": 0.25,
+      "confidence": "source_reported"
+    }
+  ],
+  "class_map_note": "The 23 class map raster has its own class cell counts; this list of 18 named areas is not one-to-one with raster classes. Several named caves are assigned via baked slots, not the flat 2D biome grid.",
+  "source_method": "Area depth is derived from baked-slot heights (min, 5th percentile, median, 95th percentile, max); this file stores only min/max because the public table exposes those two endpoints in the text view.",
+  "caveats": [
+    "Do not interpret positive height values as depth.",
+    "Some areas (Crystal Caverns, Fabricator Caverns, Glacial Pass, Koppa Mining Site) have no independent 2D biome-map class and therefore no raster area.",
+    "The game has multiple overlapping vertical layers; a biome can span a wide depth range while occupying a smaller horizontal footprint."
+  ]
+}

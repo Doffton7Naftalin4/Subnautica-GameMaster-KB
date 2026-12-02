@@ -2,6 +2,7 @@
 
 **Status:** initial evidence-based audit; not exhaustive page-by-page review.  
 **Source bundle:** `11_Gameplay_Examples/ALL_CONVERSATIONS.txt` (8 source documents; 1,436,926 extracted characters; 34,802 lines).  
+**Confirmed chronological order:** `Claude.pdf` → `Claude 1.pdf` → `Claude 2.pdf` → `Claude 3.pdf` → `Claude 4.pdf` → `Claude 5.pdf` → `Claude 6.pdf`. The seven PDFs are successive snapshots/continuations of the same evolving conversation, not seven independent playthroughs. The DOCX is a separate save/rule reference.  
 **Method:** inspect the extracted transcript source-by-source, distinguish user corrections from assistant narration, and record only failures directly visible in the text. Line numbers below are 1-based within each source section in `ALL_CONVERSATIONS.txt`, not PDF page numbers.
 
 ## Executive summary
@@ -14,7 +15,7 @@ The first pass confirms recurring failures in five areas:
 4. **Unsupported mechanics and numeric assumptions:** invented bottle volume, energy rates, recipes, and resource requirements are presented as operational values.
 5. **Causal / physical errors:** a substance is narrated as adhering to equipment underwater despite the established wash-away behavior.
 
-The same correction passages appear in both `Claude 5.pdf` and `Claude 6.pdf`; treat them as overlapping/repeated evidence, not two independent incidents.
+`Claude 6.pdf` is the latest continuation in the ordered sequence. Some passages overlap with `Claude 5.pdf`; matching text must be deduplicated as evidence, while genuinely new events or renewed mistakes in the continuation must remain separate.
 
 ## Confirmed incidents
 
@@ -188,6 +189,6 @@ The transcripts contain many “my mistake / rollback” passages. A rollback is
 ## Audit limitations and next pass
 
 - The line references are extracted-text line numbers, not PDF page numbers; PDF page mapping must be added in a later pass if required.
-- Claude 5.pdf and Claude 6.pdf contain overlapping repeated passages. Their repeated corrections were counted as one incident where the passage is identical.
+- The PDFs are ordered snapshots of one continuing conversation. Claude 5.pdf and Claude 6.pdf contain some overlapping passages; identical text is deduplicated, but the later continuation must still be checked for new events and repeated failures after corrections.
 - This is an initial confirmed-findings pass, not an exhaustive audit of every turn. In particular, movement/depth/time/oxygen/hunger/hydration progression still needs a dedicated pass through all seven transcripts.
 - The save-state DOCX is a rule/state reference, not evidence that every event in the transcripts happened exactly as summarized. Where it conflicts with a transcript, retain provenance and ask for resolution rather than silently merging.

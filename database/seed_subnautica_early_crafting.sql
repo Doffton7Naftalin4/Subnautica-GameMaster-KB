@@ -22,7 +22,7 @@ UNION ALL SELECT 'resource','Медная руда','Copper Ore','Сырьё д�
 UNION ALL SELECT 'resource','Кислотный гриб','Acid Mushroom','Фиолетовый гриб для батарей.','Подбирается вручную; при разрезании ножом выделяет кислоту и может повредить игрока и объекты.'
 UNION ALL SELECT 'resource','Семена лианы','Creepvine Seed Cluster','Жёлтые семенные гроздья лианы.','Собираются с лиан в Лесу водорослей; перерабатываются в силиконовую резину и смазку.'
 UNION ALL SELECT 'item','Силиконовая резина','Silicone Rubber','Эластичный материал из семян лианы.','Изготавливается в Изготовителе из одной грозди семян; выход — две единицы.'
-UNION ALL SELECT 'resource','Кварцевое стекло','Glass','Стекло из кварца.','Базовый материал, изготовляемый из двух единиц кварца.'
+UNION ALL SELECT 'resource','Стекло','Glass','Стекло из кварца.','Базовый материал, изготовляемый из двух единиц кварца.'
 UNION ALL SELECT 'item','Батарея','Battery','Источник энергии для инструментов.','Изготавливается из двух кислотных грибов и одной медной руды; расходуется при работе совместимых инструментов.')
 ) v ON 1=1
 WHERE g.code='SN';
@@ -42,6 +42,8 @@ SELECT id,'item','Ласты','Fins','Снаряжение для ускорен
 INSERT OR IGNORE INTO entities(game_id,entity_type,canonical_name,name_en,short_description,confidence,verified)
 SELECT id,'recipe','Рецепт: силиконовая резина','Recipe: Silicone Rubber','Одна гроздь семян даёт две единицы резины.','probable',0 FROM games WHERE code='SN';
 INSERT OR IGNORE INTO entities(game_id,entity_type,canonical_name,name_en,short_description,confidence,verified)
+SELECT id,'recipe','Рецепт: стекло','Recipe: Glass','Два кварца дают одно стекло.','probable',0 FROM games WHERE code='SN';
+INSERT OR IGNORE INTO entities(game_id,entity_type,canonical_name,name_en,short_description,confidence,verified)
 SELECT id,'recipe','Рецепт: батарея','Recipe: Battery','Два кислотных гриба и медная руда.','probable',0 FROM games WHERE code='SN';
 INSERT OR IGNORE INTO entities(game_id,entity_type,canonical_name,name_en,short_description,confidence,verified)
 SELECT id,'recipe','Рецепт: сканер','Recipe: Scanner','Батарея и титан.','probable',0 FROM games WHERE code='SN';
@@ -55,6 +57,9 @@ INSERT OR IGNORE INTO entities(game_id,entity_type,canonical_name,name_en,short_
 SELECT id,'recipe','Рецепт: ласты','Recipe: Fins','Две единицы силиконовой резины.','probable',0 FROM games WHERE code='SN';
 
 -- Item properties.
+INSERT OR IGNORE INTO item_details(entity_id,category,obtained_by,uses)
+SELECT id,'resource','Сбор на морском дне','Изготовление стекла'
+FROM entities WHERE game_id=(SELECT id FROM games WHERE code='SN') AND canonical_name='Кварц';
 INSERT OR IGNORE INTO item_details(entity_id,category,charge_behavior,obtained_by,uses)
 SELECT id,'resource',NULL,'Известняковые обломки; металлический лом','Изготовление инструментов, оборудования и построек'
 FROM entities WHERE game_id=(SELECT id FROM games WHERE code='SN') AND canonical_name='Титан';
@@ -72,7 +77,7 @@ SELECT id,'material','Изготовитель','Изготовление инс
 FROM entities WHERE game_id=(SELECT id FROM games WHERE code='SN') AND canonical_name='Силиконовая резина';
 INSERT OR IGNORE INTO item_details(entity_id,category,obtained_by,uses)
 SELECT id,'material','Изготовитель из кварца','Стеклянные компоненты и оборудование'
-FROM entities WHERE game_id=(SELECT id FROM games WHERE code='SN') AND canonical_name='Кварцевое стекло';
+FROM entities WHERE game_id=(SELECT id FROM games WHERE code='SN') AND canonical_name='Стекло';
 INSERT OR IGNORE INTO item_details(entity_id,category,charge_behavior,energy_capacity,obtained_by,uses)
 SELECT id,'electronics','Rechargeable battery; tools drain charge during use',100,'Изготовитель','Питание совместимых инструментов'
 FROM entities WHERE game_id=(SELECT id FROM games WHERE code='SN') AND canonical_name='Батарея';
@@ -93,6 +98,9 @@ SELECT id,'equipment','Feet','Изготовитель; начальный че�
 FROM entities WHERE game_id=(SELECT id FROM games WHERE code='SN') AND canonical_name='Ласты';
 
 -- Recipe details.
+INSERT OR IGNORE INTO recipe_details(entity_id,output_entity_id,output_qty,crafting_station,unlock_condition)
+SELECT r.id,o.id,1,'Изготовитель','Начальный базовый рецепт'
+FROM entities r,entities o WHERE r.canonical_name='Рецепт: стекло' AND o.canonical_name='Стекло' AND r.game_id=o.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
 INSERT OR IGNORE INTO recipe_details(entity_id,output_entity_id,output_qty,crafting_station,unlock_condition,notes)
 SELECT r.id,o.id,2,'Изготовитель','Начальный базовый рецепт','Одна гроздь семян лианы даёт две силиконовые резины.'
 FROM entities r,entities o WHERE r.canonical_name='Рецепт: силиконовая резина' AND o.canonical_name='Силиконовая резина' AND r.game_id=o.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
@@ -117,6 +125,8 @@ FROM entities r,entities o WHERE r.canonical_name='Рецепт: ласты' AND
 
 -- Ingredient links.
 INSERT OR IGNORE INTO recipe_ingredients(recipe_entity_id,ingredient_entity_id,quantity)
+SELECT r.id,i.id,2 FROM entities r,entities i WHERE r.canonical_name='Рецепт: стекло' AND i.canonical_name='Кварц' AND r.game_id=i.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
+INSERT OR IGNORE INTO recipe_ingredients(recipe_entity_id,ingredient_entity_id,quantity)
 SELECT r.id,i.id,1 FROM entities r,entities i WHERE r.canonical_name='Рецепт: силиконовая резина' AND i.canonical_name='Семена лианы' AND r.game_id=i.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
 INSERT OR IGNORE INTO recipe_ingredients(recipe_entity_id,ingredient_entity_id,quantity)
 SELECT r.id,i.id,2 FROM entities r,entities i WHERE r.canonical_name='Рецепт: батарея' AND i.canonical_name='Кислотный гриб' AND r.game_id=i.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
@@ -127,10 +137,10 @@ SELECT r.id,i.id,1 FROM entities r,entities i WHERE r.canonical_name='Рецеп
 INSERT OR IGNORE INTO recipe_ingredients(recipe_entity_id,ingredient_entity_id,quantity)
 SELECT r.id,i.id,1 FROM entities r,entities i WHERE r.canonical_name='Рецепт: нож выживания' AND i.canonical_name IN ('Титан','Силиконовая резина') AND r.game_id=i.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
 INSERT OR IGNORE INTO recipe_ingredients(recipe_entity_id,ingredient_entity_id,quantity)
-SELECT r.id,i.id,1 FROM entities r,entities i WHERE r.canonical_name='Рецепт: фонарик' AND i.canonical_name IN ('Батарея','Кварцевое стекло') AND r.game_id=i.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
+SELECT r.id,i.id,1 FROM entities r,entities i WHERE r.canonical_name='Рецепт: фонарик' AND i.canonical_name IN ('Батарея','Стекло') AND r.game_id=i.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
 INSERT OR IGNORE INTO recipe_ingredients(recipe_entity_id,ingredient_entity_id,quantity)
 SELECT r.id,i.id,CASE WHEN i.canonical_name='Титан' THEN 2 ELSE 1 END
-FROM entities r,entities i WHERE r.canonical_name='Рецепт: стандартный баллон кислорода' AND i.canonical_name IN ('Титан','Кварцевое стекло') AND r.game_id=i.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
+FROM entities r,entities i WHERE r.canonical_name='Рецепт: стандартный баллон кислорода' AND i.canonical_name IN ('Титан','Стекло') AND r.game_id=i.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
 INSERT OR IGNORE INTO recipe_ingredients(recipe_entity_id,ingredient_entity_id,quantity)
 SELECT r.id,i.id,2 FROM entities r,entities i WHERE r.canonical_name='Рецепт: ласты' AND i.canonical_name='Силиконовая резина' AND r.game_id=i.game_id AND r.game_id=(SELECT id FROM games WHERE code='SN');
 
@@ -139,7 +149,7 @@ INSERT OR IGNORE INTO entity_sources(entity_id,source_id,fact_key,quote_or_evide
 SELECT e.id,s.id,'recipe_or_profile','Recipe data or early-game item behavior summarized from the cited page.','probable',0
 FROM entities e JOIN sources s ON s.url IN ('https://subnautica.fandom.com/wiki/Module%3ARecipe/SN','https://subnautica.fandom.com/wiki/Getting_Started')
 WHERE e.game_id=(SELECT id FROM games WHERE code='SN')
-AND (e.canonical_name IN ('Титан','Медная руда','Кислотный гриб','Семена лианы','Силиконовая резина','Кварцевое стекло','Батарея','Сканер','Нож выживания','Фонарик','Стандартный баллон кислорода','Ласты')
+AND (e.canonical_name IN ('Титан','Медная руда','Кислотный гриб','Семена лианы','Силиконовая резина','Кварц','Стекло','Батарея','Сканер','Нож выживания','Фонарик','Стандартный баллон кислорода','Ласты')
 OR e.entity_type='recipe');
 
 COMMIT;

@@ -1,0 +1,40 @@
+{
+  "game": "Subnautica 2",
+  "region": "Tar Delta",
+  "nodes": [
+    {
+      "name": "Great Jaw Farms",
+      "entrances": [],
+      "connections": [],
+      "status": "unknown"
+    },
+    {
+      "name": "Collection Zone",
+      "entrances": [],
+      "connections": [],
+      "status": "unknown"
+    },
+    {
+      "name": "Homestead Ruins",
+      "entrances": [],
+      "connections": [],
+      "status": "unknown"
+    },
+    {
+      "name": "Tar Trenches",
+      "entrances": [],
+      "connections": [],
+      "status": "unknown"
+    },
+    {
+      "name": "Tar Flats",
+      "entrances": [],
+      "connections": [],
+      "status": "unknown"
+    }
+  ],
+  "edges": [],
+  "status": "not_yet_mapped",
+  "caveat": "No verified cave entrance coordinates, internal cave topology, or 3D passage graph are available in the cited current sources. This file is intentionally explicit about missing data.",
+  "source": "https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update"
+}

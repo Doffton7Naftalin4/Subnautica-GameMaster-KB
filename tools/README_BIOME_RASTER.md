@@ -89,3 +89,4 @@ python -m unittest discover -s tests
 pip install numpy affine rasterio
 ```
 И добавь параметр `--geojson-output biome_polygons.geojson`. Если координатная привязка не задана, GeoJSON будет в локальных метрах растра. Чтобы получить мировые X/Z, сначала откалибруй начало координат и знаки осей по нескольким контрольным точкам, затем передай `--origin-x`, `--origin-z`, `--x-sign`, `--z-sign`.
+

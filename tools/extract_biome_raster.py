@@ -255,7 +255,6 @@ def extract(data: bytes, width: int, height: int, cell: float,
     edges = [{
         "code_a": a, "name_a": labels.get(a, f"UNKNOWN_CODE_{a}"),
         "code_b": b, "name_b": labels.get(b, f"UNKNOWN_CODE_{b}"),
-        "shared_edge_count_cells": n,
         "shared_boundary_m": (
             adjacency_col_sides[(a, b)] * row_vector_length +
             adjacency_row_sides[(a, b)] * col_vector_length

@@ -5,8 +5,8 @@
 ## Общие инструменты
 
 - JSON-схема: [../Schemas/biome_geometry.schema.json](../Schemas/biome_geometry.schema.json)
-- Анализатор растровой карты: [../tools/extract_biome_raster.py](../Tools/biome_raster_analyzer.py)
-- Инструкция: [../tools/README_BIOME_RASTER.md](../Tools/README_BIOME_RASTER_ANALYZER.md)
+- Анализатор растровой карты: [../tools/extract_biome_raster.py](../tools/extract_biome_raster.py)
+- Инструкция: [../tools/README_BIOME_RASTER.md](../tools/README_BIOME_RASTER.md)
 
 ## Subnautica
 
@@ -28,7 +28,6 @@
 - [Полный реестр 23 raster-классов](Below_Zero/BIOME_MAP_CLASSES.json)
 - [Граф соседства — ожидает raster extraction](Below_Zero/BIOME_ADJACENCY.json)
 - [Граф пещер и опубликованные координаты входов/переходов](Below_Zero/CAVE_NETWORK.json)
-- [Реестр слоя пещер — 76 маркеров](Below_Zero/CAVE_ENTRANCES.json)
 - [Инвентаризация 76 cave entrance markers](Below_Zero/CAVE_ENTRANCES.json)
 - [Метод извлечения границ](Below_Zero/BIOME_BOUNDARY_EXTRACTION.md)
 - [Система координат](Below_Zero/COORDINATE_REFERENCE.md)

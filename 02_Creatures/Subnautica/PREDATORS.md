@@ -13,7 +13,7 @@
 - **Важное ограничение для ведущего:** бросок с идеальным результатом не позволяет убить Жнеца голыми руками, если действие физически невозможно. Максимально удачный исход в такой ситуации может быть выживанием и успешным отступлением.
 
 Источники:
-- [SN Database — Reaper Leviathan](https://www.subnauticadatabase.com/subnautica/creatures/reaper-leviathan/) — профиль и числовые данные, build 83031.
+- [SN Database — Reaper Leviathan](https://www.subnauticadatabase.com/blog/reaper-leviathan-subnautica/) — профиль и числовые данные, build 83031.
 - [Subnautica Wiki — Reaper Leviathan](https://subnautica.fandom.com/wiki/Reaper_Leviathan) — поведение.
 
 ## Сталкер

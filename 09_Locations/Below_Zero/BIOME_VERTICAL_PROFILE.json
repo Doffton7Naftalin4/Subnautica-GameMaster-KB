@@ -2,117 +2,275 @@
   "game": "Subnautica: Below Zero",
   "source": "https://pindrop.gg/subnautica-below-zero/biomes",
   "source_version": "Updated 2026-11-26; game data build 2025-08-12",
-  "depth_method": "Depth values are min/max heights of baked terrain slots for each named area. Values below sea level are positive depth; values prefixed + are above sea level (height), not underwater depth.",
+  "depth_method": "Source table notation: a leading '+' marks elevation above sea level; unprefixed values are depth below sea level. The previous mixed-sign representation has been replaced by separate depth/elevation fields and a signed world Y range.",
   "areas": [
     {
       "name": "Arctic Kelp",
-      "vertical_min_m": 5,
-      "vertical_max_m": 242,
-      "min_interpretation": "depth_below_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 62369,
       "map_area_km2": 0.16,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "5 m to 242 m",
+      "source_range_endpoints": {
+        "first_value_m": 5,
+        "first_value_above_sea_level": false,
+        "second_value_m": 242,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -242,
+        "max": -5,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 5,
+        "max": 242
+      },
+      "elevation_above_sea_level_m": null
     },
     {
       "name": "Arctic Spires",
-      "vertical_min_m": -93,
-      "vertical_max_m": -16,
-      "min_interpretation": "height_above_sea_level",
-      "max_interpretation": "height_above_sea_level",
       "baked_slots": 9276,
       "map_area_km2": 0.61,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+93 m to +16 m",
+      "source_range_endpoints": {
+        "first_value_m": 93,
+        "first_value_above_sea_level": true,
+        "second_value_m": 16,
+        "second_value_above_sea_level": true
+      },
+      "world_y_range_m": {
+        "min": 16,
+        "max": 93,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": null,
+      "elevation_above_sea_level_m": {
+        "min": 16,
+        "max": 93
+      }
     },
     {
       "name": "Crystal Caverns",
-      "vertical_min_m": 148,
-      "vertical_max_m": 842,
-      "min_interpretation": "depth_below_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 77022,
       "map_area_km2": null,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "148 m to 842 m",
+      "source_range_endpoints": {
+        "first_value_m": 148,
+        "first_value_above_sea_level": false,
+        "second_value_m": 842,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -842,
+        "max": -148,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 148,
+        "max": 842
+      },
+      "elevation_above_sea_level_m": null
     },
     {
       "name": "Delta Island",
-      "vertical_min_m": -59,
-      "vertical_max_m": 166,
-      "min_interpretation": "height_above_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 203,
       "map_area_km2": 0.05,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+59 m to 166 m",
+      "source_range_endpoints": {
+        "first_value_m": 59,
+        "first_value_above_sea_level": true,
+        "second_value_m": 166,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -166,
+        "max": 59,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 166,
+        "max": 166
+      },
+      "elevation_above_sea_level_m": {
+        "min": 59,
+        "max": 59
+      }
     },
     {
       "name": "East Iceberg Zone",
-      "vertical_min_m": -67,
-      "vertical_max_m": 348,
-      "min_interpretation": "height_above_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 91965,
       "map_area_km2": 0.4,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+67 m to 348 m",
+      "source_range_endpoints": {
+        "first_value_m": 67,
+        "first_value_above_sea_level": true,
+        "second_value_m": 348,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -348,
+        "max": 67,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 348,
+        "max": 348
+      },
+      "elevation_above_sea_level_m": {
+        "min": 67,
+        "max": 67
+      }
     },
     {
       "name": "Fabricator Caverns",
-      "vertical_min_m": 637,
-      "vertical_max_m": 1119,
-      "min_interpretation": "depth_below_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 27620,
       "map_area_km2": null,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "637 m to 1119 m",
+      "source_range_endpoints": {
+        "first_value_m": 637,
+        "first_value_above_sea_level": false,
+        "second_value_m": 1119,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -1119,
+        "max": -637,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 637,
+        "max": 1119
+      },
+      "elevation_above_sea_level_m": null
     },
     {
       "name": "Glacial Basin",
-      "vertical_min_m": -68,
-      "vertical_max_m": 209,
-      "min_interpretation": "height_above_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 5113,
       "map_area_km2": 0.47,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+68 m to 209 m",
+      "source_range_endpoints": {
+        "first_value_m": 68,
+        "first_value_above_sea_level": true,
+        "second_value_m": 209,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -209,
+        "max": 68,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 209,
+        "max": 209
+      },
+      "elevation_above_sea_level_m": {
+        "min": 68,
+        "max": 68
+      }
     },
     {
       "name": "Glacial Bay",
-      "vertical_min_m": -64,
-      "vertical_max_m": 134,
-      "min_interpretation": "height_above_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 17263,
       "map_area_km2": 0.12,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+64 m to 134 m",
+      "source_range_endpoints": {
+        "first_value_m": 64,
+        "first_value_above_sea_level": true,
+        "second_value_m": 134,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -134,
+        "max": 64,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 134,
+        "max": 134
+      },
+      "elevation_above_sea_level_m": {
+        "min": 64,
+        "max": 64
+      }
     },
     {
       "name": "Glacial Pass",
-      "vertical_min_m": 59,
-      "vertical_max_m": 233,
-      "min_interpretation": "depth_below_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 7297,
       "map_area_km2": null,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "59 m to 233 m",
+      "source_range_endpoints": {
+        "first_value_m": 59,
+        "first_value_above_sea_level": false,
+        "second_value_m": 233,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -233,
+        "max": -59,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 59,
+        "max": 233
+      },
+      "elevation_above_sea_level_m": null
     },
     {
       "name": "Koppa Mining Site",
-      "vertical_min_m": 98,
-      "vertical_max_m": 328,
-      "min_interpretation": "depth_below_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 8852,
       "map_area_km2": null,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "98 m to 328 m",
+      "source_range_endpoints": {
+        "first_value_m": 98,
+        "first_value_above_sea_level": false,
+        "second_value_m": 328,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -328,
+        "max": -98,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 98,
+        "max": 328
+      },
+      "elevation_above_sea_level_m": null
     },
     {
       "name": "Lily Pads",
-      "vertical_min_m": 0,
-      "vertical_max_m": 692,
-      "min_interpretation": "depth_below_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 187096,
       "map_area_km2": 0.6,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+0 m to 692 m",
+      "source_range_endpoints": {
+        "first_value_m": 0,
+        "first_value_above_sea_level": true,
+        "second_value_m": 692,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -692,
+        "max": 0,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 692,
+        "max": 692
+      },
+      "elevation_above_sea_level_m": {
+        "min": 0,
+        "max": 0
+      }
     },
     {
       "name": "Outpost Zero",
@@ -122,67 +280,167 @@
       "max_interpretation": "not_reported",
       "baked_slots": 0,
       "map_area_km2": 0.04,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "not reported",
+      "world_y_range_m": null,
+      "depth_below_sea_level_m": null,
+      "elevation_above_sea_level_m": null
     },
     {
       "name": "Purple Vents",
-      "vertical_min_m": -8,
-      "vertical_max_m": 638,
-      "min_interpretation": "height_above_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 47373,
       "map_area_km2": 0.25,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+8 m to 638 m",
+      "source_range_endpoints": {
+        "first_value_m": 8,
+        "first_value_above_sea_level": true,
+        "second_value_m": 638,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -638,
+        "max": 8,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 638,
+        "max": 638
+      },
+      "elevation_above_sea_level_m": {
+        "min": 8,
+        "max": 8
+      }
     },
     {
       "name": "Sparse Arctic Zone",
-      "vertical_min_m": -43,
-      "vertical_max_m": 286,
-      "min_interpretation": "height_above_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 46236,
       "map_area_km2": 0.29,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+43 m to 286 m",
+      "source_range_endpoints": {
+        "first_value_m": 43,
+        "first_value_above_sea_level": true,
+        "second_value_m": 286,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -286,
+        "max": 43,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 286,
+        "max": 286
+      },
+      "elevation_above_sea_level_m": {
+        "min": 43,
+        "max": 43
+      }
     },
     {
       "name": "Thermal Spires",
-      "vertical_min_m": -17,
-      "vertical_max_m": 505,
-      "min_interpretation": "height_above_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 58905,
       "map_area_km2": 0.29,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+17 m to 505 m",
+      "source_range_endpoints": {
+        "first_value_m": 17,
+        "first_value_above_sea_level": true,
+        "second_value_m": 505,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -505,
+        "max": 17,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 505,
+        "max": 505
+      },
+      "elevation_above_sea_level_m": {
+        "min": 17,
+        "max": 17
+      }
     },
     {
       "name": "Tree Spires",
-      "vertical_min_m": 0,
-      "vertical_max_m": 593,
-      "min_interpretation": "depth_below_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 105949,
       "map_area_km2": 0.27,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+0 m to 593 m",
+      "source_range_endpoints": {
+        "first_value_m": 0,
+        "first_value_above_sea_level": true,
+        "second_value_m": 593,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -593,
+        "max": 0,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 593,
+        "max": 593
+      },
+      "elevation_above_sea_level_m": {
+        "min": 0,
+        "max": 0
+      }
     },
     {
       "name": "Twisty Bridges",
-      "vertical_min_m": -5,
-      "vertical_max_m": 393,
-      "min_interpretation": "height_above_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 76217,
       "map_area_km2": 0.27,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+5 m to 393 m",
+      "source_range_endpoints": {
+        "first_value_m": 5,
+        "first_value_above_sea_level": true,
+        "second_value_m": 393,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -393,
+        "max": 5,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 393,
+        "max": 393
+      },
+      "elevation_above_sea_level_m": {
+        "min": 5,
+        "max": 5
+      }
     },
     {
       "name": "West Iceberg Zone",
-      "vertical_min_m": -66,
-      "vertical_max_m": 282,
-      "min_interpretation": "height_above_sea_level",
-      "max_interpretation": "depth_below_sea_level",
       "baked_slots": 51927,
       "map_area_km2": 0.25,
-      "confidence": "source_reported"
+      "confidence": "source_reported",
+      "source_range_text": "+66 m to 282 m",
+      "source_range_endpoints": {
+        "first_value_m": 66,
+        "first_value_above_sea_level": true,
+        "second_value_m": 282,
+        "second_value_above_sea_level": false
+      },
+      "world_y_range_m": {
+        "min": -282,
+        "max": 66,
+        "datum": "sea_level_y0_positive_up"
+      },
+      "depth_below_sea_level_m": {
+        "min": 282,
+        "max": 282
+      },
+      "elevation_above_sea_level_m": {
+        "min": 66,
+        "max": 66
+      }
     }
   ],
   "class_map_note": "The 23 class map raster has its own class cell counts; this list of 18 named areas is not one-to-one with raster classes. Several named caves are assigned via baked slots, not the flat 2D biome grid.",
@@ -236,5 +494,10 @@
   "validation": {
     "named_plus_unpaged_equals_total": true,
     "calculated_total": 921892
-  }
+  },
+  "validation_notes": [
+    "All vertical ranges are derived from baked-slot heights; they describe the vertical extent of slot samples, not necessarily every point of the terrain mesh.",
+    "world_y_range_m uses Y=0 at sea level and positive Y upward.",
+    "depth_below_sea_level_m and elevation_above_sea_level_m are separate to prevent a positive above-sea height from being mistaken for negative depth."
+  ]
 }

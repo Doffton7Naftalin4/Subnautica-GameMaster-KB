@@ -1,0 +1,233 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Doffton7Naftalin4/Subnautica-GameMaster-KB/blob/main/Schemas/biome_record.schema.json",
+  "title": "Subnautica series biome record",
+  "type": "object",
+  "required": [
+    "game",
+    "biome_id",
+    "name",
+    "geometry_status",
+    "area_status",
+    "vertical_reference",
+    "source_refs"
+  ],
+  "properties": {
+    "game": {
+      "enum": [
+        "Subnautica",
+        "Subnautica: Below Zero",
+        "Subnautica 2"
+      ]
+    },
+    "biome_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "region": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "geometry_status": {
+      "enum": [
+        "polygon_verified",
+        "raster_mask_verified",
+        "bounding_box_only",
+        "approximate_sector_only",
+        "not_mapped"
+      ]
+    },
+    "coordinate_system": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "bounds_xz_m": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "min_x": {
+          "type": "number"
+        },
+        "max_x": {
+          "type": "number"
+        },
+        "min_z": {
+          "type": "number"
+        },
+        "max_z": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "min_x",
+        "max_x",
+        "min_z",
+        "max_z"
+      ],
+      "additionalProperties": false
+    },
+    "length_east_west_m": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "width_north_south_m": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "area_km2": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "area_status": {
+      "enum": [
+        "measured_raster",
+        "measured_polygon",
+        "published_estimate",
+        "derived_from_cell_count",
+        "unknown"
+      ]
+    },
+    "area_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "perimeter_m": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "vertical_reference": {
+      "type": "object",
+      "required": [
+        "datum"
+      ],
+      "properties": {
+        "datum": {
+          "type": "string"
+        },
+        "min_y_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_y_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "min_depth_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "max_depth_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "depth_statistic": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "neighbours": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "biome_id",
+          "relation",
+          "confidence"
+        ],
+        "properties": {
+          "biome_id": {
+            "type": "string"
+          },
+          "relation": {
+            "enum": [
+              "shared_surface_boundary",
+              "diagonal_contact",
+              "cave_access",
+              "deep_route",
+              "nearby_only",
+              "unknown"
+            ]
+          },
+          "shared_boundary_m": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "confidence": {
+            "enum": [
+              "verified_geometry",
+              "game_data",
+              "map_guide",
+              "approximate",
+              "unknown"
+            ]
+          },
+          "source_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "version_scope": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

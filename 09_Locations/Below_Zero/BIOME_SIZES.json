@@ -1,0 +1,125 @@
+{
+  "game": "Subnautica: Below Zero",
+  "measurement": "horizontal map footprint area in km²; not volume, perimeter, or width × length",
+  "source_basis": [
+    "https://pindrop.gg/subnautica-below-zero/biomes",
+    "https://www.subnauticadatabase.com/below-zero/biomes/"
+  ],
+  "caveat": "PinDrop reports areas for mapped raster regions; underground named areas without an independent raster footprint are null. Do not infer width and length from area.",
+  "biomes": [
+    {
+      "name": "Arctic Kelp",
+      "area_km2": 0.16,
+      "area_type": "mapped_surface",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Arctic Spires",
+      "area_km2": 0.61,
+      "area_type": "mapped_land",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Crystal Caverns",
+      "area_km2": null,
+      "area_type": "underground_area_not_reported",
+      "confidence": "unknown"
+    },
+    {
+      "name": "Delta Island",
+      "area_km2": 0.05,
+      "area_type": "mapped_land",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "East Iceberg Zone",
+      "area_km2": 0.4,
+      "area_type": "mapped_surface",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Fabricator Caverns",
+      "area_km2": null,
+      "area_type": "underground_area_not_reported",
+      "confidence": "unknown"
+    },
+    {
+      "name": "Glacial Basin",
+      "area_km2": 0.47,
+      "area_type": "mapped_land",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Glacial Bay",
+      "area_km2": 0.12,
+      "area_type": "mapped_surface",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Glacial Pass",
+      "area_km2": null,
+      "area_type": "underground_area_not_reported",
+      "confidence": "unknown"
+    },
+    {
+      "name": "Koppa Mining Site",
+      "area_km2": null,
+      "area_type": "underground_area_not_reported",
+      "confidence": "unknown"
+    },
+    {
+      "name": "Lily Pads",
+      "area_km2": 0.6,
+      "area_type": "mapped_surface",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Outpost Zero",
+      "area_km2": 0.04,
+      "area_type": "poi_region_not_biome",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Purple Vents",
+      "area_km2": 0.25,
+      "area_type": "mapped_surface",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Sparse Arctic Zone",
+      "area_km2": 0.29,
+      "area_type": "mapped_surface",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Thermal Spires",
+      "area_km2": 0.29,
+      "area_type": "mapped_surface",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Tree Spires",
+      "area_km2": 0.27,
+      "area_type": "mapped_surface",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "Twisty Bridges",
+      "area_km2": 0.27,
+      "area_type": "mapped_surface",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "West Iceberg Zone",
+      "area_km2": 0.25,
+      "area_type": "mapped_surface",
+      "confidence": "community_game_data_estimate"
+    },
+    {
+      "name": "World Edge",
+      "area_km2": 0.54,
+      "area_type": "mapped_void_region",
+      "confidence": "community_game_data_estimate"
+    }
+  ]
+}

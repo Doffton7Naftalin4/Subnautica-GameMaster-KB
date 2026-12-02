@@ -4,7 +4,9 @@
   "source_refs": [
     "https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates/",
     "https://pindrop.gg/subnautica-below-zero/map/cave-entrances",
-    "https://pindrop.gg/subnautica-below-zero/biomes"
+    "https://pindrop.gg/subnautica-below-zero/biomes",
+    "https://pindrop.gg/subnautica-below-zero/biomes/fabricator-caverns",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=2486384698"
   ],
   "version_note": "Coordinate list source last updated 2023; PinDrop inventory uses game files build 2025-08-12 and reports 76 cave entrance markers. Treat the older coordinate list as partial and validate in-game.",
   "cave_systems": [
@@ -85,7 +87,11 @@
         ]
       ],
       "surface_region": "Twisty Bridges",
-      "connection_status": "multiple_published_entrances; exact internal graph_unknown"
+      "connection_status": "multiple_published_entrances; exact internal graph_unknown",
+      "depth_range_m": [
+        170,
+        200
+      ]
     },
     {
       "id": "sanctuary_zero_caves",
@@ -108,7 +114,11 @@
         ]
       ],
       "surface_region": "Twisty Bridges",
-      "connection_status": "entrance_points_known; internal route_not_surveyed"
+      "connection_status": "entrance_points_known; internal route_not_surveyed",
+      "depth_range_m": [
+        170,
+        200
+      ]
     },
     {
       "id": "arctic_kelp_caves",
@@ -186,7 +196,11 @@
         ]
       ],
       "surface_region": "Arctic Kelp",
-      "connection_status": "multiple_published_entrances; cave clusters grouped in guide"
+      "connection_status": "multiple_published_entrances; cave clusters grouped in guide",
+      "depth_range_m": [
+        40,
+        140
+      ]
     },
     {
       "id": "crystal_caverns",
@@ -223,7 +237,11 @@
         "Purple Vents",
         "unknown_for_other_points"
       ],
-      "connection_status": "published route points; exact cave mesh_not_surveyed"
+      "connection_status": "published route points; exact cave mesh_not_surveyed",
+      "depth_range_m": [
+        148,
+        842
+      ]
     },
     {
       "id": "deep_twisty_bridges",
@@ -246,7 +264,11 @@
         ]
       ],
       "surface_region": "Twisty Bridges",
-      "connection_status": "published transition points; long trench marker groups multiple openings"
+      "connection_status": "published transition points; long trench marker groups multiple openings",
+      "depth_range_m": [
+        250,
+        380
+      ]
     },
     {
       "id": "glacial_connection",
@@ -264,7 +286,11 @@
         ]
       ],
       "surface_region": "Glacial Basin / Glacier",
-      "connection_status": "exit pool and cave entrance known"
+      "connection_status": "exit pool and cave entrance known",
+      "depth_range_m": [
+        0,
+        230
+      ]
     },
     {
       "id": "ice_sheet",
@@ -287,7 +313,11 @@
         ]
       ],
       "surface_region": "unknown",
-      "connection_status": "published entrance markers; destination labels not sufficiently detailed"
+      "connection_status": "published entrance markers; destination labels not sufficiently detailed",
+      "depth_range_m": [
+        0,
+        30
+      ]
     },
     {
       "id": "outpost_zero_tunnel",
@@ -313,7 +343,39 @@
         ]
       ],
       "surface_region": "unknown",
-      "connection_status": "entrance point known; surface biome assignment not confirmed"
+      "connection_status": "entrance point known; surface biome assignment not confirmed",
+      "depth_range_m": [
+        98,
+        328
+      ]
+    },
+    {
+      "id": "fabricator_caverns",
+      "name": "Fabricator Caverns",
+      "depth_range_m": [
+        637,
+        1119
+      ],
+      "entrances": [
+        [
+          1255,
+          -956,
+          -313
+        ]
+      ],
+      "entrance_details": [
+        {
+          "x": 1255,
+          "y": -956,
+          "z": -313,
+          "depth_m": 956,
+          "name": "Cave entrance marker in Fabricator Caverns"
+        }
+      ],
+      "named_places": [
+        "Architect Fabricator Site"
+      ],
+      "connection_status": "PinDrop lists one cave entrance at x=1255, z=-313, depth 956 m; full internal 3D route and connection to adjacent caverns are not published in the text source."
     }
   ],
   "architect_access_points": [
@@ -336,6 +398,8 @@
     "A coordinate list of an entrance does not describe the full cave path or prove that two points belong to the same traversable passage.",
     "Some guide labels explicitly group two or three nearby entrances into one coordinate row. Grouped markers are not individual measured openings.",
     "Do not infer biome boundary polygons from cave entrance locations.",
-    "PinDrop's newer inventory reports 76 entrance markers; the older coordinate guide contributes only a partial subset."
+    "PinDrop's newer inventory reports 76 entrance markers; the older coordinate guide contributes only a partial subset.",
+    "Fabricator Caverns area page lists a cave entrance at x=1255, z=-313, depth 956 m; its full route geometry is not mapped here.",
+    "Depth ranges are named-area baked-slot extents where available; older guide cave intervals are retained as lower-confidence guide ranges."
   ]
 }

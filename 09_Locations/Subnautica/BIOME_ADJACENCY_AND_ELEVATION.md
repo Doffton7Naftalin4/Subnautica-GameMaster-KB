@@ -102,3 +102,12 @@
 - https://blog.rocketsoup.net/2024/07/16/subnautica-maps/ — извлечение biomeMap.bin: 1024×1024, 4 м на ячейку.
 - https://wikily.gg/subnautica/biomes/ — площади биомов и пещерных полов.
 - https://subnauticainteractivemap.com/ — контуры 37 биомов, включая подземные inset-карты.
+
+
+## Машинный граф соседства и входы в подземные области
+
+- [BIOME_ADJACENCY.json](BIOME_ADJACENCY.json) содержит 37 узлов и списки соседних областей из индивидуальных страниц карты. Типы связи разделены: соседство на карте, доступ в пещеру, глубокий маршрут, граница внешнего Void.
+- Списки соседей справочника не являются доказательством общей границы на уровне пикселей. Длина общей границы и координаты перехода оставлены неизвестными до анализа растровой маски.
+- [CAVE_ENTRANCES.json](CAVE_ENTRANCES.json) содержит 63 точки: 59 опубликованных точек из каталога пещер/проёмов и 4 отдельные Jellyshroom Cave входа, указанные как landmarks.
+- [CAVE_NETWORK.json](CAVE_NETWORK.json) описывает основные системы: Jellyshroom Cave, Lost River, Deep Grand Reef, Inactive Lava Zone, Lava Lakes, Sea Treader's Tunnel и соединение Bulb Zone Caves с Mushroom Forest Caves.
+- [tools/README_BIOME_RASTER.md](../../tools/README_BIOME_RASTER.md) объясняет вычисление точной площади, периметра, компонент и смежности из исходной карты.

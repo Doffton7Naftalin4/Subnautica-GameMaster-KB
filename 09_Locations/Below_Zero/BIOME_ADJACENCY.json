@@ -1,0 +1,34 @@
+{
+  "game": "Subnautica: Below Zero",
+  "nodes": [
+    "Arctic Kelp",
+    "Arctic Spires",
+    "Crystal Caverns",
+    "Delta Island",
+    "East Iceberg Zone",
+    "Fabricator Caverns",
+    "Glacial Basin",
+    "Glacial Bay",
+    "Glacial Pass",
+    "Koppa Mining Site",
+    "Lily Pads",
+    "Outpost Zero",
+    "Purple Vents",
+    "Sparse Arctic Zone",
+    "Thermal Spires",
+    "Tree Spires",
+    "Twisty Bridges",
+    "West Iceberg Zone",
+    "World Edge"
+  ],
+  "edges": [],
+  "status": "not_yet_extracted_from_raster",
+  "source": "https://pindrop.gg/subnautica-below-zero/biomes",
+  "rationale": "The source publishes a raster class grid and region map, but the current text extraction does not include pixel coordinates or polygons. Adjacency must be computed from the 1024×1024 class raster (4 m cells) using 4- or 8-neighbour rules; zero-cell named areas and spawner-only cave areas need separate 3D links.",
+  "adjacency_definition": {
+    "surface_boundary": "Two biome classes share an edge of at least one raster cell (4-neighbour connectivity).",
+    "corner_contact": "Classes touch only diagonally; record separately, not as ordinary boundary adjacency.",
+    "vertical_or_cave_connection": "Connection through a cave/shaft/underwater passage; not inferred from 2D raster adjacency."
+  },
+  "caveat": "No neighbour pairs are guessed from visual proximity. A reproducible raster-derived graph is pending."
+}

@@ -57,7 +57,7 @@ def main() -> None:
     # 4-neighbour boundary lengths. Every unlike horizontal/vertical pair
     # contributes one cell edge; each unordered pair is counted once.
     shared_edges: Counter[tuple[int, int]] = Counter()
-    diagonal_contacts: set[tuple[int, int]] = set()
+    diagonal_candidates: set[tuple[int, int]] = set()
     for y in range(args.height):
         for x in range(args.width):
             a = grid[y][x]
@@ -71,8 +71,8 @@ def main() -> None:
                     shared_edges[tuple(sorted((a, b)))] += 1
             if x + 1 < args.width and y + 1 < args.height:
                 for b in (grid[y][x + 1], grid[y + 1][x], grid[y + 1][x + 1]):
-                    if a != b and tuple(sorted((a, b))) not in shared_edges:
-                        diagonal_contacts.add(tuple(sorted((a, b))))
+                    if a != b:
+                        diagonal_candidates.add(tuple(sorted((a, b))))
 
     # Bounding boxes and 4-connected components per class.
     seen = bytearray(expected)
@@ -133,6 +133,7 @@ def main() -> None:
             "relation": "shared_surface_boundary",
             "confidence": "verified_raster_4_connectivity"
         })
+    diagonal_contacts = diagonal_candidates - set(shared_edges.keys())
     diagonals = [
         {"a": names[a], "b": names[b], "relation": "diagonal_contact_only",
          "confidence": "verified_raster_8_connectivity"}

@@ -238,6 +238,7 @@ def main() -> None:
     p.add_argument("--labels", type=Path, help="Optional CSV: code,name for BIN or #RRGGBB,name for PNG")
     p.add_argument("--png", action="store_true", help="Read a colour-coded biomeMap.png (requires Pillow)")
     p.add_argument("--output", type=Path, default=Path("biome_raster_analysis.json"))
+    p.add_argument("--geojson-output", type=Path, help="Optional exact 4-connected polygon GeoJSON (requires rasterio)")
     p.add_argument("--width", type=int, default=DEFAULT_SIZE)
     p.add_argument("--height", type=int, default=DEFAULT_SIZE)
     p.add_argument("--cell-size", type=float, default=4.0)
@@ -261,6 +262,12 @@ def main() -> None:
                            encoding="utf-8")
     print(f"Wrote {args.output}: {len(result['classes'])} classes, "
           f"{len(result['adjacency'])} shared-boundary pairs")
+    if args.geojson_output:
+        count = write_geojson(
+            raster, width, height, args.cell_size, labels, args.geojson_output,
+            args.origin_x, args.origin_z, args.x_sign, args.z_sign
+        )
+        print(f"Wrote {args.geojson_output}: {count} connected polygon features")
 
 
 if __name__ == "__main__":

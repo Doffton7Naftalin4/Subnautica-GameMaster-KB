@@ -1,0 +1,148 @@
+{
+  "game": "Subnautica: Below Zero",
+  "coordinate_system": {
+    "axes": "X east-west, Y vertical/height, Z north-south",
+    "depth": "negative Y",
+    "grid_width_cells": 1024,
+    "grid_height_cells": 1024,
+    "cell_size_m": 4,
+    "full_grid_extent_m": [
+      4096,
+      4096
+    ]
+  },
+  "dimensions_method": "Equivalent square side is sqrt(area) and is NOT the actual length/width. The game biome raster class counts provide exact area per cell but not a per-biome bounding rectangle in the published source.",
+  "biomes": [
+    {
+      "name": "Arctic Kelp",
+      "area_km2": 0.16,
+      "equivalent_square_side_m": 400,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Arctic Spires",
+      "area_km2": 0.61,
+      "equivalent_square_side_m": 781,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Delta Island",
+      "area_km2": 0.05,
+      "equivalent_square_side_m": 224,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "East Iceberg Zone",
+      "area_km2": 0.4,
+      "equivalent_square_side_m": 632,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Glacial Basin",
+      "area_km2": 0.47,
+      "equivalent_square_side_m": 686,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Glacial Bay",
+      "area_km2": 0.12,
+      "equivalent_square_side_m": 346,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Lily Pads",
+      "area_km2": 0.6,
+      "equivalent_square_side_m": 775,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Purple Vents",
+      "area_km2": 0.25,
+      "equivalent_square_side_m": 500,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Sparse Arctic Zone",
+      "area_km2": 0.29,
+      "equivalent_square_side_m": 539,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Thermal Spires",
+      "area_km2": 0.29,
+      "equivalent_square_side_m": 539,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Tree Spires",
+      "area_km2": 0.27,
+      "equivalent_square_side_m": 520,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Twisty Bridges",
+      "area_km2": 0.27,
+      "equivalent_square_side_m": 520,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "West Iceberg Zone",
+      "area_km2": 0.25,
+      "equivalent_square_side_m": 500,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "World Edge",
+      "area_km2": 0.54,
+      "equivalent_square_side_m": 735,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    }
+  ],
+  "note": "Crystal Caverns, Fabricator Caverns, Glacial Pass and Koppa Mining Site are named 3D/spawner areas without their own 2D biome-map class; area and bounding box must be calculated from their 3D slot/volume data, not the flat raster.",
+  "sources": [
+    "https://pindrop.gg/subnautica-below-zero/biomes",
+    "https://subnauticamap.com/"
+  ]
+}

@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+/biome_raster_analysis.json
+/below_zero_biomes.json
+/biome_polygons.geojson

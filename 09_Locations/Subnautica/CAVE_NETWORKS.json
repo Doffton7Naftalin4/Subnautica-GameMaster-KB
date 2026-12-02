@@ -1,0 +1,313 @@
+{
+  "game": "Subnautica",
+  "coordinate_system": "X,Y,Z metres; Y is vertical height, underwater negative. Depth_m = -Y when Y<0.",
+  "source_network": "https://subnauticainteractivemap.com/biomes/",
+  "source_coordinates": [
+    "https://subnautica.fandom.com/wiki/Crater_Map",
+    "https://subnauticainteractivemap.com/locations/cave/"
+  ],
+  "systems": [
+    {
+      "id": "jellyshroom_cave",
+      "name": "Jellyshroom Cave",
+      "depth_m": [
+        135,
+        305
+      ],
+      "description": "Underground cave biome beneath Grassy Plateaus, Kelp Forest and Safe Shallows; four known entrances.",
+      "entrances": [
+        {
+          "x": -725,
+          "y": -105,
+          "z": 0
+        },
+        {
+          "x": -495,
+          "y": -90,
+          "z": 15
+        },
+        {
+          "x": -360,
+          "y": -110,
+          "z": -225
+        },
+        {
+          "x": 130,
+          "y": -95,
+          "z": -390
+        }
+      ],
+      "connections": [
+        "Grassy Plateaus",
+        "Kelp Forest",
+        "Safe Shallows"
+      ]
+    },
+    {
+      "id": "deep_grand_reef",
+      "name": "Deep Grand Reef",
+      "depth_m": [
+        390,
+        640
+      ],
+      "description": "Large cave system beneath Grand Reef, entered through cracks in the seafloor.",
+      "entrances": [
+        {
+          "x": -840,
+          "y": -450,
+          "z": -1335
+        },
+        {
+          "x": -710,
+          "y": -375,
+          "z": -1190
+        },
+        {
+          "x": -670,
+          "y": -400,
+          "z": -1280
+        },
+        {
+          "x": -650,
+          "y": -390,
+          "z": -1100
+        },
+        {
+          "x": -640,
+          "y": -390,
+          "z": -1205
+        },
+        {
+          "x": -510,
+          "y": -420,
+          "z": -1220
+        },
+        {
+          "x": -460,
+          "y": -440,
+          "z": -1020
+        }
+      ],
+      "connections": [
+        "Grand Reef"
+      ]
+    },
+    {
+      "id": "lost_river",
+      "name": "Lost River",
+      "depth_m": [
+        525,
+        1065
+      ],
+      "description": "Large deep cave biome with Bone Fields, Corridor, Ghost Canyon, Ghost Forest, Tree Cove, Junction and Mountains Corridor.",
+      "entrances": [
+        {
+          "x": -1220,
+          "y": -610,
+          "z": -325,
+          "from": "Blood Kelp Trench",
+          "to": "Lost River Corridor"
+        },
+        {
+          "x": -1137,
+          "y": -613,
+          "z": -446,
+          "from": "Blood Kelp Trench",
+          "to": "Ghost Canyon"
+        },
+        {
+          "x": -705,
+          "y": -565,
+          "z": 1090,
+          "from": "Northern Blood Kelp Zone",
+          "to": "Ghost Forest"
+        },
+        {
+          "x": 1166,
+          "y": -410,
+          "z": 889,
+          "from": "Bulb Zone / Mountains",
+          "to": "Mountains Corridor"
+        }
+      ],
+      "connections": [
+        "Blood Kelp Trench",
+        "Northern Blood Kelp Zone",
+        "Bulb Zone",
+        "Mountains"
+      ]
+    },
+    {
+      "id": "inactive_lava_zone",
+      "name": "Inactive Lava Zone",
+      "depth_m": [
+        960,
+        1390
+      ],
+      "description": "Deep volcanic cave biome reached from Lost River Tree Cove and Mountains Corridor.",
+      "entrances": [
+        {
+          "x": -1280,
+          "y": -970,
+          "z": 400,
+          "from": "Lost River Tree Cove",
+          "to": "Inactive Lava Zone Corridor"
+        },
+        {
+          "x": 270,
+          "y": -909,
+          "z": 688,
+          "from": "Lost River Mountains Corridor",
+          "to": "Inactive Lava Zone"
+        }
+      ],
+      "connections": [
+        "Lost River Tree Cove",
+        "Lost River Mountains Corridor"
+      ]
+    },
+    {
+      "id": "lava_lakes",
+      "name": "Lava Lakes",
+      "depth_m": [
+        1280,
+        1470
+      ],
+      "description": "Deepest volcanic region, reached through two pits from the Inactive Lava Zone.",
+      "entrances": [
+        {
+          "x": -250,
+          "y": -1340,
+          "z": -80,
+          "from": "Lava Pit",
+          "to": "Lava Lakes"
+        },
+        {
+          "x": 75,
+          "y": -1260,
+          "z": 340,
+          "from": "Inactive Lava Zone",
+          "to": "Lava Lakes"
+        }
+      ],
+      "connections": [
+        "Inactive Lava Zone"
+      ]
+    },
+    {
+      "id": "inactive_lava_zone_lava_castle",
+      "name": "Lava Castle internal entrances",
+      "depth_m": [
+        1180,
+        1180
+      ],
+      "description": "Two entrances into the Lava Castle structure within the Inactive Lava Zone.",
+      "entrances": [
+        {
+          "x": -79,
+          "y": -1180,
+          "z": 0
+        },
+        {
+          "x": -20,
+          "y": -1180,
+          "z": 210
+        }
+      ],
+      "connections": [
+        "Inactive Lava Zone"
+      ]
+    }
+  ],
+  "other_cave_regions": [
+    {
+      "name": "Kelp Forest Caves",
+      "depth_m": [
+        90,
+        170
+      ],
+      "entrance_count_from_interactive_map": 9
+    },
+    {
+      "name": "Mushroom Forest Caves",
+      "depth_m": [
+        170,
+        250
+      ],
+      "note": "Two systems inside the Giant Tree Mushroom in the northwest plus a cave in the northeast cliff linking to Bulb Zone Caves."
+    },
+    {
+      "name": "Safe Shallows Caves",
+      "depth_m": [
+        10,
+        75
+      ]
+    },
+    {
+      "name": "Grassy Plateaus Caves",
+      "depth_m": [
+        120,
+        245
+      ]
+    },
+    {
+      "name": "Sea Treader's Tunnel Caves",
+      "depth_m": [
+        200,
+        340
+      ]
+    },
+    {
+      "name": "Underwater Islands Caves",
+      "depth_m": [
+        195,
+        370
+      ]
+    },
+    {
+      "name": "Mountains Caves",
+      "depth_m": [
+        0,
+        380
+      ]
+    },
+    {
+      "name": "Bulb Zone Caves",
+      "depth_m": [
+        220,
+        315
+      ],
+      "note": "One route links to Mushroom Forest Caves; another entrance beneath Wreck 3 leads to a Cuddlefish Egg."
+    },
+    {
+      "name": "Grand Reef Caves",
+      "depth_m": [
+        120,
+        420
+      ]
+    },
+    {
+      "name": "Dunes Caves",
+      "depth_m": [
+        0,
+        420
+      ]
+    },
+    {
+      "name": "Blood Kelp Caves",
+      "depth_m": [
+        285,
+        675
+      ]
+    },
+    {
+      "name": "Deep Sparse Reef",
+      "depth_m": [
+        210,
+        290
+      ],
+      "note": "Trenches beneath Sparse Reef; an entrance connects to Blood Kelp Trench."
+    }
+  ],
+  "caveat": "Coordinates are source-listed access points; a coordinate does not define the entire 3D cave volume. Depth intervals and network descriptions are community-map summaries. Verify exact traversability and map-version changes in game."
+}

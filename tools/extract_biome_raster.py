@@ -296,7 +296,7 @@ def write_geojson(data: bytes, width: int, height: int, cell: float,
         "coordinate_reference": coordinate_reference,
         "features": features
     }
-    output.write_text(json.dumps(collection, ensure_ascii=False) + "\\n", encoding="utf-8")
+    output.write_text(json.dumps(collection, ensure_ascii=False) + "\n", encoding="utf-8")
     return len(features)
 
 

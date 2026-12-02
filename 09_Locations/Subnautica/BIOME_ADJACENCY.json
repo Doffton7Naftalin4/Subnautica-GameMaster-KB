@@ -39,7 +39,8 @@
     "Lava Lakes",
     "Mushroom Forest Caves",
     "Safe Shallows Caves",
-    "Kelp Forest Caves"
+    "Kelp Forest Caves",
+    "Crater Edge (Void)"
   ],
   "adjacency": [
     {
@@ -1195,6 +1196,54 @@
         }
       ],
       "source_url": "https://subnauticainteractivemap.com/biomes/kelp-forest-caves/"
+    },
+    {
+      "biome": "Crater Edge (Void)",
+      "neighbours": [
+        {
+          "name": "Dunes",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Bulb Zone",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Mountains",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Crag Field",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Crash Zone",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Grand Reef",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/crater-edge/"
     }
   ],
   "notes": [

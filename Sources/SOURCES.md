@@ -91,3 +91,6 @@
 
 - Dexerto — координаты cave entrances, Crystal Caverns, Deep Twisty Bridges, Glacial Connection и Ice Sheet; статья обновлена 27.11.2023: https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates/ (проверено 2026-12-02). Используется как частичный независимый координатный справочник.
 - PinDrop — современный слой 76 cave entrance markers, данные файлов игры build 12.08.2025: https://pindrop.gg/subnautica-below-zero/map/cave-entrances (проверено 2026-12-02). Координатная таблица не доступна в текстовом виде; сверять с этой картой.
+
+
+Для Subnautica 2 Tar Delta отдельные файлы `BIOME_ADJACENCY.json`, `CAVE_ENTRANCES.json` и `CAVE_NETWORK.json` содержат только официально подтверждённые названия и явные неизвестные поля. Источник состава региона: https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update. Описательная карта региона: https://subnautica2.guide/wikis/tar-delta (обновлена до Tar Trek, поэтому не использовать как точную геометрию текущей версии).

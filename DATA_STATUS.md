@@ -133,13 +133,13 @@
 - Below Zero: добавлен профиль 18 именованных областей с min/max высотами baked slots, количеством baked slots и площадями; создан полный реестр 23 классов 2D-растра.
 - Subnautica 2: уточнено внутреннее устройство Tar Delta — секции Sargas, Lesath, Antares, положения пяти официальных биомов, ориентиры и природные/искусственные объекты. Точные границы остаются неизвестными.
 - Создан общий JSON Schema для геометрии биомов.
-- Создан Python-анализатор 1024×1024 biome raster: вычисляет площади, компоненты, grid bounding boxes, общие границы и диагональные контакты. Он не подменяет отсутствующие исходные файлы догадками.
+- Используется существующий tools/extract_biome_raster.py (BIN/PNG): вычисляет площади, компоненты, grid/world bounding boxes после калибровки, периметры и общие границы. Дополнительная affine-калибровка — tools/calibrate_biome_transform.py. Общая JSON-схема — Schemas/biome_geometry.schema.json.
 
 
 ## Подземные сети и входы — 2026-12-02
 
-- Subnautica: добавлен граф основных систем Jellyshroom Cave, Deep Grand Reef, Lost River, Inactive Lava Zone и Lava Lakes с координатами опубликованных переходов. Также перечислены локальные пещерные системы и их глубинные диапазоны.
-- Below Zero: добавлен граф Arctic Kelp Caves, Twisty Bridges Caves, Deep Twisty Bridges, Glacial Connection, Koppa Mining Site, Crystal Caverns, Fabricator Caverns и Ice Sheet caves. Добавлены опубликованные координаты входов/выходов.
+- Subnautica: расширен канонический CAVE_NETWORK.json для Jellyshroom Cave, Deep Grand Reef, Lost River, Inactive Lava Zone и Lava Lakes с координатами опубликованных переходов. Также перечислены локальные пещерные системы и их глубинные диапазоны.
+- Below Zero: расширен канонический CAVE_NETWORK.json для Arctic Kelp Caves, Twisty Bridges, Deep Twisty Bridges, Glacial Connection, Koppa Mining Site, Crystal Caverns, Fabricator Caverns и Ice Sheet caves. Добавлены опубликованные координаты входов/выходов.
 - Связи помечены по типу и источнику; соседство, близость и реальный проходимый переход не смешиваются.
 - Геометрия внутренних тоннелей и полные 3D-меши пещер всё ещё не извлечены.
 
@@ -147,3 +147,10 @@
 - Для всех трёх игр добавлены отдельные `COORDINATE_REFERENCE.md`: оси, знаки Y, перевод в глубину, масштаб ячеек и ограничения преобразования grid → world coordinates.
 - В Subnautica вертикальные профили теперь сохраняют два разных источника/метода: SN Database typical seafloor ranges и Wikily middle-90% seafloor/cave-floor ranges; расхождения не усредняются.
 - Площадь Blood Kelp Zone разделена на северную (0,57 км²) и южную (0,12 км²) части; 0,69 км² хранится только как сумма двух раздельных областей.
+
+
+## Согласование файлов — 2026-12-02
+
+- Удалены дублирующие копии инструментов и пещерных графов; канонические инструменты находятся в tools/, канонические графы — CAVE_NETWORK.json.
+- CAVE_ENTRANCES.json Subnautica — 59 именованных точек; четыре входа Jellyshroom Cave хранятся отдельно в CAVE_NETWORK.json, итого 63 известных координатных точки в плане. Агрегат 271 terrain-decoded openings — отдельный набор и не суммируется с ними.
+- Below Zero: канонический CAVE_NETWORK.json содержит координатные группы из опубликованного справочника; CAVE_ENTRANCES.json фиксирует более новый полный счётчик 76 маркеров. Координатный список остаётся частичным.

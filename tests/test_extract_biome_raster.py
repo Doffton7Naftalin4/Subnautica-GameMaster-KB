@@ -1,0 +1,34 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+from extract_biome_raster import extract
+
+
+class RasterMetricsTests(unittest.TestCase):
+    def test_area_perimeter_and_adjacency(self):
+        # 1 1 2
+        # 1 2 2
+        raster = bytes([1, 1, 2, 1, 2, 2])
+        result = extract(raster, 3, 2, 4.0, {1: "A", 2: "B"},
+                         None, None, 1, 1)
+        classes = {item["code"]: item for item in result["classes"]}
+        self.assertEqual(classes[1]["cell_count"], 3)
+        self.assertEqual(classes[1]["area_m2"], 48.0)
+        self.assertEqual(classes[1]["perimeter_m"], 32.0)
+        self.assertEqual(classes[1]["component_count_4_connected"], 1)
+        self.assertEqual(classes[2]["cell_count"], 3)
+        self.assertEqual(classes[2]["area_m2"], 48.0)
+        self.assertEqual(len(result["adjacency"]), 1)
+        self.assertEqual(result["adjacency"][0]["shared_boundary_m"], 12.0)
+
+    def test_disconnected_components(self):
+        raster = bytes([1, 0, 0, 0, 1])
+        result = extract(raster, 5, 1, 4.0, {}, None, None, 1, 1)
+        item = next(x for x in result["classes"] if x["code"] == 1)
+        self.assertEqual(item["component_count_4_connected"], 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

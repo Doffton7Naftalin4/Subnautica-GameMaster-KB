@@ -23,6 +23,7 @@ cd ~/subnautica-kb
 # положите schema_v2.sql в эту папку
 sqlite3 subnautica.db < schema_v2.sql
 sqlite3 subnautica.db "PRAGMA foreign_keys=ON; PRAGMA integrity_check;"
+python tools/test_sqlite_schema.py
 ```
 
 Если сборка SQLite не содержит FTS5, команда создания виртуальной таблицы завершится ошибкой. Установите пакет SQLite из репозитория Termux; не заменяйте FTS5 обычной таблицей.

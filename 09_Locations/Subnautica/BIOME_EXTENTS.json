@@ -1,0 +1,203 @@
+{
+  "game": "Subnautica",
+  "coordinate_system": {
+    "axes": "X east-west, Y vertical/depth, Z north-south",
+    "surface_y": 0,
+    "underwater_y": "negative",
+    "map_grid": "1024 × 1024 cells at 4 m per cell in extracted terrain/biome datasets",
+    "map_grid_extent_m": [
+      4096,
+      4096
+    ]
+  },
+  "dimensions_method": "For entries with area only, equivalent_square_side_m = sqrt(area_km2)*1000. This is a scale comparison, NOT the biome's actual length, width, or bounding box.",
+  "map_extent_reference": {
+    "approximate_playable_crater_extent_m": [
+      3500,
+      3500
+    ],
+    "full_grid_extent_m": [
+      4000,
+      4000
+    ],
+    "confidence": "community_estimate"
+  },
+  "biomes": [
+    {
+      "name": "Safe Shallows",
+      "area_km2": 0.37,
+      "equivalent_square_side_m": 608,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Mountains",
+      "area_km2": 1.18,
+      "equivalent_square_side_m": 1086,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Kelp Forest",
+      "area_km2": 0.52,
+      "equivalent_square_side_m": 721,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Crash Zone",
+      "area_km2": 2.19,
+      "equivalent_square_side_m": 1480,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Sparse Reef",
+      "area_km2": 0.31,
+      "equivalent_square_side_m": 557,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Grassy Plateaus",
+      "area_km2": 0.74,
+      "equivalent_square_side_m": 860,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Underwater Islands",
+      "area_km2": 0.37,
+      "equivalent_square_side_m": 608,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Mushroom Forest",
+      "area_km2": 0.68,
+      "equivalent_square_side_m": 825,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Crag Field",
+      "area_km2": 0.54,
+      "equivalent_square_side_m": 735,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Bulb Zone",
+      "area_km2": 0.6,
+      "equivalent_square_side_m": 775,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Sea Treader Path",
+      "area_km2": 0.42,
+      "equivalent_square_side_m": 648,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Blood Kelp Zone",
+      "area_km2": 0.69,
+      "equivalent_square_side_m": 831,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Dunes",
+      "area_km2": 1.29,
+      "equivalent_square_side_m": 1136,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Grand Reef",
+      "area_km2": 1.13,
+      "equivalent_square_side_m": 1063,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Crater Edge",
+      "area_km2": 5.75,
+      "equivalent_square_side_m": 2398,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Jellyshroom Caves",
+      "area_km2": 0.2,
+      "equivalent_square_side_m": 447,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Lost River",
+      "area_km2": 1.11,
+      "equivalent_square_side_m": 1054,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Inactive Lava Zone",
+      "area_km2": 0.77,
+      "equivalent_square_side_m": 877,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    },
+    {
+      "name": "Lava Lakes",
+      "area_km2": 0.49,
+      "equivalent_square_side_m": 700,
+      "actual_bbox_xz_m": null,
+      "actual_length_m": null,
+      "actual_width_m": null,
+      "dimension_status": "area_known_bbox_not_published"
+    }
+  ],
+  "sources": [
+    "https://wikily.gg/subnautica/biomes/",
+    "https://blog.rocketsoup.net/2024/07/16/subnautica-maps/",
+    "https://subnauticainteractivemap.com/"
+  ]
+}

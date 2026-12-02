@@ -30,6 +30,19 @@ class RasterMetricsTests(unittest.TestCase):
         item = next(x for x in result["classes"] if x["code"] == 1)
         self.assertEqual(item["component_count_4_connected"], 2)
 
+    def test_affine_area_perimeter_and_boundary_lengths(self):
+        transform = {"a": 2.0, "b": 0.0, "c": 10.0,
+                     "d": 0.0, "e": -3.0, "f": 20.0}
+        result = extract(bytes([1, 2]), 2, 1, 4.0, {}, None, None, 1, 1, transform)
+        classes = {item["code"]: item for item in result["classes"]}
+        self.assertEqual(classes[1]["area_m2"], 6.0)
+        self.assertEqual(classes[1]["perimeter_m"], 10.0)
+        self.assertEqual(classes[1]["bounds_world_xz_m"]["min_x"], 9.0)
+        self.assertEqual(classes[1]["bounds_world_xz_m"]["max_x"], 11.0)
+        self.assertEqual(classes[1]["bounds_world_xz_m"]["min_z"], 18.5)
+        self.assertEqual(classes[1]["bounds_world_xz_m"]["max_z"], 21.5)
+        self.assertEqual(result["adjacency"][0]["shared_boundary_m"], 3.0)
+
     def test_affine_coordinate_calibration(self):
         points = [
             {"col": 0, "row": 0, "x": -100, "z": 200},

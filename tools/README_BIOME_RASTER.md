@@ -22,6 +22,14 @@ python tools/extract_biome_raster.py /path/to/biomeMap.bin \
   --output biome_raster_analysis.json
 ```
 
+Для цветной PNG-карты Below Zero (нужен Pillow: `pip install Pillow`):
+```bash
+python tools/extract_biome_raster.py /path/to/biomeMap.png \
+  --png --labels /path/to/biome_colours.csv \
+  --cell-size 4 --output below_zero_biomes.json
+```
+CSV для PNG: первый столбец — цвет `#RRGGBB`, последний — название класса. Без таблицы имён скрипт сохранит RGB-цвета как имена классов.
+
 Если файл карты имеет другой размер, укажи `--width` и `--height`.
 
 ## Перевод координат растра в игровые X/Z
@@ -61,3 +69,13 @@ python -m unittest discover -s tests
 - Below Zero: https://pindrop.gg/subnautica-below-zero/biomes
 
 Скрипт создаёт точные метрики исходного растра, но не заменяет проверку калибровки мировых координат и не строит 3D-геометрию пещер.
+
+
+## Где искать игровые файлы (Steam, Windows)
+
+Ориентировочные пути, зависящие от установки и версии:
+
+- Subnautica: `Subnautica\Subnautica_Data\StreamingAssets\SNUnmanagedData\Build18\biomeMap.bin` и рядом `biomes.csv`.
+- Below Zero: `SubnauticaZero\SubnauticaZero_Data\StreamingAssets\SNUnmanagedData\Expansion\biomeMap.png`.
+
+Для Subnautica 2 структура данных меняется между сборками Early Access; универсальный путь к карте биомов не подтверждён. Не использовать старые координатные маски для новой версии без сверки.

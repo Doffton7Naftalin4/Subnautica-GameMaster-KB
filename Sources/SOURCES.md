@@ -124,3 +124,10 @@
 - Below Zero coordinate guide — координаты входов Koppa Mining Site, Glacial Connection, Crystal Caves, Deep Twisty Bridges, Ice Sheet и др.: https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates-1812747/
 - Below Zero area depths and baked-slot extents: https://pindrop.gg/subnautica-below-zero/biomes
 - Below Zero cave-system overview (older guide; cross-check against current game-file data): https://steamcommunity.com/sharedfiles/filedetails/?id=2486384698
+
+
+## Координатные системы
+
+- Subnautica Interactive Map — пример мировых X/Y/Z и подсказка F1: https://subnauticainteractivemap.com/map/
+- Below Zero map coordinates and cave entrances: https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates-1812747/
+- Subnautica 2 map offsets relative to Lifepod: https://playtested.guide/subnautica-2/guides/map/

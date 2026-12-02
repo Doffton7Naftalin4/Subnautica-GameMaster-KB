@@ -1,0 +1,37 @@
+{
+  "game": "Subnautica",
+  "dataset": "Terrain-decoded sea-cave openings",
+  "total_openings": 271,
+  "source": "https://pindrop.gg/subnautica/map?cat=cave-entrance",
+  "source_update": "2026-11-07",
+  "game_build": "Steam build 20241558 (2025-10-03); PinDrop describes map pins as data from game build 2025-08-12 where applicable",
+  "terrain_method": "Author-decoded game terrain octrees; base map resolution 1 metre per pixel. Openings are locations where a cave system opens to the open sea.",
+  "published_depth_distribution": [
+    {
+      "depth_band": "Above sea level / land and ice",
+      "count": 12
+    },
+    {
+      "depth_band": "0–200 m",
+      "count": 78
+    },
+    {
+      "depth_band": "200–500 m",
+      "count": 176
+    },
+    {
+      "depth_band": "Deeper than 500 m",
+      "count": 5
+    }
+  ],
+  "size_attributes": "Each opening reportedly has opening size and cave reach/depth data in the interactive map, but individual measurements are not exposed in the search-index text extraction.",
+  "individual_records": [],
+  "extraction_status": "Aggregate count and depth histogram verified; individual 271 point records and opening-size metrics not yet extracted.",
+  "related_legacy_file": "CAVE_ENTRANCES.json",
+  "legacy_file_note": "CAVE_ENTRANCES.json contains 59 named coordinates from a different interactive-map dataset. Those 59 are not the complete 271 terrain-decoded set and must not be added to 271 as if disjoint.",
+  "sources": [
+    "https://pindrop.gg/subnautica/map?cat=cave-entrance",
+    "https://pindrop.gg/subnautica/site-updates",
+    "https://blog.rocketsoup.net/2024/07/16/subnautica-maps/"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "game": "Subnautica 2",
+  "region": "Tar Delta",
+  "nodes": [
+    "Great Jaw Farms",
+    "Collection Zone",
+    "Homestead Ruins",
+    "Tar Trenches",
+    "Tar Flats"
+  ],
+  "edges": [],
+  "status": "descriptive_layout_only",
+  "caveat": "Official patch notes identify the five biomes but do not publish their polygons or adjacency pairs. Community guide gives approximate compass-sector locations only. Do not infer shared boundaries from those descriptions.",
+  "source_official": "https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update",
+  "source_guide": "https://subnautica2.guide/wikis/tar-delta"
+}

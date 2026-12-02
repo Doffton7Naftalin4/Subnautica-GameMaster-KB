@@ -1,0 +1,18 @@
+{
+  "game": "Subnautica 2",
+  "region": "Tar Delta",
+  "current_biome_set_official": [
+    "Great Jaw Farms",
+    "Collection Zone",
+    "Homestead Ruins",
+    "Tar Trenches",
+    "Tar Flats"
+  ],
+  "published_entrance_count": null,
+  "records": [],
+  "status": "not_yet_published_or_extracted",
+  "coordinate_system": "Current Early Access world coordinate frame must be confirmed from the matching game build.",
+  "caveat": "No verified coordinate list for Tar Delta cave entrances was found in the official Tar Trek notes or the available map guide. Do not copy Subnautica/Below Zero coordinates or infer cave mouths from screenshots.",
+  "source_official": "https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update",
+  "next_step": "Extract current build map/POI data or survey entrances in-game with coordinate overlay."
+}

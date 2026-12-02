@@ -841,21 +841,21 @@
       "neighbours": [
         {
           "name": "Safe Shallows",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Kelp Forest",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grassy Plateaus",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -868,14 +868,14 @@
       "neighbours": [
         {
           "name": "Northern Blood Kelp Zone",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Blood Kelp Trench",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -889,14 +889,14 @@
         },
         {
           "name": "Mountains",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Bulb Zone",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -916,7 +916,7 @@
       "neighbours": [
         {
           "name": "Grand Reef",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -936,42 +936,42 @@
       "neighbours": [
         {
           "name": "Grand Reef",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grassy Plateaus",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Blood Kelp Trench",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sea Treader's Path",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Kelp Forest",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sparse Reef",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "deep_route",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -984,7 +984,7 @@
       "neighbours": [
         {
           "name": "Grassy Plateaus",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -997,7 +997,7 @@
       "neighbours": [
         {
           "name": "Sea Treader's Path",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1010,7 +1010,7 @@
       "neighbours": [
         {
           "name": "Underwater Islands",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1023,14 +1023,14 @@
       "neighbours": [
         {
           "name": "Mountains",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Mountain Island",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1043,14 +1043,14 @@
       "neighbours": [
         {
           "name": "Bulb Zone",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Mushroom Forest Caves",
-          "relation_type": "cave_access",
+          "relation_type": "inter_cave_link",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1063,14 +1063,14 @@
       "neighbours": [
         {
           "name": "Grand Reef",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sparse Reef",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1083,7 +1083,7 @@
       "neighbours": [
         {
           "name": "Dunes",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1096,14 +1096,14 @@
       "neighbours": [
         {
           "name": "Blood Kelp Trench",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northern Blood Kelp Zone",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1149,21 +1149,21 @@
       "neighbours": [
         {
           "name": "Northwestern Mushroom Forest",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northeastern Mushroom Forest",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Bulb Zone Caves",
-          "relation_type": "cave_access",
+          "relation_type": "inter_cave_link",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1176,7 +1176,7 @@
       "neighbours": [
         {
           "name": "Safe Shallows",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1189,7 +1189,7 @@
       "neighbours": [
         {
           "name": "Kelp Forest",
-          "relation_type": "map_listed_neighbour",
+          "relation_type": "cave_access",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1202,42 +1202,42 @@
       "neighbours": [
         {
           "name": "Dunes",
-          "relation_type": "void_boundary",
+          "relation_type": "map_listed_neighbour",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Bulb Zone",
-          "relation_type": "void_boundary",
+          "relation_type": "map_listed_neighbour",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Mountains",
-          "relation_type": "void_boundary",
+          "relation_type": "map_listed_neighbour",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crag Field",
-          "relation_type": "void_boundary",
+          "relation_type": "map_listed_neighbour",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crash Zone",
-          "relation_type": "void_boundary",
+          "relation_type": "map_listed_neighbour",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grand Reef",
-          "relation_type": "void_boundary",
+          "relation_type": "map_listed_neighbour",
           "confidence": "individual_biome_page_lists_neighbour",
           "shared_boundary_m": null,
           "boundary_geometry_verified": false
@@ -1252,6 +1252,7 @@
     "Do not infer compass direction, shared border length, travel distance, or polygon area from this graph.",
     "Some pages explicitly state an inferred border. Such edges should retain inferred confidence when extracted in future updates.",
     "Neighbour lists for surface and deep biomes were expanded from individual biome pages. They are source-listed relationships; no shared-boundary length is claimed.",
-    "For caves, the relation means the page associates the cave system with the named surface/deep region; it is not a claim that the cave is directly adjacent in 2D."
+    "For caves, the relation means the page associates the cave system with the named surface/deep region; it is not a claim that the cave is directly adjacent in 2D.",
+    "Adjacency records are directed source-page statements; do not assume reciprocity unless the reverse page also lists the pair."
   ]
 }

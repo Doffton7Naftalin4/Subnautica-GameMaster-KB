@@ -23,11 +23,10 @@
     "Northern Blood Kelp Zone",
     "Blood Kelp Trench",
     "Crag Field",
-    "Crater Edge (Void)",
     "Jellyshroom Cave",
-    "Kelp Forest Caves",
-    "Mushroom Forest Caves",
-    "Safe Shallows Caves",
+    "Lost River",
+    "Deep Grand Reef",
+    "Deep Sparse Reef",
     "Grassy Plateaus Caves",
     "Sea Treader's Tunnel Caves",
     "Underwater Islands Caves",
@@ -36,11 +35,11 @@
     "Grand Reef Caves",
     "Dunes Caves",
     "Blood Kelp Caves",
-    "Deep Grand Reef",
-    "Deep Sparse Reef",
-    "Lost River",
     "Inactive Lava Zone",
-    "Lava Lakes"
+    "Lava Lakes",
+    "Mushroom Forest Caves",
+    "Safe Shallows Caves",
+    "Kelp Forest Caves"
   ],
   "adjacency": [
     {
@@ -48,786 +47,1162 @@
       "neighbours": [
         {
           "name": "Kelp Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grassy Plateaus",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crash Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Dunes",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/safe-shallows/"
     },
     {
       "biome": "Kelp Forest",
       "neighbours": [
         {
           "name": "Safe Shallows",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grassy Plateaus",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northwestern Mushroom Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northeastern Mushroom Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Underwater Islands",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Mountains",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crag Field",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crash Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grand Reef",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sparse Reef",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Dunes",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/kelp-forest/"
     },
     {
       "biome": "Grassy Plateaus",
       "neighbours": [
         {
           "name": "Kelp Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northwestern Mushroom Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Safe Shallows",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sparse Reef",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Blood Kelp Trench",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crag Field",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crash Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Underwater Islands",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Dunes",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/grassy-plateaus/"
     },
     {
       "biome": "Northwestern Mushroom Forest",
       "neighbours": [
         {
           "name": "Dunes",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northern Blood Kelp Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Underwater Islands",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grassy Plateaus",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Kelp Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/northwestern-mushroom-forest/"
     },
     {
       "biome": "Northeastern Mushroom Forest",
       "neighbours": [
         {
           "name": "Bulb Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crash Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Kelp Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Mountains",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/northeastern-mushroom-forest/"
     },
     {
       "biome": "Bulb Zone",
       "neighbours": [
         {
           "name": "Northeastern Mushroom Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crash Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Mountains",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crater Edge (Void)",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/bulb-zone/"
     },
     {
       "biome": "Crash Zone",
       "neighbours": [
         {
           "name": "Kelp Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Safe Shallows",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Bulb Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northeastern Mushroom Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crag Field",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grassy Plateaus",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crash Zone Mesas",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crater Edge (Void)",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/crash-zone/"
     },
     {
       "biome": "Crash Zone Mesas",
       "neighbours": [
         {
           "name": "Crash Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crag Field",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/crash-zone-mesas/"
     },
     {
       "biome": "Dunes",
       "neighbours": [
         {
           "name": "Grassy Plateaus",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sea Treader's Path",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Safe Shallows",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northern Blood Kelp Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Blood Kelp Trench",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northwestern Mushroom Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crater Edge (Void)",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/dunes/"
     },
     {
       "biome": "Grand Reef",
       "neighbours": [
         {
           "name": "Sparse Reef",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crag Field",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sea Treader's Path",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Kelp Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Floating Island",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crater Edge (Void)",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/grand-reef/"
     },
     {
       "biome": "Sparse Reef",
       "neighbours": [
         {
           "name": "Grassy Plateaus",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Blood Kelp Trench",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sea Treader's Path",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grand Reef",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Kelp Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/sparse-reef/"
     },
     {
       "biome": "Sea Treader's Path",
       "neighbours": [
         {
           "name": "Grand Reef",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sparse Reef",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Dunes",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Blood Kelp Trench",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/sea-treaders-path/"
     },
     {
       "biome": "Mountains",
       "neighbours": [
         {
           "name": "Bulb Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northeastern Mushroom Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Underwater Islands",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Kelp Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northern Blood Kelp Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crater Edge (Void)",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Mountain Island",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/mountains/"
     },
     {
       "biome": "Underwater Islands",
       "neighbours": [
         {
           "name": "Northwestern Mushroom Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Mountains",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Kelp Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Northern Blood Kelp Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grassy Plateaus",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/underwater-islands/"
     },
     {
       "biome": "Floating Island",
       "neighbours": [
         {
           "name": "Grand Reef",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/floating-island/"
     },
     {
       "biome": "Mountain Island",
       "neighbours": [
         {
           "name": "Mountains",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/mountain-island/"
     },
     {
       "biome": "Northern Blood Kelp Zone",
       "neighbours": [
         {
           "name": "Northwestern Mushroom Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Underwater Islands",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Mountains",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Dunes",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/blood-kelp-zone/"
     },
     {
       "biome": "Blood Kelp Trench",
       "neighbours": [
         {
           "name": "Dunes",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sparse Reef",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grassy Plateaus",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Sea Treader's Path",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/blood-kelp-trench/"
     },
     {
       "biome": "Crag Field",
       "neighbours": [
         {
           "name": "Grand Reef",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crash Zone",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Kelp Forest",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grassy Plateaus",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crater Edge (Void)",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "void_boundary",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Crash Zone Mesas",
-          "relation_type": "surface_boundary_or_nearby_map_edge",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/crag-field/"
     },
     {
       "biome": "Jellyshroom Cave",
       "neighbours": [
         {
           "name": "Safe Shallows",
-          "relation_type": "subsurface_underlay_access",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Kelp Forest",
-          "relation_type": "subsurface_underlay_access",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Grassy Plateaus",
-          "relation_type": "subsurface_underlay_access",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/jellyshroom-cave/"
     },
     {
       "biome": "Lost River",
       "neighbours": [
         {
           "name": "Northern Blood Kelp Zone",
-          "relation_type": "deep_cave_route",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Blood Kelp Trench",
-          "relation_type": "deep_cave_route",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Deep Grand Reef",
+          "relation_type": "deep_route",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Mountains",
-          "relation_type": "deep_cave_route",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Bulb Zone",
-          "relation_type": "deep_cave_route",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Inactive Lava Zone",
+          "relation_type": "deep_route",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/lost-river/"
     },
     {
       "biome": "Deep Grand Reef",
       "neighbours": [
         {
           "name": "Grand Reef",
-          "relation_type": "subsurface_underlay_access",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Lost River",
+          "relation_type": "deep_route",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/deep-grand-reef/"
     },
     {
       "biome": "Deep Sparse Reef",
       "neighbours": [
         {
-          "name": "Sparse Reef",
-          "relation_type": "subsurface_underlay_access",
-          "confidence": "page_listed_neighbour",
+          "name": "Grand Reef",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Grassy Plateaus",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         },
         {
           "name": "Blood Kelp Trench",
-          "relation_type": "subsurface_underlay_access",
-          "confidence": "page_listed_neighbour",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Sea Treader's Path",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Kelp Forest",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Sparse Reef",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
           "boundary_geometry_verified": false
         }
       ],
-      "source_url": "https://subnauticainteractivemap.com/biomes/"
+      "source_url": "https://subnauticainteractivemap.com/biomes/deep-sparse-reef/"
+    },
+    {
+      "biome": "Grassy Plateaus Caves",
+      "neighbours": [
+        {
+          "name": "Grassy Plateaus",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/grassy-plateaus-caves/"
+    },
+    {
+      "biome": "Sea Treader's Tunnel Caves",
+      "neighbours": [
+        {
+          "name": "Sea Treader's Path",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/sea-treaders-tunnel-caves/"
+    },
+    {
+      "biome": "Underwater Islands Caves",
+      "neighbours": [
+        {
+          "name": "Underwater Islands",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/underwater-islands-caves/"
+    },
+    {
+      "biome": "Mountains Caves",
+      "neighbours": [
+        {
+          "name": "Mountains",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Mountain Island",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/mountains-caves/"
+    },
+    {
+      "biome": "Bulb Zone Caves",
+      "neighbours": [
+        {
+          "name": "Bulb Zone",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Mushroom Forest Caves",
+          "relation_type": "cave_access",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/bulb-zone-caves/"
+    },
+    {
+      "biome": "Grand Reef Caves",
+      "neighbours": [
+        {
+          "name": "Grand Reef",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Sparse Reef",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/grand-reef-caves/"
+    },
+    {
+      "biome": "Dunes Caves",
+      "neighbours": [
+        {
+          "name": "Dunes",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/dunes-caves/"
+    },
+    {
+      "biome": "Blood Kelp Caves",
+      "neighbours": [
+        {
+          "name": "Blood Kelp Trench",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Northern Blood Kelp Zone",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/blood-kelp-caves/"
+    },
+    {
+      "biome": "Inactive Lava Zone",
+      "neighbours": [
+        {
+          "name": "Lost River",
+          "relation_type": "deep_route",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Lava Lakes",
+          "relation_type": "deep_route",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/inactive-lava-zone/"
+    },
+    {
+      "biome": "Lava Lakes",
+      "neighbours": [
+        {
+          "name": "Inactive Lava Zone",
+          "relation_type": "deep_route",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/lava-lakes/"
+    },
+    {
+      "biome": "Mushroom Forest Caves",
+      "neighbours": [
+        {
+          "name": "Northwestern Mushroom Forest",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Northeastern Mushroom Forest",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        },
+        {
+          "name": "Bulb Zone Caves",
+          "relation_type": "cave_access",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/mushroom-forest-caves/"
+    },
+    {
+      "biome": "Safe Shallows Caves",
+      "neighbours": [
+        {
+          "name": "Safe Shallows",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/safe-shallows-caves/"
+    },
+    {
+      "biome": "Kelp Forest Caves",
+      "neighbours": [
+        {
+          "name": "Kelp Forest",
+          "relation_type": "map_listed_neighbour",
+          "confidence": "individual_biome_page_lists_neighbour",
+          "shared_boundary_m": null,
+          "boundary_geometry_verified": false
+        }
+      ],
+      "source_url": "https://subnauticainteractivemap.com/biomes/kelp-forest-caves/"
     }
   ],
   "notes": [
     "Neighbouring biomes can mean an actual border, a nearby transition, an underlay cave access, or a connected deep route. relation_type separates these where known.",
     "Individual page neighbour lists can include cave systems and deep regions, not only surface biome boundaries.",
     "Do not infer compass direction, shared border length, travel distance, or polygon area from this graph.",
-    "Some pages explicitly state an inferred border. Such edges should retain inferred confidence when extracted in future updates."
+    "Some pages explicitly state an inferred border. Such edges should retain inferred confidence when extracted in future updates.",
+    "Neighbour lists for surface and deep biomes were expanded from individual biome pages. They are source-listed relationships; no shared-boundary length is claimed.",
+    "For caves, the relation means the page associates the cave system with the named surface/deep region; it is not a claim that the cave is directly adjacent in 2D."
   ]
 }

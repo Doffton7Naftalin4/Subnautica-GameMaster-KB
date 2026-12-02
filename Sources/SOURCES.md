@@ -115,3 +115,12 @@
 - Общая JSON-схема геометрии биомов: `Schemas/biome_geometry.schema.json`.
 
 **Ограничение:** анализатор готов, но для получения точного графа соседства и bounding boxes необходимо иметь исходные файлы raster и CSV именно той сборки игры, для которой делается экспорт. До получения исходных байтов нельзя заявлять, что границы уже вычислены.
+
+
+## Подземные сети и переходы
+
+- Subnautica Interactive Map — описания подземных областей, глубин, количества входов и переходов между пещерными системами: https://subnauticainteractivemap.com/biomes/
+- Subnautica Crater Map — координаты входов в Jellyshroom Cave, Deep Grand Reef, Lost River, Inactive Lava Zone и Lava Lakes: https://subnautica.fandom.com/wiki/Crater_Map
+- Below Zero coordinate guide — координаты входов Koppa Mining Site, Glacial Connection, Crystal Caves, Deep Twisty Bridges, Ice Sheet и др.: https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates-1812747/
+- Below Zero area depths and baked-slot extents: https://pindrop.gg/subnautica-below-zero/biomes
+- Below Zero cave-system overview (older guide; cross-check against current game-file data): https://steamcommunity.com/sharedfiles/filedetails/?id=2486384698

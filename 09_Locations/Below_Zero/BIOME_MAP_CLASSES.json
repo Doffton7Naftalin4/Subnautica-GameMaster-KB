@@ -1,0 +1,283 @@
+{
+  "game": "Subnautica: Below Zero",
+  "map_grid": {
+    "width_cells": 1024,
+    "height_cells": 1024,
+    "cell_width_m": 4,
+    "cell_height_m": 4,
+    "cell_area_m2": 16,
+    "grid_extent_m": [
+      4096,
+      4096
+    ]
+  },
+  "source": "https://pindrop.gg/subnautica-below-zero/biomes",
+  "source_updated": "2026-11-26",
+  "game_data_build": "2025-08-12",
+  "count_classes": 23,
+  "classes": [
+    {
+      "class_id": "eastarctic",
+      "game_name": "East Iceberg Zone",
+      "grid_cells": 25069,
+      "grid_area_km2": 0.401104,
+      "biome_page": "East Iceberg Zone",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "deepArctic",
+      "game_name": "Deep Arctic",
+      "grid_cells": 0,
+      "grid_area_km2": 0,
+      "biome_page": null,
+      "status": "spawner_area_only_33_baked_slots"
+    },
+    {
+      "class_id": "sparseArctic",
+      "game_name": "Sparse Arctic Zone",
+      "grid_cells": 18082,
+      "grid_area_km2": 0.289312,
+      "biome_page": "Sparse Arctic Zone",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "arcticKelp",
+      "game_name": "Arctic Kelp",
+      "grid_cells": 9898,
+      "grid_area_km2": 0.158368,
+      "biome_page": "Arctic Kelp",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "arctic2",
+      "game_name": "Arctic (class 2)",
+      "grid_cells": 0,
+      "grid_area_km2": 0,
+      "biome_page": null,
+      "status": "no_cells_no_named_slot_table"
+    },
+    {
+      "class_id": "glacialBasin",
+      "game_name": "Glacial Basin",
+      "grid_cells": 28084,
+      "grid_area_km2": 0.449344,
+      "biome_page": "Glacial Basin",
+      "status": "mapped_class_underwater_merged"
+    },
+    {
+      "class_id": "twistyBridges",
+      "game_name": "Twisty Bridges",
+      "grid_cells": 0,
+      "grid_area_km2": 0,
+      "biome_page": "Twisty Bridges",
+      "status": "deep_variant_spawner_slots_only"
+    },
+    {
+      "class_id": "twistyBridges_Shallow",
+      "game_name": "Shallow Twisty Bridges",
+      "grid_cells": 17139,
+      "grid_area_km2": 0.274224,
+      "biome_page": "Twisty Bridges",
+      "status": "mapped_class_merged_with_deep_variant"
+    },
+    {
+      "class_id": "glacier",
+      "game_name": "Glacier",
+      "grid_cells": 0,
+      "grid_area_km2": 0,
+      "biome_page": null,
+      "status": "spawner_area_only_65_baked_slots"
+    },
+    {
+      "class_id": "lilyPads",
+      "game_name": "Lily Pads",
+      "grid_cells": 37452,
+      "grid_area_km2": 0.599232,
+      "biome_page": "Lily Pads",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "thermalSpires",
+      "game_name": "Thermal Spires",
+      "grid_cells": 18377,
+      "grid_area_km2": 0.294032,
+      "biome_page": "Thermal Spires",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "treeSpires",
+      "game_name": "Tree Spires",
+      "grid_cells": 17141,
+      "grid_area_km2": 0.274256,
+      "biome_page": "Tree Spires",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "rocketArea",
+      "game_name": "Delta Island",
+      "grid_cells": 3099,
+      "grid_area_km2": 0.049584,
+      "biome_page": "Delta Island",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "purpleVents",
+      "game_name": "Purple Vents",
+      "grid_cells": 15805,
+      "grid_area_km2": 0.25288,
+      "biome_page": "Purple Vents",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "hoverZone3",
+      "game_name": "Hover Zone 3",
+      "grid_cells": 0,
+      "grid_area_km2": 0,
+      "biome_page": null,
+      "status": "no_cells_no_baked_slots"
+    },
+    {
+      "class_id": "startZone",
+      "game_name": "Outpost Zero",
+      "grid_cells": 2829,
+      "grid_area_km2": 0.045264,
+      "biome_page": "Outpost Zero",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "tundraVoid",
+      "game_name": "Tundra void",
+      "grid_cells": 471583,
+      "grid_area_km2": 7.545328,
+      "biome_page": null,
+      "status": "outside_map_void"
+    },
+    {
+      "class_id": "waterVoid",
+      "game_name": "The Void",
+      "grid_cells": 287359,
+      "grid_area_km2": 4.597744,
+      "biome_page": null,
+      "status": "outside_map_open_water"
+    },
+    {
+      "class_id": "arcticSpires",
+      "game_name": "Arctic Spires",
+      "grid_cells": 38344,
+      "grid_area_km2": 0.613504,
+      "biome_page": "Arctic Spires",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "worldEdge",
+      "game_name": "World Edge",
+      "grid_cells": 33694,
+      "grid_area_km2": 0.539104,
+      "biome_page": null,
+      "status": "map_boundary_band"
+    },
+    {
+      "class_id": "glacialBay",
+      "game_name": "Glacial Bay",
+      "grid_cells": 7454,
+      "grid_area_km2": 0.119264,
+      "biome_page": "Glacial Bay",
+      "status": "mapped_class"
+    },
+    {
+      "class_id": "glacialBasin_Underwater",
+      "game_name": "Glacial Basin (underwater)",
+      "grid_cells": 1463,
+      "grid_area_km2": 0.023408,
+      "biome_page": "Glacial Basin",
+      "status": "mapped_class_merged"
+    },
+    {
+      "class_id": "westArctic",
+      "game_name": "West Iceberg Zone",
+      "grid_cells": 15704,
+      "grid_area_km2": 0.251264,
+      "biome_page": "West Iceberg Zone",
+      "status": "mapped_class"
+    }
+  ],
+  "named_spawner_areas_without_own_grid_class": [
+    {
+      "name": "Glacial Pass",
+      "baked_slots": 7297,
+      "depth_m": [
+        59,
+        233
+      ]
+    },
+    {
+      "name": "Crystal Caverns",
+      "baked_slots": 77022,
+      "depth_m": [
+        148,
+        842
+      ]
+    },
+    {
+      "name": "Fabricator Caverns",
+      "baked_slots": 27620,
+      "depth_m": [
+        637,
+        1119
+      ]
+    },
+    {
+      "name": "Koppa Mining Site",
+      "baked_slots": 8852,
+      "depth_m": [
+        98,
+        328
+      ]
+    }
+  ],
+  "additional_spawner_areas_without_biome_page": [
+    {
+      "name": "WorldEdge",
+      "baked_slots": 14080
+    },
+    {
+      "name": "MargArea",
+      "baked_slots": 9627
+    },
+    {
+      "name": "IceSheet",
+      "baked_slots": 7128
+    },
+    {
+      "name": "Arctic",
+      "baked_slots": 3998
+    },
+    {
+      "name": "ArcticCaldera",
+      "baked_slots": 3844
+    },
+    {
+      "name": "MethaneIceCave",
+      "baked_slots": 2409
+    },
+    {
+      "name": "Glacier_Generic",
+      "baked_slots": 65
+    },
+    {
+      "name": "DeepArctic",
+      "baked_slots": 33
+    },
+    {
+      "name": "HotSprings",
+      "baked_slots": 25
+    }
+  ],
+  "interpretation": [
+    "A 2D biome class raster is not a full 3D biome map.",
+    "Several underground named regions exist only in spawner tables and have no unique raster class.",
+    "Zero grid cells does not necessarily mean an area is absent from the game; it can still have baked spawn slots.",
+    "Outpost Zero has no biome baked slots in the table despite a non-zero mapped area.",
+    "Tundra void and The Void are outside-map classes, not playable biome areas."
+  ]
+}

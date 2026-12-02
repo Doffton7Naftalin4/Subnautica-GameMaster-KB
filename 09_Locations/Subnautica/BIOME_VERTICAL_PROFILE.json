@@ -171,5 +171,140 @@
     "Some entries are structures or cave regions rather than surface biomes; retain their category distinction in other registries.",
     "Crater Edge is a special world boundary/void region; no comparable seabed range is given.",
     "Do not infer biome height, water depth above terrain, or object coordinates from these ranges."
-  ]
+  ],
+  "secondary_measurement": {
+    "source": "https://wikily.gg/subnautica/biomes/",
+    "method": "middle 90 percent of seafloor depth points; for caves, depth of cave floor",
+    "values": [
+      {
+        "name": "Safe Shallows",
+        "min_depth_m": 10,
+        "max_depth_m": 73,
+        "median_depth_m": 30,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Kelp Forest",
+        "min_depth_m": 30,
+        "max_depth_m": 116,
+        "median_depth_m": 60,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Grassy Plateaus",
+        "min_depth_m": 67,
+        "max_depth_m": 148,
+        "median_depth_m": 105,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Mushroom Forest",
+        "min_depth_m": 118,
+        "max_depth_m": 228,
+        "median_depth_m": 186,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Underwater Islands",
+        "min_depth_m": 51,
+        "max_depth_m": 502,
+        "median_depth_m": 244,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Bulb Zone",
+        "min_depth_m": 180,
+        "max_depth_m": 474,
+        "median_depth_m": 261,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Mountains",
+        "min_depth_m": 160,
+        "max_depth_m": 383,
+        "median_depth_m": 272,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Sparse Reef",
+        "min_depth_m": 94,
+        "max_depth_m": 475,
+        "median_depth_m": 322,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Dunes",
+        "min_depth_m": 190,
+        "max_depth_m": 435,
+        "median_depth_m": 327,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Crash Zone",
+        "min_depth_m": 203,
+        "max_depth_m": 478,
+        "median_depth_m": 336,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Grand Reef",
+        "min_depth_m": 231,
+        "max_depth_m": 486,
+        "median_depth_m": 369,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Blood Kelp Zone (south)",
+        "min_depth_m": 231,
+        "max_depth_m": 527,
+        "median_depth_m": 397,
+        "metric": "seafloor_depth"
+      },
+      {
+        "name": "Jellyshroom Caves",
+        "min_depth_m": 174,
+        "max_depth_m": 303,
+        "median_depth_m": null,
+        "metric": "cave_floor_depth"
+      },
+      {
+        "name": "Lost River",
+        "min_depth_m": 452,
+        "max_depth_m": 996,
+        "median_depth_m": null,
+        "metric": "cave_floor_depth"
+      },
+      {
+        "name": "Inactive Lava Zone",
+        "min_depth_m": 1013,
+        "max_depth_m": 1380,
+        "median_depth_m": null,
+        "metric": "cave_floor_depth"
+      },
+      {
+        "name": "Lava Lakes",
+        "min_depth_m": 1347,
+        "max_depth_m": 1613,
+        "median_depth_m": null,
+        "metric": "cave_floor_depth"
+      }
+    ],
+    "split_regions": [
+      {
+        "name": "Blood Kelp Zone (south)",
+        "area_km2": 0.12
+      },
+      {
+        "name": "Blood Kelp Zone (north)",
+        "area_km2": 0.57
+      },
+      {
+        "name": "Blood Kelp Zone combined",
+        "area_km2": 0.69,
+        "note": "Sum of north and south areas; do not treat as a single contiguous polygon."
+      }
+    ],
+    "caveat": "This secondary source uses the middle 90% of terrain depth samples and a median. It is not expected to match the SN Database's typical seafloor range exactly. Store both measurements with source/method labels; do not average them."
+  },
+  "methodology_note": "The primary min/max fields in this file come from SN Database. The secondary_measurement object stores Wikily's distinct middle-90%-of-seafloor method. Disagreement between sources is preserved rather than silently reconciled."
 }

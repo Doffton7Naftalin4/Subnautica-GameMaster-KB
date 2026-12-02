@@ -105,3 +105,13 @@
 - Dexerto Below Zero coordinate guide — опубликованные координаты отдельных пещерных входов, включая ледяные и подводные пещеры. https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates-1812747/ (проверено 2026-12-02).
 
 **Методика Below Zero:** площадь карты и количество baked slots — разные показатели. Площадь 2D класса вычисляется как число raster cells × 16 м²; подземные области без класса на плоской карте могут иметь baked slots и диапазон глубины, но не отдельную 2D площадь. Диапазон области считается по высотам baked slots; положительная отметка над уровнем моря должна храниться как высота, не как глубина.
+
+
+## Точные вертикальные профили и анализатор границ
+
+- PinDrop Below Zero biome table (обновлено 2026-11-26): 18 named areas, depth min/max по высотам baked slots, площадь, baked-slot count и полная таблица 23 классов 2D biome grid: https://pindrop.gg/subnautica-below-zero/biomes
+- Subnautica vertical depth guide and biome map references: https://www.subnauticadatabase.com/subnautica/biomes/ ; https://subnauticainteractivemap.com/biomes/
+- Добавлен собственный воспроизводимый анализатор `Tools/biome_raster_analyzer.py`. Он вычисляет площади, grid bounding boxes, число раздельных компонент, общие границы по 4-связности и диагональные касания по исходному raster. Инструкция: `Tools/README_BIOME_RASTER_ANALYZER.md`.
+- Общая JSON-схема геометрии биомов: `Schemas/biome_geometry.schema.json`.
+
+**Ограничение:** анализатор готов, но для получения точного графа соседства и bounding boxes необходимо иметь исходные файлы raster и CSV именно той сборки игры, для которой делается экспорт. До получения исходных байтов нельзя заявлять, что границы уже вычислены.

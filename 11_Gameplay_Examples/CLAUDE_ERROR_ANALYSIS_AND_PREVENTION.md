@@ -181,3 +181,44 @@ Other error categories in this document are review labels and validation require
 - Full page-by-page audit, including dedicated movement/depth/time/oxygen/hunger/hydration analysis: **still in progress**.
 - The initial report uses extracted-text line references, not PDF page numbers, and deduplicates repeated overlapping passages from Claude 5.pdf and Claude 6.pdf.
 - This document remains the prevention specification; the findings report contains observed incidents and evidence.
+
+
+## 10. NPC autonomy: operational simulation rules
+
+The second focused NPC audit found both genuine independent behavior and recurring failures. Do not label every NPC as passive: Kesha independently left the base and followed the player for his own motive; the crew continued separate tasks during an hour-long wait; Mark used a shared resource after the user explicitly established the shared-resource rule; and the crew initiated a radio check while the player was away. These are positive examples to preserve.
+
+The same audit found that autonomy is intermittent rather than reliably persistent. A later scene placed companions at the surface when they were actually waiting in capsule 12. Repeated routine summaries also risk reducing characters to static roles. See `CLAUDE_AUDIT_NPC_AUTONOMY_CONTINUITY_PASS2.md`.
+
+### Additional classification codes
+
+| Code | Category | Typical symptom |
+|---|---|---|
+| NPC-05 | Independent NPC initiative | NPC independently starts a plausible action or trip for a personal/assigned motive |
+| NPC-06 | Conditional cooperation | NPC bargains, refuses, delays, or chooses whether to help rather than obeying automatically |
+| NPC-07 | Resource-permission boundary | NPC uses shared resources only under established permissions and leaves player-held/reserved items alone |
+| NPC-08 | Situational NPC communication | NPC initiates relevant dialogue/contact based on concern, events, relationships, or task coordination |
+
+These are descriptive codes, not automatically error codes. Use them to record positive evidence as well as failures.
+
+### Required NPC task record
+
+For each active task, store:
+- task ID and owner;
+- goal and reason the NPC chose it;
+- current location and destination;
+- required tools, materials, permissions, and energy;
+- start time, expected duration, and progress;
+- interruption conditions and risks;
+- last decision and next decision point;
+- completion, failure, or cancellation result.
+
+When time passes, advance NPC tasks in chronological order. A compressed summary is allowed only after the underlying time, movement, resource use, and state transitions have been reconciled. A single “one hour later” narration must not be used to invent arbitrary completed actions.
+
+### NPC movement and scene admission
+
+Before narrating an NPC in a scene, check the location ledger. If the NPC is elsewhere, establish a traversable route and account for travel time, vehicle capacity, oxygen, and other constraints. Radio contact does not imply physical arrival. A character must never be moved to a convenient scene merely to provide dialogue or assistance.
+
+### Routine progression
+
+A routine is a default behavior, not a permanent state. Work, cooking, journaling, sleep, observation, and maintenance must have meaningful progress or changing conditions. When a task finishes, the NPC chooses a new task based on goals, needs, personality, available resources, and current events. Repeating the same status phrase without state change is not evidence of autonomy.
+

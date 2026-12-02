@@ -9,161 +9,216 @@
       "min_depth_m": 0,
       "max_depth_m": 64,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "wreck_region",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Floating Islands",
       "min_depth_m": 0,
       "max_depth_m": 268,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_landmark",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Safe Shallows",
       "min_depth_m": 12,
       "max_depth_m": 78,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Mountains",
       "min_depth_m": 28,
       "max_depth_m": 540,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Kelp Forest",
       "min_depth_m": 33,
       "max_depth_m": 137,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Crash Zone",
       "min_depth_m": 36,
       "max_depth_m": 512,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Sparse Reef",
       "min_depth_m": 59,
       "max_depth_m": 281,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Grassy Plateaus",
       "min_depth_m": 68,
       "max_depth_m": 194,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Underwater Islands",
       "min_depth_m": 69,
       "max_depth_m": 507,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Mushroom Forest",
       "min_depth_m": 112,
       "max_depth_m": 236,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Crag Field",
       "min_depth_m": 155,
       "max_depth_m": 441,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Jellyshroom Caves",
       "min_depth_m": 174,
       "max_depth_m": 289,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "cave_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Bulb Zone",
       "min_depth_m": 189,
       "max_depth_m": 480,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Sea Treader's Path",
       "min_depth_m": 192,
       "max_depth_m": 445,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Blood Kelp Zone",
       "min_depth_m": 219,
       "max_depth_m": 593,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome_aggregated",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Dunes",
       "min_depth_m": 220,
       "max_depth_m": 458,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Grand Reef",
       "min_depth_m": 224,
       "max_depth_m": 484,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "surface_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Deep Grand Reef",
       "min_depth_m": 426,
       "max_depth_m": 576,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "deep_cave_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Lost River",
       "min_depth_m": 587,
       "max_depth_m": 938,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "deep_cave_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Inactive Lava Zone",
       "min_depth_m": 1038,
       "max_depth_m": 1306,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "deep_cave_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Lava Lakes",
       "min_depth_m": 1332,
       "max_depth_m": 1464,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "deep_cave_biome",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Primary Containment Facility",
       "min_depth_m": 1558,
       "max_depth_m": 1621,
       "status": "source_reported_typical_seafloor_range",
-      "confidence": "community_map_database"
+      "confidence": "community_map_database",
+      "category": "alien_structure",
+      "metric": "typical_seafloor_depth_range"
     },
     {
       "name": "Crater Edge",
       "min_depth_m": null,
       "max_depth_m": null,
       "status": "not_reported",
-      "confidence": "unknown"
+      "confidence": "unknown",
+      "category": "void_boundary",
+      "metric": "typical_seafloor_depth_range"
+    },
+    {
+      "name": "Deep Sparse Reef",
+      "min_depth_m": 210,
+      "max_depth_m": 290,
+      "category": "deep_cave_biome",
+      "metric": "cave_depth_range",
+      "status": "community_map_guide_range",
+      "confidence": "secondary_guide"
     }
   ],
   "caveat": [
@@ -306,5 +361,9 @@
     ],
     "caveat": "This secondary source uses the middle 90% of terrain depth samples and a median. It is not expected to match the SN Database's typical seafloor range exactly. Store both measurements with source/method labels; do not average them."
   },
-  "methodology_note": "The primary min/max fields in this file come from SN Database. The secondary_measurement object stores Wikily's distinct middle-90%-of-seafloor method. Disagreement between sources is preserved rather than silently reconciled."
+  "methodology_note": "The primary min/max fields in this file come from SN Database. The secondary_measurement object stores Wikily's distinct middle-90%-of-seafloor method. Disagreement between sources is preserved rather than silently reconciled.",
+  "notes": [
+    "Primary Containment Facility is an alien structure, not a natural biome; it is retained here only as a vertical location reference.",
+    "Deep Sparse Reef is included from the interactive map guide, not from the SN Database primary biome table."
+  ]
 }

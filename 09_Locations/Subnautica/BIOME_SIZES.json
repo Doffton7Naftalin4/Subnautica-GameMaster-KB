@@ -151,5 +151,23 @@
       "area_type": "structure_not_biome_area",
       "confidence": "unknown"
     }
-  ]
+  ],
+  "subregion_areas": [
+    {
+      "name": "Blood Kelp Zone (south)",
+      "area_km2": 0.12,
+      "part_of": "Blood Kelp Zone combined"
+    },
+    {
+      "name": "Blood Kelp Zone (north)",
+      "area_km2": 0.57,
+      "part_of": "Blood Kelp Zone combined"
+    },
+    {
+      "name": "Blood Kelp Zone combined",
+      "area_km2": 0.69,
+      "aggregation": "sum of north and south components; not one contiguous polygon"
+    }
+  ],
+  "method_note": "The main area values are source-reported map footprint estimates. Blood Kelp is split into two separate map components; preserve the two subregion records and treat 0.69 km² only as their sum."
 }

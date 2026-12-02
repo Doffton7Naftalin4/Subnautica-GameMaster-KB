@@ -28,3 +28,16 @@
 - Unknown Worlds — официальные заметки обновления Subnautica 2 Tar Trek (1 декабря 2026), подтверждение пяти биомов Tar Delta, объектов Axum и изменений геометрии/коллизий: https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update (проверено 2026-12-02).
 
 **Ограничение:** независимые карты не являются официальными источниками Unknown Worlds. Числа глубины и координаты следует хранить вместе с источником и версией; расхождения между картами не усреднять без проверки.
+
+
+## Соседство биомов и вертикальная география
+
+- SN Database — Subnautica: типичные диапазоны глубины морского дна по биомам; методика основана на глубинах мест появления объектов: https://www.subnauticadatabase.com/subnautica/biomes/ (проверено 2026-12-02).
+- SN Database — Subnautica depth guide: диапазоны глубин дна и связь с пределами глубины транспорта: https://www.subnauticadatabase.com/subnautica/depth-guide/ (проверено 2026-12-02).
+- Subnautica Interactive Map — описание 37 поверхностных/подземных биомов и ориентировочных диапазонов: https://subnauticainteractivemap.com/biomes/ (проверено 2026-12-02).
+- Subnautica Interactive Map — карта 231 маркера, названия биомов и подземных слоёв: https://subnauticainteractivemap.com/map/ (проверено 2026-12-02).
+- SN Database — Below Zero: типичные диапазоны глубины морского дна для 18 основных биомов: https://www.subnauticadatabase.com/below-zero/biomes/ (проверено 2026-12-02).
+- SN Database — Below Zero depth guide: https://www.subnauticadatabase.com/below-zero/depth-guide/ (проверено 2026-12-02).
+- Unknown Worlds — Tar Trek: официальный список пяти биомов Tar Delta; в заметках не опубликована точная схема их смежности и высот: https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update (проверено 2026-12-02).
+
+**Предупреждение о единицах:** диапазон глубины дна, диапазон высоты суши, глубина объекта и вертикальный диапазон всего биома — разные величины. Не объединять их в одно поле.

@@ -232,6 +232,74 @@ def extract(data: bytes, width: int, height: int, cell: float,
     }
 
 
+def polygon_area_m2(geometry: dict) -> float:
+    def ring_area(ring: list) -> float:
+        total = 0.0
+        for i, point in enumerate(ring):
+            nxt = ring[(i + 1) % len(ring)]
+            total += point[0] * nxt[1] - nxt[0] * point[1]
+        return abs(total) / 2.0
+
+    polygons = [geometry["coordinates"]] if geometry["type"] == "Polygon" else geometry["coordinates"]
+    total = 0.0
+    for polygon in polygons:
+        if not polygon:
+            continue
+        total += ring_area(polygon[0])
+        for hole in polygon[1:]:
+            total -= ring_area(hole)
+    return max(0.0, total)
+
+
+def write_geojson(data: bytes, width: int, height: int, cell: float,
+                  labels: dict[int, str], output: Path,
+                  origin_x: float | None, origin_z: float | None,
+                  x_sign: int, z_sign: int) -> int:
+    try:
+        import numpy as np
+        from affine import Affine
+        from rasterio.features import shapes
+    except ImportError as exc:
+        raise RuntimeError(
+            "GeoJSON polygon output requires numpy, affine and rasterio: "
+            "pip install numpy affine rasterio"
+        ) from exc
+
+    raster = np.frombuffer(data, dtype=np.uint8).reshape((height, width))
+    if origin_x is None or origin_z is None:
+        transform = Affine(cell, 0, 0, 0, cell, 0)
+        coordinate_reference = "raster-local metres (origin at upper-left raster corner)"
+    else:
+        transform = Affine(
+            x_sign * cell, 0, origin_x - x_sign * cell / 2,
+            0, z_sign * cell, origin_z - z_sign * cell / 2
+        )
+        coordinate_reference = "calibrated game world X/Z metres"
+    features = []
+    for geometry, value in shapes(raster, connectivity=4, transform=transform):
+        code = int(value)
+        area_m2 = polygon_area_m2(geometry)
+        features.append({
+            "type": "Feature",
+            "geometry": geometry,
+            "properties": {
+                "code": code,
+                "name": labels.get(code, f"UNKNOWN_CODE_{code}"),
+                "area_m2": area_m2,
+                "area_km2": area_m2 / 1_000_000,
+                "connectivity": "4-neighbour"
+            }
+        })
+    collection = {
+        "type": "FeatureCollection",
+        "name": "biome_raster_polygons",
+        "coordinate_reference": coordinate_reference,
+        "features": features
+    }
+    output.write_text(json.dumps(collection, ensure_ascii=False) + "\\n", encoding="utf-8")
+    return len(features)
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("biome_map", type=Path, help="Path to biomeMap.bin")

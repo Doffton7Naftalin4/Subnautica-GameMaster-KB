@@ -131,3 +131,16 @@
 - Subnautica Interactive Map — пример мировых X/Y/Z и подсказка F1: https://subnauticainteractivemap.com/map/
 - Below Zero map coordinates and cave entrances: https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates-1812747/
 - Subnautica 2 map offsets relative to Lifepod: https://playtested.guide/subnautica-2/guides/map/
+
+
+
+## Стартовые предметы и рецепты Subnautica — 2026-12-02
+
+- Subnautica Wiki — Getting Started: стартовые чертежи, выживание, базовые инструменты, баллон и батареи: https://subnautica.fandom.com/wiki/Getting_Started
+- Subnautica Wiki — structured recipe module for original Subnautica: https://subnautica.fandom.com/wiki/Module%3ARecipe/SN
+- Subnautica Wiki — Scanner: функция, батарейное питание, дальность сканирования: https://subnautica.fandom.com/wiki/Scanner_%28Subnautica%29
+- Subnautica Wiki — Survival Knife: применение и урон: https://subnautica.fandom.com/wiki/Survival_Knife_%28Subnautica%29
+- Subnautica Wiki — Standard O₂ Tank: запас кислорода, пустое состояние после изготовления и заполнение в атмосфере: https://subnautica.fandom.com/wiki/Standard_O%E2%82%82_Tank_%28Subnautica%29
+- Subnautica Wiki — Acid Mushroom: сбор и кислотная опасность при разрезании: https://subnautica.fandom.com/wiki/Acid_Mushroom
+
+**Ограничение:** источники community wiki. Записи в первом пакете помечены как probable и verified=0; перед переводом в подтверждённый статус требуется сверка на целевой сборке.

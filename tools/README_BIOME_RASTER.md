@@ -19,7 +19,8 @@
 python tools/extract_biome_raster.py /path/to/biomeMap.bin \
   --labels /path/to/biomes.csv \
   --cell-size 4 \
-  --output biome_raster_analysis.json
+  --output biome_raster_analysis.json \
+  --geojson-output biome_polygons.geojson
 ```
 
 Для цветной PNG-карты Below Zero (нужен Pillow: `pip install Pillow`):
@@ -79,3 +80,12 @@ python -m unittest discover -s tests
 - Below Zero: `SubnauticaZero\SubnauticaZero_Data\StreamingAssets\SNUnmanagedData\Expansion\biomeMap.png`.
 
 Для Subnautica 2 структура данных меняется между сборками Early Access; универсальный путь к карте биомов не подтверждён. Не использовать старые координатные маски для новой версии без сверки.
+
+
+## Экспорт полигонов
+
+Для GeoJSON с отдельным полигоном каждого 4-связного компонента установи дополнительные пакеты:
+```bash
+pip install numpy affine rasterio
+```
+И добавь параметр `--geojson-output biome_polygons.geojson`. Если координатная привязка не задана, GeoJSON будет в локальных метрах растра. Чтобы получить мировые X/Z, сначала откалибруй начало координат и знаки осей по нескольким контрольным точкам, затем передай `--origin-x`, `--origin-z`, `--x-sign`, `--z-sign`.

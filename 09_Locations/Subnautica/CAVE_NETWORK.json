@@ -1,0 +1,322 @@
+{
+  "game": "Subnautica",
+  "coordinate_system": "Game X/Y/Z metres; Y negative underwater. Depth_m = -Y for underwater points.",
+  "source_refs": [
+    "https://subnauticainteractivemap.com/locations/cave/",
+    "https://subnauticainteractivemap.com/biomes/jellyshroom-cave/",
+    "https://subnauticainteractivemap.com/biomes/lost-river/",
+    "https://subnauticainteractivemap.com/biomes/inactive-lava-zone/",
+    "https://subnauticainteractivemap.com/biomes/lava-lakes/",
+    "https://subnautica.fandom.com/wiki/Crater_Map"
+  ],
+  "cave_systems": [
+    {
+      "id": "jellyshroom_cave",
+      "name": "Jellyshroom Cave",
+      "depth_m": [
+        135,
+        305
+      ],
+      "access_points": [
+        {
+          "name": "Far west Grassy Plateaus",
+          "x": -725,
+          "y": -105,
+          "z": 0,
+          "depth_m": 105
+        },
+        {
+          "name": "West Grassy Plateaus",
+          "x": -495,
+          "y": -90,
+          "z": 15,
+          "depth_m": 90
+        },
+        {
+          "name": "South-west Grassy Plateaus",
+          "x": -360,
+          "y": -110,
+          "z": -225,
+          "depth_m": 110
+        },
+        {
+          "name": "Above Degasi base",
+          "x": 130,
+          "y": -95,
+          "z": -390,
+          "depth_m": 95
+        }
+      ],
+      "surface_biomes": [
+        "Grassy Plateaus",
+        "Kelp Forest",
+        "Safe Shallows"
+      ],
+      "internal_connections": [],
+      "confidence": "four entrances and cave system described by biome guide; exact coordinate records from landmark table"
+    },
+    {
+      "id": "lost_river",
+      "name": "Lost River",
+      "depth_m": [
+        525,
+        1065
+      ],
+      "access_points": [
+        {
+          "name": "Blood Kelp Trench corridor",
+          "x": -1220,
+          "y": -610,
+          "z": -325,
+          "depth_m": 610
+        },
+        {
+          "name": "Blood Kelp Trench Ghost Canyon",
+          "x": -1137,
+          "y": -613,
+          "z": -446,
+          "depth_m": 613
+        },
+        {
+          "name": "Northern Blood Kelp Ghost Forest",
+          "x": -705,
+          "y": -565,
+          "z": 1090,
+          "depth_m": 565
+        },
+        {
+          "name": "Mountains Corridor / Bulb Zone-Mountains border",
+          "x": 1166,
+          "y": -410,
+          "z": 889,
+          "depth_m": 410
+        },
+        {
+          "name": "Deep Grand Reef openings",
+          "x": -840,
+          "y": -450,
+          "z": -1335,
+          "depth_m": 450
+        },
+        {
+          "name": "Deep Grand Reef openings",
+          "x": -710,
+          "y": -375,
+          "z": -1190,
+          "depth_m": 375
+        },
+        {
+          "name": "Deep Grand Reef openings",
+          "x": -670,
+          "y": -400,
+          "z": -1280,
+          "depth_m": 400
+        },
+        {
+          "name": "Deep Grand Reef openings",
+          "x": -650,
+          "y": -390,
+          "z": -1100,
+          "depth_m": 390
+        },
+        {
+          "name": "Deep Grand Reef openings",
+          "x": -640,
+          "y": -390,
+          "z": -1205,
+          "depth_m": 390
+        },
+        {
+          "name": "Deep Grand Reef openings",
+          "x": -510,
+          "y": -420,
+          "z": -1220,
+          "depth_m": 420
+        },
+        {
+          "name": "Deep Grand Reef openings",
+          "x": -460,
+          "y": -440,
+          "z": -1020,
+          "depth_m": 440
+        }
+      ],
+      "surface_biomes": [
+        "Northern Blood Kelp Zone",
+        "Blood Kelp Trench",
+        "Mountains",
+        "Bulb Zone"
+      ],
+      "internal_subregions": [
+        "Bone Fields",
+        "Lost River Corridor",
+        "Ghost Canyon",
+        "Ghost Forest",
+        "Tree Cove",
+        "Junction",
+        "Mountains Corridor"
+      ],
+      "connections": [
+        {
+          "to": "inactive_lava_zone",
+          "via": "Tree Cove ILZ corridor",
+          "x": -1280,
+          "y": -970,
+          "z": 400,
+          "depth_m": 970
+        },
+        {
+          "to": "inactive_lava_zone",
+          "via": "Mountains Corridor pit",
+          "x": 270,
+          "y": -909,
+          "z": 688,
+          "depth_m": 909
+        }
+      ],
+      "confidence": "map-listed access openings; deep-route details based on biome map guide"
+    },
+    {
+      "id": "inactive_lava_zone",
+      "name": "Inactive Lava Zone",
+      "depth_m": [
+        960,
+        1390
+      ],
+      "connections": [
+        {
+          "to": "lost_river",
+          "via": "Tree Cove ILZ corridor",
+          "x": -1280,
+          "y": -970,
+          "z": 400,
+          "depth_m": 970
+        },
+        {
+          "to": "lost_river",
+          "via": "Mountains Corridor pit",
+          "x": 270,
+          "y": -909,
+          "z": 688,
+          "depth_m": 909
+        },
+        {
+          "to": "lava_lakes",
+          "via": "Lava Pit opening",
+          "x": -250,
+          "y": -1340,
+          "z": -80,
+          "depth_m": 1340
+        },
+        {
+          "to": "lava_lakes",
+          "via": "North of Lava Castle",
+          "x": 75,
+          "y": -1260,
+          "z": 340,
+          "depth_m": 1260
+        }
+      ],
+      "landmarks": [
+        {
+          "name": "Lava Castle entrance",
+          "x": -79,
+          "y": -1180,
+          "z": 0,
+          "depth_m": 1180
+        },
+        {
+          "name": "Lava Castle entrance north",
+          "x": -20,
+          "y": -1180,
+          "z": 210,
+          "depth_m": 1180
+        }
+      ],
+      "confidence": "coordinates from biome page landmark table"
+    },
+    {
+      "id": "lava_lakes",
+      "name": "Lava Lakes",
+      "depth_m": [
+        1280,
+        1470
+      ],
+      "connections": [
+        {
+          "to": "inactive_lava_zone",
+          "via": "Lava Pit opening",
+          "x": -250,
+          "y": -1340,
+          "z": -80,
+          "depth_m": 1340
+        },
+        {
+          "to": "inactive_lava_zone",
+          "via": "North of Lava Castle",
+          "x": 75,
+          "y": -1260,
+          "z": 340,
+          "depth_m": 1260
+        }
+      ],
+      "landmark": {
+        "name": "Primary Containment Facility",
+        "x": 200,
+        "y": -1440,
+        "z": -222,
+        "depth_m": 1440
+      },
+      "confidence": "coordinates from biome page landmark table"
+    },
+    {
+      "id": "bulb_zone_mushroom_cave_link",
+      "name": "Bulb Zone Caves ↔ Mushroom Forest Caves",
+      "depth_m": [
+        220,
+        315
+      ],
+      "connections": [
+        {
+          "to": "Mushroom Forest Caves",
+          "via": "Northeastern Mushroom Forest cliff cave",
+          "coordinate": null
+        }
+      ],
+      "confidence": "guide explicitly states cliff cave links to Bulb Zone Caves; no exact connection coordinate supplied"
+    },
+    {
+      "id": "sea_treader_tunnel",
+      "name": "Sea Treader's Tunnel Caves",
+      "depth_m": [
+        200,
+        340
+      ],
+      "access_points": [
+        {
+          "name": "South entrance",
+          "x": -1200,
+          "y": -210,
+          "z": -830,
+          "depth_m": 210
+        },
+        {
+          "name": "Tunnel entrance",
+          "x": -1260,
+          "y": -320,
+          "z": -680,
+          "depth_m": 320
+        }
+      ],
+      "surface_biomes": [
+        "Sea Treader's Path"
+      ],
+      "confidence": "coordinates from cave page"
+    }
+  ],
+  "notes": [
+    "Do not draw a complete cave mesh from entrance points alone.",
+    "An access point coordinate is a navigational marker, not necessarily the exact centre of the passage cross-section.",
+    "The Lost River route graph represents known named connections; not every internal corridor branch has been surveyed here."
+  ]
+}

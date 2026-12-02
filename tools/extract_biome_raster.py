@@ -80,6 +80,22 @@ def read_png_raster(path: Path, labels_path: Path | None) -> tuple[bytes, int, i
     return raster, width, height, labels
 
 
+
+def affine_world_bounds(min_col: int, max_col: int, min_row: int, max_row: int,
+                        transform: dict) -> dict:
+    a, b, c = transform["a"], transform["b"], transform["c"]
+    d, e, f = transform["d"], transform["e"], transform["f"]
+    corners = [
+        (min_col - 0.5, min_row - 0.5),
+        (max_col + 0.5, min_row - 0.5),
+        (min_col - 0.5, max_row + 0.5),
+        (max_col + 0.5, max_row + 0.5)
+    ]
+    xs = [a * col + b * row + c for col, row in corners]
+    zs = [d * col + e * row + f for col, row in corners]
+    return {"min_x": min(xs), "max_x": max(xs), "min_z": min(zs), "max_z": max(zs)}
+
+
 def world_bounds(min_col: int, max_col: int, min_row: int, max_row: int,
                  cell: float, origin_x: float, origin_z: float,
                  x_sign: int, z_sign: int) -> dict:
@@ -96,7 +112,8 @@ def world_bounds(min_col: int, max_col: int, min_row: int, max_row: int,
 
 def extract(data: bytes, width: int, height: int, cell: float,
             labels: dict[int, str], origin_x: float | None,
-            origin_z: float | None, x_sign: int, z_sign: int) -> dict:
+            origin_z: float | None, x_sign: int, z_sign: int,
+            affine_transform: dict | None = None) -> dict:
     if len(data) != width * height:
         raise ValueError(f"Expected {width * height} bytes, got {len(data)}")
     grid = data
@@ -184,7 +201,14 @@ def extract(data: bytes, width: int, height: int, cell: float,
             "width_grid_m": (b[3] - b[2] + 1) * cell,
             "components": components[code]
         }
-        if origin_x is not None and origin_z is not None:
+        if affine_transform is not None:
+            item["bounds_world_xz_m"] = affine_world_bounds(b[0], b[1], b[2], b[3], affine_transform)
+            for component in item["components"]:
+                cb = component["bounds_grid_cells_inclusive"]
+                component["bounds_world_xz_m"] = affine_world_bounds(
+                    cb["min_col"], cb["max_col"], cb["min_row"], cb["max_row"], affine_transform
+                )
+        elif origin_x is not None and origin_z is not None:
             item["bounds_world_xz_m"] = world_bounds(
                 b[0], b[1], b[2], b[3], cell,
                 origin_x, origin_z, x_sign, z_sign
@@ -209,11 +233,16 @@ def extract(data: bytes, width: int, height: int, cell: float,
         "format": "Subnautica biomeMap byte raster",
         "grid": {"width_cells": width, "height_cells": height,
                  "cell_size_m": cell, "row_major": True},
-        "world_transform": None if origin_x is None or origin_z is None else {
-            "origin_cell_0_0_center_x_m": origin_x,
-            "origin_cell_0_0_center_z_m": origin_z,
-            "x_sign": x_sign, "z_sign": z_sign
-        },
+        "world_transform": (
+            {"type": "affine_pixel_center_to_world_xz", **affine_transform}
+            if affine_transform is not None else
+            (None if origin_x is None or origin_z is None else {
+                "type": "axis_aligned_pixel_center_to_world_xz",
+                "origin_cell_0_0_center_x_m": origin_x,
+                "origin_cell_0_0_center_z_m": origin_z,
+                "x_sign": x_sign, "z_sign": z_sign
+            })
+        ),
         "method": {
             "area": "cell_count * cell_size_m^2",
             "perimeter": "count of cell sides bordering a different code or raster edge * cell_size_m",
@@ -254,7 +283,8 @@ def polygon_area_m2(geometry: dict) -> float:
 def write_geojson(data: bytes, width: int, height: int, cell: float,
                   labels: dict[int, str], output: Path,
                   origin_x: float | None, origin_z: float | None,
-                  x_sign: int, z_sign: int) -> int:
+                  x_sign: int, z_sign: int,
+                  affine_transform: dict | None = None) -> int:
     try:
         import numpy as np
         from affine import Affine
@@ -266,7 +296,12 @@ def write_geojson(data: bytes, width: int, height: int, cell: float,
         ) from exc
 
     raster = np.frombuffer(data, dtype=np.uint8).reshape((height, width))
-    if origin_x is None or origin_z is None:
+    if affine_transform is not None:
+        a, b, c = affine_transform["a"], affine_transform["b"], affine_transform["c"]
+        d, e, f = affine_transform["d"], affine_transform["e"], affine_transform["f"]
+        transform = Affine(a, b, c - a / 2 - b / 2, d, e, f - d / 2 - e / 2)
+        coordinate_reference = "calibrated affine game world X/Z metres"
+    elif origin_x is None or origin_z is None:
         transform = Affine(cell, 0, 0, 0, cell, 0)
         coordinate_reference = "raster-local metres (origin at upper-left raster corner)"
     else:
@@ -274,7 +309,7 @@ def write_geojson(data: bytes, width: int, height: int, cell: float,
             x_sign * cell, 0, origin_x - x_sign * cell / 2,
             0, z_sign * cell, origin_z - z_sign * cell / 2
         )
-        coordinate_reference = "calibrated game world X/Z metres"
+        coordinate_reference = "calibrated axis-aligned game world X/Z metres"
     features = []
     for geometry, value in shapes(raster, connectivity=4, transform=transform):
         code = int(value)
@@ -310,6 +345,7 @@ def main() -> None:
     p.add_argument("--width", type=int, default=DEFAULT_SIZE)
     p.add_argument("--height", type=int, default=DEFAULT_SIZE)
     p.add_argument("--cell-size", type=float, default=4.0)
+    p.add_argument("--transform-json", type=Path, help="Affine transform JSON from calibrate_biome_transform.py")
     p.add_argument("--origin-x", type=float, help="World X at centre of raster cell (0,0)")
     p.add_argument("--origin-z", type=float, help="World Z at centre of raster cell (0,0)")
     p.add_argument("--x-sign", type=int, choices=(-1, 1), default=1)
@@ -317,6 +353,13 @@ def main() -> None:
     args = p.parse_args()
     if (args.origin_x is None) != (args.origin_z is None):
         p.error("--origin-x and --origin-z must be supplied together")
+    if args.transform_json and (args.origin_x is not None or args.origin_z is not None):
+        p.error("Use --transform-json OR --origin-x/--origin-z, not both")
+    affine_transform = None
+    if args.transform_json:
+        affine_transform = json.loads(args.transform_json.read_text(encoding="utf-8"))
+        if not all(key in affine_transform for key in ("a", "b", "c", "d", "e", "f")):
+            p.error("Transform JSON must contain a,b,c,d,e,f")
     if args.png:
         raster, width, height, labels = read_png_raster(args.biome_map, args.labels)
     else:
@@ -324,7 +367,7 @@ def main() -> None:
         labels = read_labels(args.labels)
     result = extract(
         raster, width, height, args.cell_size, labels,
-        args.origin_x, args.origin_z, args.x_sign, args.z_sign
+        args.origin_x, args.origin_z, args.x_sign, args.z_sign, affine_transform
     )
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n",
                            encoding="utf-8")
@@ -333,7 +376,7 @@ def main() -> None:
     if args.geojson_output:
         count = write_geojson(
             raster, width, height, args.cell_size, labels, args.geojson_output,
-            args.origin_x, args.origin_z, args.x_sign, args.z_sign
+            args.origin_x, args.origin_z, args.x_sign, args.z_sign, affine_transform
         )
         print(f"Wrote {args.geojson_output}: {count} connected polygon features")
 

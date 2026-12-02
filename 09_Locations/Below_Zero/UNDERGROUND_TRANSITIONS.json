@@ -1,0 +1,207 @@
+{
+  "game": "Subnautica: Below Zero",
+  "source": "https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates-1812747/",
+  "source_note": "Coordinates copied from the article's Biomes section, lines 303–328. The article repeats some destinations under different names; duplicates are retained and labelled rather than silently removed.",
+  "coordinate_system": "X,Y,Z metres. Y is height; negative values are underwater.",
+  "transitions": [
+    {
+      "id": "bz_transition_001",
+      "name": "Koppa Mining Site entrance",
+      "x": -381,
+      "y": -95,
+      "z": -818,
+      "depth_m": 95,
+      "connection_type": "surface_to_mining_cave"
+    },
+    {
+      "id": "bz_transition_002",
+      "name": "Glacial Connection exit pool",
+      "x": -1399,
+      "y": 10,
+      "z": -911,
+      "depth_m": 0,
+      "connection_type": "cave_to_surface_pool"
+    },
+    {
+      "id": "bz_transition_003",
+      "name": "Glacial Connection cave entrance",
+      "x": -1025,
+      "y": -159,
+      "z": -782,
+      "depth_m": 159,
+      "connection_type": "surface_to_ice_cave"
+    },
+    {
+      "id": "bz_transition_004",
+      "name": "Crystal Caves entrance from Tree Spires",
+      "x": -62,
+      "y": -380,
+      "z": -996,
+      "depth_m": 380,
+      "connection_type": "surface_biome_to_deep_cave"
+    },
+    {
+      "id": "bz_transition_005",
+      "name": "Crystal Caves entrance from Purple Vents",
+      "x": 298,
+      "y": -490,
+      "z": -418,
+      "depth_m": 490,
+      "connection_type": "surface_biome_to_deep_cave"
+    },
+    {
+      "id": "bz_transition_006",
+      "name": "Deep Twisty Bridges entrance",
+      "x": -388,
+      "y": -198,
+      "z": -348,
+      "depth_m": 198,
+      "connection_type": "shallow_to_deep_twisty_bridges"
+    },
+    {
+      "id": "bz_transition_007",
+      "name": "Deep Twisty Bridges entrance",
+      "x": -348,
+      "y": -197,
+      "z": -351,
+      "depth_m": 197,
+      "connection_type": "shallow_to_deep_twisty_bridges"
+    },
+    {
+      "id": "bz_transition_008",
+      "name": "Long trench of Deep Twisty Bridges entrances",
+      "x": -300,
+      "y": -204,
+      "z": -328,
+      "depth_m": 204,
+      "connection_type": "shallow_to_deep_twisty_bridges"
+    },
+    {
+      "id": "bz_transition_009",
+      "name": "End of tunnel from Outpost Zero",
+      "x": -257,
+      "y": -4,
+      "z": 141,
+      "depth_m": 4,
+      "connection_type": "land_tunnel_to_surface"
+    },
+    {
+      "id": "bz_transition_010",
+      "name": "Alterra Mining Site entrance",
+      "x": -381,
+      "y": -95,
+      "z": -818,
+      "depth_m": 95,
+      "connection_type": "poi_entrance_duplicate_of_koppa"
+    },
+    {
+      "id": "bz_transition_011",
+      "name": "Glacier exit pool",
+      "x": -1399,
+      "y": 10,
+      "z": -911,
+      "depth_m": 0,
+      "connection_type": "ice_cave_to_surface_duplicate"
+    },
+    {
+      "id": "bz_transition_012",
+      "name": "Glacier cave entrance",
+      "x": -1025,
+      "y": -159,
+      "z": -782,
+      "depth_m": 159,
+      "connection_type": "surface_to_ice_cave_duplicate"
+    },
+    {
+      "id": "bz_transition_013",
+      "name": "Ice Sheet entrance",
+      "x": -762,
+      "y": 11,
+      "z": -195,
+      "depth_m": 0,
+      "connection_type": "surface_to_ice_sheet"
+    },
+    {
+      "id": "bz_transition_014",
+      "name": "Ice Sheet entrance",
+      "x": -710,
+      "y": 4,
+      "z": -161,
+      "depth_m": 0,
+      "connection_type": "surface_to_ice_sheet"
+    },
+    {
+      "id": "bz_transition_015",
+      "name": "Ice Sheet entrance",
+      "x": -620,
+      "y": 4,
+      "z": -109,
+      "depth_m": 0,
+      "connection_type": "surface_to_ice_sheet"
+    },
+    {
+      "id": "bz_transition_016",
+      "name": "Crystal Caves entrance",
+      "x": -423,
+      "y": -166,
+      "z": -836,
+      "depth_m": 166,
+      "connection_type": "surface_biome_to_deep_cave"
+    },
+    {
+      "id": "bz_transition_017",
+      "name": "Crystal Caves entrance",
+      "x": -62,
+      "y": -284,
+      "z": -996,
+      "depth_m": 284,
+      "connection_type": "surface_biome_to_deep_cave"
+    },
+    {
+      "id": "bz_transition_018",
+      "name": "Crystal Caves entrance",
+      "x": 293,
+      "y": -163,
+      "z": -504,
+      "depth_m": 163,
+      "connection_type": "surface_biome_to_deep_cave"
+    },
+    {
+      "id": "bz_transition_019",
+      "name": "Deep Twisty Bridges entrance",
+      "x": -388,
+      "y": -198,
+      "z": -348,
+      "depth_m": 198,
+      "connection_type": "shallow_to_deep_twisty_bridges_duplicate"
+    },
+    {
+      "id": "bz_transition_020",
+      "name": "Deep Twisty Bridges entrance",
+      "x": -348,
+      "y": -197,
+      "z": -351,
+      "depth_m": 197,
+      "connection_type": "shallow_to_deep_twisty_bridges_duplicate"
+    },
+    {
+      "id": "bz_transition_021",
+      "name": "Long trench of Deep Twisty Bridges entrances",
+      "x": -300,
+      "y": -204,
+      "z": -328,
+      "depth_m": 204,
+      "connection_type": "shallow_to_deep_twisty_bridges_duplicate"
+    },
+    {
+      "id": "bz_transition_022",
+      "name": "End of tunnel from Research Base Zero",
+      "x": -257,
+      "y": -4,
+      "z": 141,
+      "depth_m": 4,
+      "connection_type": "land_tunnel_to_surface_duplicate"
+    }
+  ],
+  "caveat": "These are cave/region access points, not all 76 cave entrance markers from the game-file map. Some coordinates are repeated aliases for the same location."
+}

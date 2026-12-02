@@ -109,3 +109,10 @@
 
 - Созданы `CAVE_ENTRANCES.json`, `CAVE_NETWORK.json` и `BIOME_ADJACENCY.json` для Tar Delta.
 - Пять биомов Tar Delta перечислены по официальным patch notes; координаты входов, 3D-маршруты и точные пары соседей пока неизвестны.
+
+
+## Координатная калибровка — 2026-12-02
+
+- Добавлен `tools/calibrate_biome_transform.py`: чистый Python affine fit по контрольным точкам col,row → game X,Z, с RMSE и максимальной ошибкой.
+- Raster extractor теперь принимает `--transform-json` и рассчитывает мировые bbox, площадь по determinant affine transform, физические периметры и длины общих границ с учётом векторов ячеек.
+- В unit tests добавлен тест affine fit на контрольной сетке. Результат тестов ожидает запуска GitHub Actions; фактическое выполнение ещё не подтверждено.

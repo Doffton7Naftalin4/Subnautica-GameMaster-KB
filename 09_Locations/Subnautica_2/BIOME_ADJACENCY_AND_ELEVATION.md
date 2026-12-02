@@ -52,3 +52,26 @@ https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update
 | Tar Flats | неизвестна |
 
 Машинные записи с явным null: [BIOME_SIZES.json](BIOME_SIZES.json). Заполнять после измерения границ актуальной карты в игре или анализа файлов текущей версии; площадь скриншота без масштаба не является измерением.
+
+## Габариты, длина и ширина
+
+Для части биомов опубликованы грубые прямоугольные охваты относительно спасательной капсулы: запад–восток и север–юг. Длина/ширина ниже — разность крайних точек прямоугольника, а не площадь полигона; внутри прямоугольника могут быть пустые участки и другие биомы.
+
+| Биом | Восток–запад | Север–юг | Габарит прямоугольника |
+|---|---:|---:|---:|
+| Dolerite Spires | 420 м | 320 м | 420 × 320 м |
+| Shallows | 430 м | 430 м | 430 × 430 м |
+| Necrolei Hills | 250 м | 300 м | 250 × 300 м |
+| Plateaus | 270 м | 390 м | 270 × 390 м |
+| Lead Zone | 280 м | 300 м | 280 × 300 м |
+| North Raceway | 520 м | 270 м | 520 × 270 м |
+| South Raceway | 530 м | 360 м | 530 × 360 м |
+| Graveyard | 500 м | 450 м | 500 × 450 м |
+| Intermediary Basin (до Tar Trek) | 410 м | 600 м | 410 × 600 м |
+| Overgrown Ruins | 540 м | 550 м | 540 × 550 м |
+| Root Canyon | 1110 м | 650 м | 1110 × 650 м |
+| Karakorum Metal Farms | 570 м | 580 м | 570 × 580 м |
+
+**Версионное ограничение:** эти охваты взяты из карты Early Access 1.2 / Buddy System Hotfix 2 (06.10.2026), до открытия Tar Delta обновлением Tar Trek 01.12.2026. Их нельзя выдавать за границы новых пяти биомов Tar Delta. Для Great Jaw Farms, Collection Zone, Homestead Ruins, Tar Trenches и Tar Flats точные габариты пока не опубликованы; они явно оставлены неизвестными в [BIOME_EXTENTS.json](BIOME_EXTENTS.json).
+
+Источник: https://playtested.guide/subnautica-2/guides/map/ (проверено 23.11.2026); актуальный состав Tar Delta: https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update.

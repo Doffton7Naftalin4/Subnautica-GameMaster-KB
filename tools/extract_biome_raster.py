@@ -42,6 +42,44 @@ def read_labels(path: Path | None) -> dict[int, str]:
     return labels
 
 
+def read_png_raster(path: Path, labels_path: Path | None) -> tuple[bytes, int, int, dict[int, str]]:
+    try:
+        from PIL import Image
+    except ImportError as exc:
+        raise RuntimeError("PNG mode requires Pillow: pip install Pillow") from exc
+    with Image.open(path) as image:
+        rgb = image.convert("RGB")
+        width, height = rgb.size
+        pixels = list(rgb.getdata())
+    colours = sorted(set(pixels))
+    code_for_colour = {colour: code for code, colour in enumerate(colours)}
+    raster = bytes(code_for_colour[colour] for colour in pixels)
+    names_by_colour = {}
+    if labels_path:
+        with labels_path.open("r", encoding="utf-8-sig", newline="") as handle:
+            for row in csv.reader(handle):
+                if len(row) < 2:
+                    continue
+                key, name = row[0].strip(), row[-1].strip()
+                try:
+                    if key.startswith("#"):
+                        key = key[1:]
+                    if len(key) == 6:
+                        colour = tuple(int(key[i:i+2], 16) for i in (0, 2, 4))
+                    else:
+                        continue
+                except ValueError:
+                    continue
+                names_by_colour[colour] = name
+    labels = {
+        code_for_colour[colour]: names_by_colour.get(
+            colour, "#" + "".join(f"{channel:02X}" for channel in colour)
+        )
+        for colour in colours
+    }
+    return raster, width, height, labels
+
+
 def world_bounds(min_col: int, max_col: int, min_row: int, max_row: int,
                  cell: float, origin_x: float, origin_z: float,
                  x_sign: int, z_sign: int) -> dict:
@@ -197,7 +235,8 @@ def extract(data: bytes, width: int, height: int, cell: float,
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("biome_map", type=Path, help="Path to biomeMap.bin")
-    p.add_argument("--labels", type=Path, help="Optional biomes.csv (code,name or name,code)")
+    p.add_argument("--labels", type=Path, help="Optional CSV: code,name for BIN or #RRGGBB,name for PNG")
+    p.add_argument("--png", action="store_true", help="Read a colour-coded biomeMap.png (requires Pillow)")
     p.add_argument("--output", type=Path, default=Path("biome_raster_analysis.json"))
     p.add_argument("--width", type=int, default=DEFAULT_SIZE)
     p.add_argument("--height", type=int, default=DEFAULT_SIZE)
@@ -209,10 +248,14 @@ def main() -> None:
     args = p.parse_args()
     if (args.origin_x is None) != (args.origin_z is None):
         p.error("--origin-x and --origin-z must be supplied together")
+    if args.png:
+        raster, width, height, labels = read_png_raster(args.biome_map, args.labels)
+    else:
+        raster, width, height = args.biome_map.read_bytes(), args.width, args.height
+        labels = read_labels(args.labels)
     result = extract(
-        args.biome_map.read_bytes(), args.width, args.height, args.cell_size,
-        read_labels(args.labels), args.origin_x, args.origin_z,
-        args.x_sign, args.z_sign
+        raster, width, height, args.cell_size, labels,
+        args.origin_x, args.origin_z, args.x_sign, args.z_sign
     )
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n",
                            encoding="utf-8")

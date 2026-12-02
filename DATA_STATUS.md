@@ -142,3 +142,8 @@
 - Below Zero: добавлен граф Arctic Kelp Caves, Twisty Bridges Caves, Deep Twisty Bridges, Glacial Connection, Koppa Mining Site, Crystal Caverns, Fabricator Caverns и Ice Sheet caves. Добавлены опубликованные координаты входов/выходов.
 - Связи помечены по типу и источнику; соседство, близость и реальный проходимый переход не смешиваются.
 - Геометрия внутренних тоннелей и полные 3D-меши пещер всё ещё не извлечены.
+
+
+- Для всех трёх игр добавлены отдельные `COORDINATE_REFERENCE.md`: оси, знаки Y, перевод в глубину, масштаб ячеек и ограничения преобразования grid → world coordinates.
+- В Subnautica вертикальные профили теперь сохраняют два разных источника/метода: SN Database typical seafloor ranges и Wikily middle-90% seafloor/cave-floor ranges; расхождения не усредняются.
+- Площадь Blood Kelp Zone разделена на северную (0,57 км²) и южную (0,12 км²) части; 0,69 км² хранится только как сумма двух раздельных областей.

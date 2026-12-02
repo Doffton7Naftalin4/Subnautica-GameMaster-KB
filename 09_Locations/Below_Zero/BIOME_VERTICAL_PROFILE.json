@@ -44,7 +44,10 @@
         "max": 93,
         "datum": "sea_level_y0_positive_up"
       },
-      "depth_below_sea_level_m": null,
+      "depth_below_sea_level_m": {
+        "min": 0,
+        "max": 0
+      },
       "elevation_above_sea_level_m": {
         "min": 16,
         "max": 93
@@ -91,11 +94,11 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 166,
+        "min": 0,
         "max": 166
       },
       "elevation_above_sea_level_m": {
-        "min": 59,
+        "min": 0,
         "max": 59
       }
     },
@@ -117,11 +120,11 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 348,
+        "min": 0,
         "max": 348
       },
       "elevation_above_sea_level_m": {
-        "min": 67,
+        "min": 0,
         "max": 67
       }
     },
@@ -166,11 +169,11 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 209,
+        "min": 0,
         "max": 209
       },
       "elevation_above_sea_level_m": {
-        "min": 68,
+        "min": 0,
         "max": 68
       }
     },
@@ -192,11 +195,11 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 134,
+        "min": 0,
         "max": 134
       },
       "elevation_above_sea_level_m": {
-        "min": 64,
+        "min": 0,
         "max": 64
       }
     },
@@ -264,7 +267,7 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 692,
+        "min": 0,
         "max": 692
       },
       "elevation_above_sea_level_m": {
@@ -304,11 +307,11 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 638,
+        "min": 0,
         "max": 638
       },
       "elevation_above_sea_level_m": {
-        "min": 8,
+        "min": 0,
         "max": 8
       }
     },
@@ -330,11 +333,11 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 286,
+        "min": 0,
         "max": 286
       },
       "elevation_above_sea_level_m": {
-        "min": 43,
+        "min": 0,
         "max": 43
       }
     },
@@ -356,11 +359,11 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 505,
+        "min": 0,
         "max": 505
       },
       "elevation_above_sea_level_m": {
-        "min": 17,
+        "min": 0,
         "max": 17
       }
     },
@@ -382,7 +385,7 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 593,
+        "min": 0,
         "max": 593
       },
       "elevation_above_sea_level_m": {
@@ -408,11 +411,11 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 393,
+        "min": 0,
         "max": 393
       },
       "elevation_above_sea_level_m": {
-        "min": 5,
+        "min": 0,
         "max": 5
       }
     },
@@ -434,11 +437,11 @@
         "datum": "sea_level_y0_positive_up"
       },
       "depth_below_sea_level_m": {
-        "min": 282,
+        "min": 0,
         "max": 282
       },
       "elevation_above_sea_level_m": {
-        "min": 66,
+        "min": 0,
         "max": 66
       }
     }

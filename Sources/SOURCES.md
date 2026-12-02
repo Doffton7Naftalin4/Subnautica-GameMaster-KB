@@ -85,3 +85,9 @@
 - Steam discussion — путь к `biomeMap.png` Below Zero и общий формат карты: https://steamcommunity.com/app/848450/discussions/0/4158467629235467860/ (путь проверять по текущей установке и build).
 
 В репозитории: `tools/extract_biome_raster.py`, тесты `tests/test_extract_biome_raster.py`, инструкция `tools/README_BIOME_RASTER.md`. Скрипт не устанавливает world-coordinate transform автоматически: X/Z должны быть откалиброваны по контрольным точкам.
+
+
+## Below Zero — координаты пещерных систем
+
+- Dexerto — координаты cave entrances, Crystal Caverns, Deep Twisty Bridges, Glacial Connection и Ice Sheet; статья обновлена 27.11.2023: https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates/ (проверено 2026-12-02). Используется как частичный независимый координатный справочник.
+- PinDrop — современный слой 76 cave entrance markers, данные файлов игры build 12.08.2025: https://pindrop.gg/subnautica-below-zero/map/cave-entrances (проверено 2026-12-02). Координатная таблица не доступна в текстовом виде; сверять с этой картой.

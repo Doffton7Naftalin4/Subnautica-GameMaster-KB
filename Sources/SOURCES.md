@@ -94,3 +94,14 @@
 
 
 Для Subnautica 2 Tar Delta отдельные файлы `BIOME_ADJACENCY.json`, `CAVE_ENTRANCES.json` и `CAVE_NETWORK.json` содержат только официально подтверждённые названия и явные неизвестные поля. Источник состава региона: https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update. Описательная карта региона: https://subnautica2.guide/wikis/tar-delta (обновлена до Tar Trek, поэтому не использовать как точную геометрию текущей версии).
+
+
+## Новые источники карт, входов в пещеры и вертикальных профилей (2026-12-02)
+
+- PinDrop Subnautica cave entrances: 271 выходов пещер к открытому морю, найденных автором по terrain octrees; для каждого указаны размер отверстия и глубина/протяжённость; базовая карта декодирована с разрешением 1 м/пиксель. https://pindrop.gg/subnautica/map?cat=cave-entrance и https://pindrop.gg/subnautica/site-updates (проверено 2026-12-02).
+- Subnautica Interactive Map — альтернативный каталог из 59 именованных входов с координатами X/Y/Z и глубиной; это другой набор и не полная замена 271 terrain openings. https://subnauticainteractivemap.com/locations/cave/ (проверено 2026-12-02).
+- PinDrop Below Zero biome table — 18 именованных биомов/областей, площадь, количество baked slots, диапазон вертикальных высот и полная таблица 23 классов 2D-карты. https://pindrop.gg/subnautica-below-zero/biomes (обновлено 2026-11-26; game data build 2025-08-12; проверено 2026-12-02).
+- PinDrop Below Zero cave entrances — 76 входов в пещеры, игровые данные build 2025-08-12. https://pindrop.gg/subnautica-below-zero/map/cave-entrances (проверено 2026-12-02).
+- Dexerto Below Zero coordinate guide — опубликованные координаты отдельных пещерных входов, включая ледяные и подводные пещеры. https://www.dexerto.com/gaming/subnautica-below-zero-map-locations-coordinates-1812747/ (проверено 2026-12-02).
+
+**Методика Below Zero:** площадь карты и количество baked slots — разные показатели. Площадь 2D класса вычисляется как число raster cells × 16 м²; подземные области без класса на плоской карте могут иметь baked slots и диапазон глубины, но не отдельную 2D площадь. Диапазон области считается по высотам baked slots; положительная отметка над уровнем моря должна храниться как высота, не как глубина.

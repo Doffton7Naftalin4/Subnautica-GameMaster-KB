@@ -95,3 +95,11 @@
 - Добавлено 15 точек переходов к Crystal Caverns, Deep Twisty Bridges, Glacial Connection, Ice Sheet, Koppa Mining Site и туннелю Outpost Zero.
 - Создан `09_Locations/Below_Zero/CAVE_NETWORK.json` с группировкой по известным пещерным системам.
 - Новый слой PinDrop сообщает 76 маркеров Cave Entrances; 28 координатных строк — только частичное покрытие, часть записей объединяет несколько входов.
+
+
+## Raster polygons and automation — 2026-12-02
+
+- `tools/extract_biome_raster.py` теперь дополнительно экспортирует точные 4-связные полигоны компонентов в GeoJSON через optional `rasterio`.
+- JSON-статистика и GeoJSON могут быть рассчитаны в локальных координатах растра; перевод в мировые X/Z разрешён только после калибровки.
+- Добавлен GitHub Actions workflow `.github/workflows/biome-raster-tests.yml` для запуска unit tests при изменении инструментов/тестов. Фактический результат workflow пока не проверен.
+- Все добавленные в этом пакете JSON-файлы повторно прочитаны через GitHub и успешно прошли JSON parsing.

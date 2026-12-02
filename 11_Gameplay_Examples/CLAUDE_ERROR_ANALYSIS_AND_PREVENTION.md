@@ -139,7 +139,7 @@ Tag each observed failure with one or more categories:
 | ACT-02 | Unauthorized action | Assistant chooses a consequential method or performs an extra action |
 | LED-01 | Ledger/location failure | State is not tracked by owner, container, and physical location |
 | VAL-01 | Unsupported value | Unknown quantity/mechanic is replaced by an invented exact number |
-| PHY-01 | Medium/physics contradiction | Material or physical effect ignores the current environment |
+| PHY-01 | Medium/physics contradiction | Material or physical effect ignores the current environment |\n| TIME-01 | Time-cost estimation failure | Elapsed time is guessed, hidden, or inconsistently charged across action types |
 
 For each error record: transcript/file, page or turn, short quote/paraphrase, expected behavior, actual behavior, severity, correction, and preventive rule.
 
@@ -153,7 +153,7 @@ Before sending each game-master response, internally verify:
 - [ ] Are sea depth, local elevation, and water depth kept distinct?
 - [ ] Are exits and obstacles respected?
 - [ ] Are all status values and inventory changes accounted for?
-- [ ] Is elapsed time plausible?
+- [ ] Is elapsed time plausible?\n- [ ] Is every time cost derived from explicit movement/action segments or an established tariff, rather than an undisclosed guess?\n- [ ] Are oxygen and device charge recalculated from the same elapsed-time ledger?\n- [ ] Is oxygen consumed only during confirmed underwater time and restored only at a confirmed breathable air volume/surface?\n- [ ] Does every room have an explicit water level, floor/ceiling geometry, and breathable-air location?\n- [ ] Do food and drink stat changes come from established item effects rather than invented numerical gains?\n- [ ] Does every stat change have a recorded cause, amount, and source?
 - [ ] Are creature positions and behaviors continuous?
 - [ ] Is this event genuinely new, rather than a replay of a superseded scene?
 - [ ] Are unknown facts clearly marked rather than guessed?
@@ -170,14 +170,14 @@ If any check fails, correct the narration before presenting it.
 
 ## 9. Current confirmed observations
 
-The user has explicitly identified a recurring spatial-language failure: Claude can narrate “swimming through a cave” while the water is only knee-deep. This is a geometry / water-depth / movement-mode contradiction and must be prevented by sections 2 and 3.
+The user has explicitly identified a recurring spatial-language failure: Claude can narrate “swimming through a cave” while the water is only knee-deep. This is a geometry / water-depth / movement-mode contradiction and must be prevented by sections 2 and 3.\n\nThe second evidence pass also confirms: (1) Claude initially estimated oxygen/time costs by eye and revised them after the player challenged the loss; (2) Claude assigned exact hunger/hydration gains to soup while explicitly calling the numbers its own; and (3) Claude described an underwater wreck interior as knee-deep water before correcting it to a flooded room with a separate air pocket. Evidence and line references are recorded in `CLAUDE_AUDIT_STATE_TIME_OXYGEN_PASS2.md`.
 
 Other error categories in this document are review labels and validation requirements. They must not be reported as observed transcript incidents until the corresponding source passage has been checked.
 
 ## 10. Audit status
 
-- Repository contains seven Claude PDF transcripts and a save-state DOCX under `11_Gameplay_Examples/`.
-- Initial evidence-based transcript audit: **completed and recorded** in `CLAUDE_AUDIT_FINDINGS_INITIAL.md`.
+- Repository contains seven Claude PDF transcript snapshots and a separate save-state DOCX under `11_Gameplay_Examples/`.\n- Confirmed chronological order: `Claude.pdf` → `Claude 1.pdf` → `Claude 2.pdf` → `Claude 3.pdf` → `Claude 4.pdf` → `Claude 5.pdf` → `Claude 6.pdf`. The concatenated text file's physical section order is different and must not be used as chronology.
+- Initial evidence-based transcript audit: **completed and recorded** in `CLAUDE_AUDIT_FINDINGS_INITIAL.md`.\n- Second focused pass (chronology, time, oxygen, and survival stats): **completed and recorded** in `CLAUDE_AUDIT_STATE_TIME_OXYGEN_PASS2.md` (three additional confirmed incidents, A-15 to A-17).
 - Full page-by-page audit, including dedicated movement/depth/time/oxygen/hunger/hydration analysis: **still in progress**.
 - The initial report uses extracted-text line references, not PDF page numbers, and deduplicates repeated overlapping passages from Claude 5.pdf and Claude 6.pdf.
 - This document remains the prevention specification; the findings report contains observed incidents and evidence.

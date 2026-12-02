@@ -103,3 +103,9 @@
 - JSON-статистика и GeoJSON могут быть рассчитаны в локальных координатах растра; перевод в мировые X/Z разрешён только после калибровки.
 - Добавлен GitHub Actions workflow `.github/workflows/biome-raster-tests.yml` для запуска unit tests при изменении инструментов/тестов. Фактический результат workflow пока не проверен.
 - Все добавленные в этом пакете JSON-файлы повторно прочитаны через GitHub и успешно прошли JSON parsing.
+
+
+## Subnautica 2 — структура пещер и граф соседства
+
+- Созданы `CAVE_ENTRANCES.json`, `CAVE_NETWORK.json` и `BIOME_ADJACENCY.json` для Tar Delta.
+- Пять биомов Tar Delta перечислены по официальным patch notes; координаты входов, 3D-маршруты и точные пары соседей пока неизвестны.

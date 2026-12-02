@@ -1,0 +1,53 @@
+{
+  "game": "Subnautica: Below Zero",
+  "dataset": "Cave entrance marker inventory",
+  "published_total": 76,
+  "source": "https://pindrop.gg/subnautica-below-zero/map/cave-entrances",
+  "source_version": "Game files build 2025-08-12; map page updated 2026-10-28",
+  "coordinate_system": "Game world x, y (height), z in metres; depth is -y underwater.",
+  "status": "inventory_verified_coordinates_not_yet_extracted",
+  "cave_entrance_groups": [
+    {
+      "game_location_string": "ArcticKelp CaveOuter",
+      "display_region": "Arctic Kelp",
+      "marker_family": "Cave entrance zone"
+    },
+    {
+      "game_location_string": "RocketArea RockCave",
+      "display_region": "Delta Island",
+      "marker_family": "Cave entrance zone"
+    },
+    {
+      "game_location_string": "IntroArea IceCave",
+      "display_region": "Starting / intro ice region",
+      "marker_family": "Cave entrance zone"
+    },
+    {
+      "game_location_string": "GlacialBasin EntryCave",
+      "display_region": "Glacial Basin",
+      "marker_family": "Cave entrance zone"
+    },
+    {
+      "game_location_string": "GlacialBasin IceCaveEntrance",
+      "display_region": "Glacial Basin",
+      "marker_family": "Cave entrance zone"
+    },
+    {
+      "game_location_string": "Precursor mountain cave base entrance",
+      "display_region": "Arctic Spires / Architect site",
+      "marker_family": "Architect structure entrance"
+    },
+    {
+      "game_location_string": "PrecursorFabricatorBase Entry",
+      "display_region": "Fabricator Caverns",
+      "marker_family": "Architect structure entrance"
+    },
+    {
+      "game_location_string": "Sanctuary Entry",
+      "display_region": "Architect Sanctuary",
+      "marker_family": "Architect structure entrance"
+    }
+  ],
+  "records": [],
+  "caveat": "The map page confirms 76 cave entrance markers and exposes their layer names, but its text rendering does not expose a coordinate table. No coordinates are fabricated here. Obtain coordinates from downloadable map data or game files before adding individual records."
+}

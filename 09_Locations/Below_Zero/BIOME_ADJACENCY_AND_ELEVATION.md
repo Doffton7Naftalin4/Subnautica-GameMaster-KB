@@ -70,3 +70,29 @@
 - https://www.subnauticadatabase.com/below-zero/map/
 - https://subnauticamap.com/
 - https://steamcommunity.com/sharedfiles/filedetails/?id=2486384698
+
+
+## Площадь биомов (горизонтальная проекция)
+
+Площадь указана в км² по картографическим данным PinDrop, построенным по данным игрового набора. Это горизонтальная площадь карты, а не объём биома и не размеры его сторон.
+
+| Биом/область | Площадь |
+|---|---:|
+| Arctic Kelp | 0,16 км² |
+| Arctic Spires | 0,61 км² |
+| Delta Island | 0,05 км² |
+| East Iceberg Zone | 0,40 км² |
+| Glacial Basin | 0,47 км² |
+| Glacial Bay | 0,12 км² |
+| Lily Pads | 0,60 км² |
+| Purple Vents | 0,25 км² |
+| Sparse Arctic Zone | 0,29 км² |
+| Thermal Spires | 0,29 км² |
+| Tree Spires | 0,27 км² |
+| Twisty Bridges (включая мелководный вариант в агрегированной записи источника) | 0,27 км² |
+| West Iceberg Zone | 0,25 км² |
+| World Edge / внешняя область | 0,54 км² |
+
+Для Crystal Caverns, Fabricator Caverns, Glacial Pass и Koppa Mining Site источник не даёт сопоставимой площади подземного пола; значение оставлено неизвестным. Outpost Zero — точка интереса, не самостоятельный природный биом, поэтому его 0,04 км² не включены в сумму биомов. Подробные машинные записи: [BIOME_SIZES.json](BIOME_SIZES.json).
+
+Источник: https://pindrop.gg/subnautica-below-zero/biomes (обработка карты и игровых данных; проверено 2026-12-02).

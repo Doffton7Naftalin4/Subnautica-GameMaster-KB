@@ -1,0 +1,273 @@
+{
+  "game": "Subnautica 2",
+  "reference_version": "Early Access 1.2 / Buddy System Hotfix 2 (2026-10-06); pre-Tar Trek outline survey",
+  "coordinate_frame": "Offsets relative to Lifepod; east/west and north/south spans as reported by community map analysis. These are not absolute world X/Z coordinates.",
+  "dimensions_method": "length_east_west_m and width_north_south_m are differences between reported span endpoints. Bounding rectangles include irregular empty spaces and are not polygon areas.",
+  "mapped_biomes": [
+    {
+      "name": "Dolerite Spires",
+      "region": "Coral Gardens",
+      "east_west_span_m": [
+        -320,
+        100
+      ],
+      "north_south_span_m": [
+        -80,
+        -400
+      ],
+      "length_east_west_m": 420,
+      "width_north_south_m": 320,
+      "depth_m": [
+        0,
+        128
+      ]
+    },
+    {
+      "name": "Shallows",
+      "region": "Coral Gardens",
+      "east_west_span_m": [
+        -300,
+        130
+      ],
+      "north_south_span_m": [
+        250,
+        -180
+      ],
+      "length_east_west_m": 430,
+      "width_north_south_m": 430,
+      "depth_m": [
+        0,
+        224
+      ]
+    },
+    {
+      "name": "Necrolei Hills",
+      "region": "Coral Gardens",
+      "east_west_span_m": [
+        -260,
+        -10
+      ],
+      "north_south_span_m": [
+        -500,
+        -200
+      ],
+      "length_east_west_m": 250,
+      "width_north_south_m": 300,
+      "depth_m": [
+        0,
+        100
+      ]
+    },
+    {
+      "name": "Plateaus",
+      "region": "Coral Gardens",
+      "east_west_span_m": [
+        -40,
+        230
+      ],
+      "north_south_span_m": [
+        -510,
+        -120
+      ],
+      "length_east_west_m": 270,
+      "width_north_south_m": 390,
+      "depth_m": [
+        23,
+        119
+      ]
+    },
+    {
+      "name": "Lead Zone",
+      "region": "Coral Gardens",
+      "east_west_span_m": [
+        180,
+        460
+      ],
+      "north_south_span_m": [
+        -390,
+        90
+      ],
+      "length_east_west_m": 280,
+      "width_north_south_m": 480,
+      "depth_m": [
+        34,
+        65
+      ]
+    },
+    {
+      "name": "North Raceway",
+      "region": "Coral Gardens",
+      "east_west_span_m": [
+        70,
+        590
+      ],
+      "north_south_span_m": [
+        -170,
+        100
+      ],
+      "length_east_west_m": 520,
+      "width_north_south_m": 270,
+      "depth_m": null
+    },
+    {
+      "name": "South Raceway",
+      "region": "Coral Gardens",
+      "east_west_span_m": [
+        50,
+        580
+      ],
+      "north_south_span_m": [
+        60,
+        420
+      ],
+      "length_east_west_m": 530,
+      "width_north_south_m": 360,
+      "depth_m": [
+        0,
+        85
+      ]
+    },
+    {
+      "name": "Graveyard",
+      "region": "Coral Gardens",
+      "east_west_span_m": [
+        200,
+        700
+      ],
+      "north_south_span_m": [
+        -100,
+        350
+      ],
+      "length_east_west_m": 500,
+      "width_north_south_m": 450,
+      "depth_m": [
+        0,
+        266
+      ]
+    },
+    {
+      "name": "Intermediary Basin",
+      "region": "Tar Delta (pre-Tar Trek outline; version-specific)",
+      "east_west_span_m": [
+        550,
+        960
+      ],
+      "north_south_span_m": [
+        -160,
+        440
+      ],
+      "length_east_west_m": 410,
+      "width_north_south_m": 600,
+      "depth_m": [
+        0,
+        360
+      ]
+    },
+    {
+      "name": "Overgrown Ruins",
+      "region": "Karakorum Ruins",
+      "east_west_span_m": [
+        890,
+        1430
+      ],
+      "north_south_span_m": [
+        -300,
+        250
+      ],
+      "length_east_west_m": 540,
+      "width_north_south_m": 550,
+      "depth_m": [
+        0,
+        600
+      ]
+    },
+    {
+      "name": "Root Canyon",
+      "region": "Karakorum Ruins",
+      "east_west_span_m": [
+        1150,
+        2260
+      ],
+      "north_south_span_m": [
+        -220,
+        430
+      ],
+      "length_east_west_m": 1110,
+      "width_north_south_m": 650,
+      "depth_m": [
+        364,
+        750
+      ]
+    },
+    {
+      "name": "Karakorum Metal Farms",
+      "region": "Karakorum Ruins",
+      "east_west_span_m": [
+        1820,
+        2390
+      ],
+      "north_south_span_m": [
+        -590,
+        -10
+      ],
+      "length_east_west_m": 570,
+      "width_north_south_m": 580,
+      "depth_m": [
+        0,
+        500
+      ]
+    }
+  ],
+  "unknown_biomes": [
+    {
+      "name": "Great Jaw Farms",
+      "region": "Tar Delta",
+      "length_east_west_m": null,
+      "width_north_south_m": null,
+      "bounds_relative_to_lifepod": null,
+      "dimension_status": "not_yet_mapped_after_Tar_Trek"
+    },
+    {
+      "name": "Collection Zone",
+      "region": "Tar Delta",
+      "length_east_west_m": null,
+      "width_north_south_m": null,
+      "bounds_relative_to_lifepod": null,
+      "dimension_status": "not_yet_mapped_after_Tar_Trek"
+    },
+    {
+      "name": "Homestead Ruins",
+      "region": "Tar Delta",
+      "length_east_west_m": null,
+      "width_north_south_m": null,
+      "bounds_relative_to_lifepod": null,
+      "dimension_status": "not_yet_mapped_after_Tar_Trek"
+    },
+    {
+      "name": "Tar Trenches",
+      "region": "Tar Delta",
+      "length_east_west_m": null,
+      "width_north_south_m": null,
+      "bounds_relative_to_lifepod": null,
+      "dimension_status": "not_yet_mapped_after_Tar_Trek"
+    },
+    {
+      "name": "Tar Flats",
+      "region": "Tar Delta",
+      "length_east_west_m": null,
+      "width_north_south_m": null,
+      "bounds_relative_to_lifepod": null,
+      "dimension_status": "not_yet_mapped_after_Tar_Trek"
+    }
+  ],
+  "map_overview": {
+    "mapped_biomes_total_east_west_m": 2700,
+    "mapped_biomes_total_north_south_m": 1000,
+    "confidence": "rough_community_outline"
+  },
+  "sources": [
+    "https://playtested.guide/subnautica-2/guides/map/",
+    "https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update"
+  ],
+  "warning": "Tar Trek opened Tar Delta on 2026-12-01 and may have changed geometry. Pre-Tar Trek extents are historical reference only; do not apply them to the five newly opened Tar Delta biomes."
+}

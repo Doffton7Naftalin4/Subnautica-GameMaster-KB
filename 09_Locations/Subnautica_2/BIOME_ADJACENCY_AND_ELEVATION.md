@@ -75,3 +75,10 @@ https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update
 **Версионное ограничение:** эти охваты взяты из карты Early Access 1.2 / Buddy System Hotfix 2 (06.10.2026), до открытия Tar Delta обновлением Tar Trek 01.12.2026. Их нельзя выдавать за границы новых пяти биомов Tar Delta. Для Great Jaw Farms, Collection Zone, Homestead Ruins, Tar Trenches и Tar Flats точные габариты пока не опубликованы; они явно оставлены неизвестными в [BIOME_EXTENTS.json](BIOME_EXTENTS.json).
 
 Источник: https://playtested.guide/subnautica-2/guides/map/ (проверено 23.11.2026); актуальный состав Tar Delta: https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update.
+
+
+## Текущая схема Tar Delta
+
+[ TAR_DELTA_LAYOUT.json](TAR_DELTA_LAYOUT.json) фиксирует пять биомов Tar Trek и описательное размещение: Great Jaw Farms — северо-запад, Collection Zone — северо-восток, Homestead Ruins — восток, Tar Trenches — центр, Tar Flats — юг. Это секторная ориентация из фанатского путеводителя, не измеренные полигоны и не подтверждённые пары общей границы.
+
+Для точной геометрии нужны актуальная карта пост-Tar-Trek, масштаб/координатная привязка и проверка по текущей сборке.

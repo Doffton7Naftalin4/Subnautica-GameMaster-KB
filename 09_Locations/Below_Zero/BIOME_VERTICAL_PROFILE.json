@@ -25,7 +25,10 @@
         "min": 5,
         "max": 242
       },
-      "elevation_above_sea_level_m": null
+      "elevation_above_sea_level_m": null,
+      "median_slot_m": 57,
+      "pins_inside": 130,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Arctic Spires",
@@ -51,7 +54,10 @@
       "elevation_above_sea_level_m": {
         "min": 16,
         "max": 93
-      }
+      },
+      "median_slot_m": 46,
+      "pins_inside": 236,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Crystal Caverns",
@@ -74,7 +80,10 @@
         "min": 148,
         "max": 842
       },
-      "elevation_above_sea_level_m": null
+      "elevation_above_sea_level_m": null,
+      "median_slot_m": 644,
+      "pins_inside": 6,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Delta Island",
@@ -100,7 +109,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 59
-      }
+      },
+      "median_slot_m": 20,
+      "pins_inside": 111,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "East Iceberg Zone",
@@ -126,7 +138,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 67
-      }
+      },
+      "median_slot_m": 125,
+      "pins_inside": 119,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Fabricator Caverns",
@@ -149,7 +164,10 @@
         "min": 637,
         "max": 1119
       },
-      "elevation_above_sea_level_m": null
+      "elevation_above_sea_level_m": null,
+      "median_slot_m": 894,
+      "pins_inside": 3,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Glacial Basin",
@@ -175,7 +193,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 68
-      }
+      },
+      "median_slot_m": 5,
+      "pins_inside": 520,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Glacial Bay",
@@ -201,7 +222,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 64
-      }
+      },
+      "median_slot_m": 23,
+      "pins_inside": 70,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Glacial Pass",
@@ -224,7 +248,10 @@
         "min": 59,
         "max": 233
       },
-      "elevation_above_sea_level_m": null
+      "elevation_above_sea_level_m": null,
+      "median_slot_m": 168,
+      "pins_inside": 31,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Koppa Mining Site",
@@ -247,7 +274,10 @@
         "min": 98,
         "max": 328
       },
-      "elevation_above_sea_level_m": null
+      "elevation_above_sea_level_m": null,
+      "median_slot_m": 263,
+      "pins_inside": 115,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Lily Pads",
@@ -273,7 +303,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 0
-      }
+      },
+      "median_slot_m": 197,
+      "pins_inside": 278,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Outpost Zero",
@@ -287,7 +320,10 @@
       "source_range_text": "not reported",
       "world_y_range_m": null,
       "depth_below_sea_level_m": null,
-      "elevation_above_sea_level_m": null
+      "elevation_above_sea_level_m": null,
+      "median_slot_m": null,
+      "pins_inside": null,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Purple Vents",
@@ -313,7 +349,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 8
-      }
+      },
+      "median_slot_m": 72,
+      "pins_inside": 135,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Sparse Arctic Zone",
@@ -339,7 +378,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 43
-      }
+      },
+      "median_slot_m": 26,
+      "pins_inside": 22,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Thermal Spires",
@@ -365,7 +407,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 17
-      }
+      },
+      "median_slot_m": 65,
+      "pins_inside": 48,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Tree Spires",
@@ -391,7 +436,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 0
-      }
+      },
+      "median_slot_m": 244,
+      "pins_inside": 27,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "Twisty Bridges",
@@ -417,7 +465,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 5
-      }
+      },
+      "median_slot_m": 68,
+      "pins_inside": 100,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     },
     {
       "name": "West Iceberg Zone",
@@ -443,7 +494,10 @@
       "elevation_above_sea_level_m": {
         "min": 0,
         "max": 66
-      }
+      },
+      "median_slot_m": 98,
+      "pins_inside": 129,
+      "median_slot_source": "PinDrop individual biome page, updated Nov 2026"
     }
   ],
   "class_map_note": "The 23 class map raster has its own class cell counts; this list of 18 named areas is not one-to-one with raster classes. Several named caves are assigned via baked slots, not the flat 2D biome grid.",
@@ -502,5 +556,6 @@
     "All vertical ranges are derived from baked-slot heights; they describe the vertical extent of slot samples, not necessarily every point of the terrain mesh.",
     "world_y_range_m uses Y=0 at sea level and positive Y upward.",
     "depth_below_sea_level_m and elevation_above_sea_level_m are separate to prevent a positive above-sea height from being mistaken for negative depth."
-  ]
+  ],
+  "median_note": "Median slot is the median height/depth of baked slots, not the median seafloor point. A '+' in the source indicates above sea level; preserve this as a signed world Y value."
 }

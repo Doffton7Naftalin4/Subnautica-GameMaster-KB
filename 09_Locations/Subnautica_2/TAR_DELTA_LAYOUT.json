@@ -19,30 +19,116 @@
   "approximate_layout": [
     {
       "biome": "Great Jaw Farms",
-      "relative_position": "northwest corner of Tar Delta",
+      "relative_position": "northwest corner; large farm biome",
       "confidence": "community_guide_descriptive"
     },
     {
       "biome": "Collection Zone",
-      "relative_position": "northeast corner; large tar lake",
+      "relative_position": "northeast corner; massive tar lake with FROG Bay and Axum freight depot / Collector Trove",
       "confidence": "community_guide_descriptive"
     },
     {
       "biome": "Homestead Ruins",
-      "relative_position": "eastern delta",
+      "relative_position": "eastern delta; small, relatively dry biome with abandoned smaller farms",
       "confidence": "community_guide_descriptive"
     },
     {
       "biome": "Tar Trenches",
-      "relative_position": "central delta",
+      "relative_position": "central delta; bioluminescent trench system",
       "confidence": "community_guide_descriptive"
     },
     {
       "biome": "Tar Flats",
-      "relative_position": "southern delta",
+      "relative_position": "southern delta; large sandy biome and former Trident construction site",
       "confidence": "community_guide_descriptive"
     }
   ],
   "adjacency_edges": [],
-  "caveat": "Compass-sector descriptions provide rough placement, not proof of shared boundaries. Exact neighbour pairs, coordinates, area and boundary lengths remain unknown until the current post-Tar-Trek map is surveyed. Intermediary Basin is documented in a guide refreshed before Tar Trek and is not included in the current official five-biome list."
+  "caveat": "Compass-sector descriptions provide rough placement, not proof of shared boundaries. Exact neighbour pairs, coordinates, area and boundary lengths remain unknown until the current post-Tar-Trek map is surveyed. Intermediary Basin is documented in a guide refreshed before Tar Trek and is not included in the current official five-biome list.",
+  "layout_sections": [
+    {
+      "codename": "Sargas",
+      "description": "Open plain in the upper part of the region; southern side contains a drained reservoir that previously held tar",
+      "relation_to_biomes": [
+        "Great Jaw Farms",
+        "Tar Flats"
+      ],
+      "confidence": "community_guide_descriptive"
+    },
+    {
+      "codename": "Lesath",
+      "description": "Fractured steps and trenches connecting the upper plain to the deeper basin",
+      "relation_to_biomes": [
+        "Tar Trenches"
+      ],
+      "confidence": "community_guide_descriptive"
+    },
+    {
+      "codename": "Antares",
+      "description": "Large tar lake at the deepest end of the route",
+      "relation_to_biomes": [
+        "Collection Zone"
+      ],
+      "confidence": "community_guide_descriptive"
+    }
+  ],
+  "environmental_connections": [
+    {
+      "from": "upper Sargas plain",
+      "to": "Lesath fractured steps and trenches",
+      "description": "Cicada debris trail descends through the sections",
+      "confidence": "community_guide_descriptive"
+    },
+    {
+      "from": "Lesath",
+      "to": "Antares / Collection Zone",
+      "description": "trench route descends toward the large tar lake",
+      "confidence": "community_guide_descriptive"
+    },
+    {
+      "from": "drained reservoir south of Sargas",
+      "to": "Tar Delta water area",
+      "description": "historical tar spill/flood context; do not treat as a traversable tunnel",
+      "confidence": "community_guide_descriptive"
+    }
+  ],
+  "poi_context": [
+    {
+      "name": "FROG Bay",
+      "biome": "Collection Zone"
+    },
+    {
+      "name": "Axum freight depot",
+      "biome": "Collection Zone"
+    },
+    {
+      "name": "Collector Trove",
+      "biome": "Collection Zone"
+    },
+    {
+      "name": "Trident construction site",
+      "biome": "Tar Flats"
+    },
+    {
+      "name": "Buried Trident submersible",
+      "biome": "Tar Flats"
+    },
+    {
+      "name": "Axum Shed",
+      "biome": "Tar Flats"
+    },
+    {
+      "name": "Tadpole Depth Module Mk. 2",
+      "biome": "Tar Flats"
+    },
+    {
+      "name": "Drained reservoir",
+      "biome": "Sargas southern area"
+    },
+    {
+      "name": "Collector Leviathan",
+      "biome": "reservoir area; placement may change in future updates"
+    }
+  ],
+  "version_warning": "The community guide was refreshed before Tar Trek. The official post-Tar-Trek five-biome list is authoritative for current biome names. Some descriptive layout/POI details may predate the update and require in-game confirmation."
 }

@@ -1,0 +1,48 @@
+{
+  "game": "Subnautica 2",
+  "region": "Tar Delta",
+  "current_biome_set_official": [
+    "Great Jaw Farms",
+    "Collection Zone",
+    "Homestead Ruins",
+    "Tar Trenches",
+    "Tar Flats"
+  ],
+  "source_official": "https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update",
+  "source_map_guide": "https://subnautica2.guide/wikis/tar-delta",
+  "source_map_guide_last_refreshed": "2026-11-07",
+  "region_depth_m": [
+    360,
+    660
+  ],
+  "region_relative_position": "Northeast of Coral Gardens",
+  "approximate_layout": [
+    {
+      "biome": "Great Jaw Farms",
+      "relative_position": "northwest corner of Tar Delta",
+      "confidence": "community_guide_descriptive"
+    },
+    {
+      "biome": "Collection Zone",
+      "relative_position": "northeast corner; large tar lake",
+      "confidence": "community_guide_descriptive"
+    },
+    {
+      "biome": "Homestead Ruins",
+      "relative_position": "eastern delta",
+      "confidence": "community_guide_descriptive"
+    },
+    {
+      "biome": "Tar Trenches",
+      "relative_position": "central delta",
+      "confidence": "community_guide_descriptive"
+    },
+    {
+      "biome": "Tar Flats",
+      "relative_position": "southern delta",
+      "confidence": "community_guide_descriptive"
+    }
+  ],
+  "adjacency_edges": [],
+  "caveat": "Compass-sector descriptions provide rough placement, not proof of shared boundaries. Exact neighbour pairs, coordinates, area and boundary lengths remain unknown until the current post-Tar-Trek map is surveyed. Intermediary Basin is documented in a guide refreshed before Tar Trek and is not included in the current official five-biome list."
+}

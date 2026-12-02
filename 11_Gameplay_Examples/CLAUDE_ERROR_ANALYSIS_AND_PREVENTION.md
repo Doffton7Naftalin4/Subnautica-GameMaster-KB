@@ -1,0 +1,169 @@
+# Claude Gameplay Error Analysis and Prevention
+
+**Status:** working specification; not a claim that every source transcript has already been exhaustively audited.  
+**Scope:** Subnautica roleplay transcripts in `11_Gameplay_Examples/`.  
+**Purpose:** convert observed narration failures into explicit checks for a local game-master model.
+
+## 1. Evidence and canon policy
+
+1. Treat the seven Claude PDFs and the save-state DOCX in this directory as primary transcript evidence.
+2. A transcript line is not automatically canon. First determine whether it is:
+   - a user-established fact or instruction;
+   - a consistent event actually accepted in play;
+   - an assistant invention;
+   - an assistant mistake later corrected;
+   - a repeated/rewound scene caused by an earlier mistake.
+3. Repeated versions of the same scene are not multiple events. Keep the latest user-approved, internally consistent version; mark superseded attempts as discarded.
+4. Never silently turn a model's mistaken narration into world state.
+5. When evidence conflicts, preserve the user's explicit correction over assistant narration. Preserve game canon over unsupported improvisation. Mark unresolved details as unknown.
+
+## 2. Spatial and movement consistency
+
+### 2.1 Separate the dimensions of a location
+
+Do not collapse these into one vague description:
+
+- biome / named region;
+- local sub-area or cave system;
+- terrain geometry (floor, ceiling, walls, opening, passage);
+- water presence and water depth;
+- player's vertical position and depth below sea level;
+- movement mode (walking, swimming, floating, climbing, falling);
+- nearby exits and their direction.
+
+A cave can contain shallow water, dry ground, submerged sections, and transitions between them. The word “cave” alone does not establish that the player is swimming.
+
+### 2.2 Movement-mode validation
+
+Before narrating movement, check the geometry and medium:
+
+- If water is only ankle-/knee-deep and the player can stand on the floor, default to wading/walking, not swimming.
+- Swimming requires enough water volume/depth for the character's body to be buoyant or otherwise explicitly supported by the scene.
+- Do not describe a player as simultaneously swimming and walking on a solid floor unless the scene explicitly explains the transition.
+- A change of movement mode must occur at a physically plausible boundary (water deepens, ground ends, ladder begins, etc.).
+- Do not teleport the player through walls, sealed doors, solid rock, or unestablished shortcuts.
+- A passage must have a plausible width/height for the player and carried equipment.
+
+### 2.3 Position continuity
+
+After each meaningful movement, update the player's position relative to stable landmarks. Preserve:
+- entry point and direction of travel;
+- current room / tunnel / chamber;
+- elevation and water level;
+- visible exits;
+- obstacles and hazards already passed.
+
+Never move the player to a different chamber merely because it would make the next event convenient.
+
+## 3. Depth, elevation, and water are different values
+
+Track separately:
+- depth below the sea surface (meters);
+- local elevation relative to nearby terrain;
+- water depth above the floor;
+- player's position relative to the floor and water surface.
+
+“Water up to the knees” describes local water depth, not sea depth. A cave floor may be far below sea level while the water above that floor is shallow. Do not infer one value from another.
+
+When exact measurements are unavailable, use qualitative descriptions and mark numeric values unknown. Do not invent precise meters.
+
+## 4. State persistence and action accounting
+
+Maintain a single authoritative state ledger. Update it after every action that changes state.
+
+Minimum player status:
+- in-world time;
+- health;
+- oxygen;
+- hunger;
+- hydration;
+- depth;
+- current biome / local position;
+- inventory and item locations;
+- charge/energy for equipment when the mechanic and value are known.
+
+Rules:
+1. Every action consumes plausible in-world time. Searching, travelling, crafting, scanning, harvesting, and combat must not be compressed into implausibly short instants.
+2. Oxygen is restored only when the character actually reaches a valid air source or the surface. Do not restore oxygen while the character remains underwater.
+3. Do not freeze hunger, hydration, oxygen, health, time, or equipment charge when the relevant activity should change them.
+4. Do not invent an exact percentage or charge value when the game mechanic or starting value is unknown.
+5. Keep player inventory separate from capsule/base storage and dropped items.
+6. A crafted, consumed, transferred, discarded, or stored item must be reflected in the ledger immediately.
+7. If a value was not checked, mark it unknown / last confirmed rather than presenting it as current fact.
+
+## 5. Scene continuity and rollback
+
+Use explicit event identifiers or concise scene summaries when a long scene branches or is corrected.
+
+When an error is discovered:
+1. Stop advancing the scene.
+2. Identify the last valid state before the error.
+3. Restore that state.
+4. Apply the corrected action once.
+5. Recalculate consequences from the corrected action.
+6. Mark the abandoned narration as a superseded attempt; do not retain its injuries, items, elapsed time, discoveries, or creature positions unless independently confirmed.
+
+Do not replay already completed events as if they happened again. Do not duplicate loot, damage, travel, or discoveries because a scene was narrated twice.
+
+## 6. Creature and environment consistency
+
+For every creature encounter, preserve:
+- known species and plausible habitat;
+- relative position and distance;
+- orientation and line of sight where relevant;
+- current behavior (idle, fleeing, stalking, attacking, defending);
+- obstacles between creature and player;
+- injuries or state changes already established.
+
+Do not make creatures appear, disappear, teleport, or change behavior without a cause. Random events must be plausible for the current biome, location, time, and situation; randomness is not permission to violate established geometry or state.
+
+## 7. Error classification for transcript review
+
+Tag each observed failure with one or more categories:
+
+| Code | Category | Typical symptom |
+|---|---|---|
+| GEO-01 | Geometry contradiction | Player/creature passes through solid terrain or impossible opening |
+| GEO-02 | Water-depth confusion | Shallow water narrated as deep swimming, or vice versa |
+| GEO-03 | Vertical-coordinate confusion | Local water depth confused with depth below sea level |
+| MOV-01 | Movement-mode mismatch | Walking, swimming, climbing, or floating used inconsistently |
+| POS-01 | Position discontinuity | Player changes room/biome without a traversable route |
+| STA-01 | State drift | Health, oxygen, hunger, hydration, time, or depth fails to update |
+| INV-01 | Inventory drift | Items appear, vanish, duplicate, or move between storage and inventory |
+| TIM-01 | Time compression | Long action takes implausibly little in-world time |
+| CAN-01 | Canon contamination | Assistant mistake or discarded attempt becomes established fact |
+| DUP-01 | Duplicate event | Replayed scene counted as a second event |
+| CRE-01 | Creature continuity error | Creature teleports, changes behavior, or ignores obstacles |
+| CAU-01 | Unsupported consequence | Damage, loot, discovery, or event occurs without a causal action |
+
+For each error record: transcript/file, page or turn, short quote/paraphrase, expected behavior, actual behavior, severity, correction, and preventive rule.
+
+## 8. Required pre-response validation
+
+Before sending each game-master response, internally verify:
+
+- [ ] Does the player's current location match the previous state?
+- [ ] Is the described movement physically possible in the established terrain?
+- [ ] Does the movement mode match water depth and support?
+- [ ] Are sea depth, local elevation, and water depth kept distinct?
+- [ ] Are exits and obstacles respected?
+- [ ] Are all status values and inventory changes accounted for?
+- [ ] Is elapsed time plausible?
+- [ ] Are creature positions and behaviors continuous?
+- [ ] Is this event genuinely new, rather than a replay of a superseded scene?
+- [ ] Are unknown facts clearly marked rather than guessed?
+
+If any check fails, correct the narration before presenting it.
+
+## 9. Current confirmed observations
+
+The user has explicitly identified a recurring spatial-language failure: Claude can narrate “swimming through a cave” while the water is only knee-deep. This is a geometry / water-depth / movement-mode contradiction and must be prevented by sections 2 and 3.
+
+Other error categories in this document are review labels and validation requirements. They must not be reported as observed transcript incidents until the corresponding source passage has been checked.
+
+## 10. Audit status
+
+- Repository contains seven Claude PDF transcripts and a save-state DOCX under `11_Gameplay_Examples/`.
+- Full page-by-page transcript audit: **pending**.
+- This document is a prevention specification, not a completed transcript-by-transcript findings report.
+- When reviewing the PDFs, record exact page references and distinguish repeated scenes, corrections, and genuinely new events.

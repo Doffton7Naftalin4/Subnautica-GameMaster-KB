@@ -309,5 +309,10 @@
       "note": "Trenches beneath Sparse Reef; an entrance connects to Blood Kelp Trench."
     }
   ],
-  "caveat": "Coordinates are source-listed access points; a coordinate does not define the entire 3D cave volume. Depth intervals and network descriptions are community-map summaries. Verify exact traversability and map-version changes in game."
+  "caveat": "Coordinates are source-listed access points; a coordinate does not define the entire 3D cave volume. Depth intervals and network descriptions are community-map summaries. Verify exact traversability and map-version changes in game.",
+  "notes": [
+    "Depth intervals are map-guide area ranges; individual entrance coordinates come from the cited crater map and are not a complete list of all 271 terrain-decoded sea-cave openings.",
+    "The 59 named entrance coordinate dataset is a separate map listing and does not exhaustively enumerate the 271 terrain openings.",
+    "Connections describe known access routes and must not be interpreted as a full navigable 3D tunnel graph."
+  ]
 }

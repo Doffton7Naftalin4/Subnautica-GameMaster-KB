@@ -1,0 +1,45 @@
+{
+  "game": "Subnautica 2",
+  "region": "Tar Delta",
+  "measurement": "horizontal footprint area in km²",
+  "version": "Early Access — Tar Trek update, 2026-12-01",
+  "caveat": "No trustworthy published per-biome area measurements or complete boundary raster were found. Null means unknown, not zero. Do not estimate area from names or screenshots.",
+  "biomes": [
+    {
+      "name": "Great Jaw Farms",
+      "area_km2": null,
+      "area_type": "not_published",
+      "confidence": "unknown",
+      "requires": "in-game survey or decoded current biome map"
+    },
+    {
+      "name": "Collection Zone",
+      "area_km2": null,
+      "area_type": "not_published",
+      "confidence": "unknown",
+      "requires": "in-game survey or decoded current biome map"
+    },
+    {
+      "name": "Homestead Ruins",
+      "area_km2": null,
+      "area_type": "not_published",
+      "confidence": "unknown",
+      "requires": "in-game survey or decoded current biome map"
+    },
+    {
+      "name": "Tar Trenches",
+      "area_km2": null,
+      "area_type": "not_published",
+      "confidence": "unknown",
+      "requires": "in-game survey or decoded current biome map"
+    },
+    {
+      "name": "Tar Flats",
+      "area_km2": null,
+      "area_type": "not_published",
+      "confidence": "unknown",
+      "requires": "in-game survey or decoded current biome map"
+    }
+  ],
+  "source": "https://www.unknownworlds.com/en/news/subnautica-2-tar-trek-update"
+}

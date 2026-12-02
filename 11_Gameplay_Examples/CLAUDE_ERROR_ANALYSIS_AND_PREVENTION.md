@@ -135,6 +135,11 @@ Tag each observed failure with one or more categories:
 | DUP-01 | Duplicate event | Replayed scene counted as a second event |
 | CRE-01 | Creature continuity error | Creature teleports, changes behavior, or ignores obstacles |
 | CAU-01 | Unsupported consequence | Damage, loot, discovery, or event occurs without a causal action |
+| ACT-01 | Intent misread | Player's requested action is interpreted incorrectly |
+| ACT-02 | Unauthorized action | Assistant chooses a consequential method or performs an extra action |
+| LED-01 | Ledger/location failure | State is not tracked by owner, container, and physical location |
+| VAL-01 | Unsupported value | Unknown quantity/mechanic is replaced by an invented exact number |
+| PHY-01 | Medium/physics contradiction | Material or physical effect ignores the current environment |
 
 For each error record: transcript/file, page or turn, short quote/paraphrase, expected behavior, actual behavior, severity, correction, and preventive rule.
 
@@ -152,6 +157,14 @@ Before sending each game-master response, internally verify:
 - [ ] Are creature positions and behaviors continuous?
 - [ ] Is this event genuinely new, rather than a replay of a superseded scene?
 - [ ] Are unknown facts clearly marked rather than guessed?
+- [ ] Did the player explicitly authorize every movement, pickup, transfer, crafting, installation, firing, and resource expenditure?
+- [ ] Is each item in exactly one authoritative location (or explicitly split/consumed)?
+- [ ] Did I check player inventory, base storage, containers, vehicles, and NPC-held items before claiming a shortage?
+- [ ] Does every numeric value have a traceable source? Are guesses clearly provisional?
+- [ ] Does the method I chose match the player's stated intent and established habits?
+- [ ] Do all characters, vehicles, and creatures fit through the geometry I described?
+- [ ] Are environmental/material effects valid in the current medium?
+- [ ] Are dialogue callbacks supported by the event log?
 
 If any check fails, correct the narration before presenting it.
 
@@ -164,6 +177,7 @@ Other error categories in this document are review labels and validation require
 ## 10. Audit status
 
 - Repository contains seven Claude PDF transcripts and a save-state DOCX under `11_Gameplay_Examples/`.
-- Full page-by-page transcript audit: **pending**.
-- This document is a prevention specification, not a completed transcript-by-transcript findings report.
-- When reviewing the PDFs, record exact page references and distinguish repeated scenes, corrections, and genuinely new events.
+- Initial evidence-based transcript audit: **completed and recorded** in `CLAUDE_AUDIT_FINDINGS_INITIAL.md`.
+- Full page-by-page audit, including dedicated movement/depth/time/oxygen/hunger/hydration analysis: **still in progress**.
+- The initial report uses extracted-text line references, not PDF page numbers, and deduplicates repeated overlapping passages from Claude 5.pdf and Claude 6.pdf.
+- This document remains the prevention specification; the findings report contains observed incidents and evidence.

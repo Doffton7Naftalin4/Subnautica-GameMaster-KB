@@ -109,3 +109,25 @@ The category intervals are a safeguard against erasing the severity established 
 ## 8. Implementation status
 
 This is a test proposal only. It is not implemented in RPG Terminal and does not replace the established base rules.
+
+
+## 9. Worked examples
+
+### Target 8, no modifiers
+
+- D20 = 1: (X=1\), (Y=-7\), Failure category. Raw (P\approx76.9\); final category-bounded severity (S\approx35.4\).
+- D20 = 2: (X=2\), (Y=-6\), Minor failure. Raw (P\approx80.8\); final severity (S\approx16.2\).
+- D20 = 7: (X=7\), (Y=-1\), Minor failure. Raw (P=100\); final severity (S=20\).
+
+The category changes at the boundary, so the category-bounded severity index can step down when the second-ruler category improves. Within each category, higher first-ruler positions increase severity.
+
+### Target 20, no modifiers
+
+- D20 = 1: (Y=-19\), Catastrophic failure; (S\approx90.5\).
+- D20 = 2: (Y=-18\), Critical failure; (S\approx71.1\).
+- D20 = 5: (Y=-15\), Serious failure; (S\approx52.6\).
+- D20 = 9: (Y=-11\), Failure; (S\approx34.7\).
+- D20 = 14: (Y=-6\), Minor failure; (S\approx17.4\).
+- D20 = 20: (Y=0\), exact success; (Q=0\).
+
+These examples illustrate that the second-ruler category has priority, while the first ruler grades the result within that category.

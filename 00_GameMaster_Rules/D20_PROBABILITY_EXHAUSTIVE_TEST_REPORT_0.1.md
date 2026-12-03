@@ -69,3 +69,32 @@ The ten difficulty orders are named but have no approved mathematical mapping ye
 ## 7. Implementation status
 
 This is a mathematical test report, not application code. It does not claim the probability calculator is implemented in RPG Terminal.
+
+
+## 8. Modifier sensitivity across the ten proposed difficulty targets
+
+The following table shows exact success probability for illustrative total modifiers. These are arithmetic demonstrations only; they do not prescribe which bonuses or penalties a character should receive.
+
+| Difficulty target | Modifier −3 | Modifier 0 | Modifier +3 |
+|---:|---:|---:|---:|
+| 2 | 80% | 95% | 100% |
+| 4 | 70% | 85% | 100% |
+| 6 | 60% | 75% | 90% |
+| 8 | 50% | 65% | 80% |
+| 10 | 40% | 55% | 70% |
+| 12 | 30% | 45% | 60% |
+| 14 | 20% | 35% | 50% |
+| 16 | 10% | 25% | 40% |
+| 18 | 0% | 15% | 30% |
+| 20 | 0% | 5% | 20% |
+
+For the proposed target mapping, each +1 modifier moves the D20 position by one division. Away from the clamped boundaries, that changes the success probability by 5 percentage points. The effect can be smaller at the top or bottom when multiple die faces already resolve to the same category.
+
+## 9. Category saturation thresholds
+
+For a fixed target (T\), the provisional category scale has these exact all-face thresholds:
+
+- If (M\le T-39\), every D20 face resolves to catastrophic failure.
+- If (M\ge T+15\), every D20 face resolves to exceptional success.
+
+These are category thresholds, not guarantees about a particular narrative consequence or execution quality. Within a category that occurs on every face, the first-ruler position can still vary unless the first ruler itself is fully clamped.

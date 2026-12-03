@@ -81,7 +81,7 @@ Proposed separation of responsibilities:
 - The same factor must not both reduce the target and add a positive D20 modifier.
 - No separate difficulty multiplier is added to consequence severity in this first test. Difficulty already affects the target and therefore the outcome distribution. A separate consequence-cost layer can be considered only if gameplay tests show it is needed and it does not double-count difficulty.
 
-Target adjustments must remain within the legal target range 1…20. The automatic-success rule at target 1 applies only when there are no modifiers, exactly as specified in the base rule.
+Proposed target calculation:\n\n\\[\nT_{final}=\\max(1,T_{base}-K)\n\\]\n\nwhere \\(K\\) is a relevant, justified skill/experience reduction. The numeric scale for \\(K\\) is not defined yet. Do not also add the same skill benefit to the D20 modifier total. Target adjustments must remain within the legal target range 1…20. The automatic-success rule at target 1 applies only when there are no modifiers, exactly as specified in the base rule.
 
 ## 5. Why this is a candidate, not a final rule
 

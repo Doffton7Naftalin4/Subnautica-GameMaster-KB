@@ -39,7 +39,7 @@ Properties:
 
 ## 3. Provisional category ceilings
 
-The second-ruler failure category limits the maximum consequence index. The current test ceilings are:
+The second-ruler failure category limits the maximum consequence index. Category lookup uses the clamped second-ruler reading \(Y\). If the raw difference \(X-T\) is below \(-20\), the second ruler reads \(-20\), while the first-ruler position \(X\) still distinguishes how far down the first ruler the result lies. The current test ceilings are:
 
 | Second-ruler category | Provisional ceiling (C\) |
 |---|---:|
@@ -138,7 +138,7 @@ This proposal does not yet:
 ## 9. Required tests before approval
 
 - Test every target from 1 through 20.
-- Test every first-ruler position from -19 through 40.
+- Test every first-ruler position from -19 through 40, including positions where the second-ruler reading saturates at -20 or +20.
 - Verify that failure indices stay within their category ceilings.
 - Verify that success quality stays within 0…100.
 - Verify that increasing (X\) never decreases raw failure severity or success quality.

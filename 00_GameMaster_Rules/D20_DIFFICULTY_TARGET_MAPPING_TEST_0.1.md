@@ -1,6 +1,6 @@
 # Ten Difficulty Orders — Target Mapping Test 0.1
 
-**Status:** TEST / PROVISIONAL  
+**Status:** APPROVED for the ten-level baseline target mapping; skill reduction K and failure-category distribution remain provisional.  
 **Purpose:** Propose a simple mathematical mapping from the ten named difficulty orders to the existing target range 1…20.  
 **No change is made to the base D20 mechanics.**
 
@@ -96,4 +96,4 @@ The labels do not override physical possibility. An impossible physical action r
 
 ## 6. Implementation status
 
-This is a test proposal only. It does not update the application, and it does not make the ten-level mapping an approved rule.
+The ten-level mapping in Sections 1–2 is approved as the baseline difficulty-to-target rule. The provisional failure-category distribution and the numeric skill/experience reduction K are not approved by this decision. This document does not update the application.
